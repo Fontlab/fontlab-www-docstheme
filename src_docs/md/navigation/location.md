@@ -19,7 +19,6 @@ help, so a reader who followed an old link still has a route.
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
-
 ## Breadcrumb · Basecoat { #basecoat-breadcrumb }
 
 Show where the current page sits in a hierarchy.
@@ -27,6 +26,7 @@ Show where the current page sits in a hierarchy.
 **Behaviour and access.** Use a labelled nav and ordered list. Every ancestor is a real link; the current page uses aria-current="page" and is not a redundant self-link.
 
 <!-- specimen:basecoat-breadcrumb html -->
+
 <div class="fltheme-components">
 <nav aria-label="Example hierarchy" class="breadcrumb"><ol><li><a href="../../start/">Field guide</a></li><li aria-current="page">Navigation</li></ol></nav>
 </div>
@@ -42,6 +42,7 @@ second menu. The component scrolls within its own box when a path is longer than
 the available measure.
 
 <!-- specimen:daisyui-breadcrumbs html -->
+
 <div class="fltheme-components">
 <nav aria-label="Example hierarchy" class="du-breadcrumbs"><ul><li><a href="../../start/">Field guide</a></li><li aria-current="page">Navigation</li></ul></nav>
 </div>
@@ -54,6 +55,7 @@ the available measure.
 The neighbouring links move through real guide pages; the pill marks the current page. In a results application, your data source supplies the actual page URLs and current state.
 
 <!-- specimen:basecoat-pagination html -->
+
 <div class="fltheme-components">
 <nav aria-label="Guide pagination" class="pagination"><div class="button-group"><a class="btn" href="../menus/">1 &middot; Menus</a><span class="btn" aria-current="page">2 &middot; Location</span><a class="btn" href="../drawers/">3 &middot; Drawers</a></div></nav>
 </div>
@@ -66,6 +68,7 @@ The neighbouring links move through real guide pages; the pill marks the current
 The three links move through real guide pages in sequence. In a results application, your data source supplies the actual page URLs and current state.
 
 <!-- specimen:daisyui-pagination html -->
+
 <div class="fltheme-components">
 <nav aria-label="Read in order" class="du-join"><a class="du-btn du-join-item" href="../../text/type/">1 &middot; Type</a><a class="du-btn du-join-item" href="../../text/lists/">2 &middot; Lists</a><a class="du-btn du-join-item" href="../../text/links/">3 &middot; Links</a></nav>
 </div>

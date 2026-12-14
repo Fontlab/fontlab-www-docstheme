@@ -6,63 +6,75 @@
    colour. MaterialX keeps palette radios at zero size; the checked radio gets the same
    box as its visible label and is the one ring. */
 @layer fly.chrome {
-  :is(a, button, input, select, textarea, summary, label[tabindex], [tabindex]):focus-visible {
-    outline: 1px solid var(--fl-focus-color, var(--fly-focus));
-    outline-offset: -1px;
-  }
+	:is(
+		a,
+		button,
+		input,
+		select,
+		textarea,
+		summary,
+		label[tabindex],
+		[tabindex]
+	):focus-visible {
+		outline: 1px solid var(--fl-focus-color, var(--fly-focus));
+		outline-offset: -1px;
+	}
 
-  /* Component rings sit outside the boundary, whether a control is filled or outlined. */
-  .md-typeset .md-button:focus-visible {
-    outline: 2px solid var(--fly-focus-ring);
-    outline-offset: 2px;
-  }
+	/* Component rings sit outside the boundary, whether a control is filled or outlined. */
+	.md-typeset .md-button:focus-visible {
+		outline: 2px solid var(--fly-focus-ring);
+		outline-offset: 2px;
+	}
 
-  .md-typeset :is(
-    .fltheme-components :is(.btn, .du-btn, input, select, textarea, .select > button),
-    .fly-form :is(input, select, textarea), dialog.fly-dialog button
-  ):focus-visible {
-    outline: 2px solid var(--fly-focus-ring) !important;
-    outline-offset: 2px !important;
-  }
+	.md-typeset
+		:is(
+			.fltheme-components
+				:is(.btn, .du-btn, input, select, textarea, .select > button),
+			.fly-form :is(input, select, textarea),
+			dialog.fly-dialog button
+		):focus-visible {
+		outline: 2px solid var(--fly-focus-ring) !important;
+		outline-offset: 2px !important;
+	}
 
-  .md-header {
-    --fl-focus-color: var(--fly-bar-ink);
-  }
+	.md-header {
+		--fl-focus-color: var(--fly-bar-ink);
+	}
 
-  html.fl-search-open .md-header .md-search {
-    --fl-focus-color: var(--fly-focus);
-  }
+	html.fl-search-open .md-header .md-search {
+		--fl-focus-color: var(--fly-focus);
+	}
 
-  :is(.md-skip, .md-top) {
-    --fl-focus-color: currentColor;
-  }
+	:is(.md-skip, .md-top) {
+		--fl-focus-color: currentColor;
+	}
 
-  :is(.md-clipboard, .md-code__button):focus-visible {
-    opacity: 1;
-  }
+	:is(.md-clipboard, .md-code__button):focus-visible {
+		opacity: 1;
+	}
 
-  [data-md-component='palette'] {
-    position: relative;
-  }
+	[data-md-component="palette"] {
+		position: relative;
+	}
 
-  [data-md-component='palette'] .md-option + label {
-    outline: none;
-  }
+	[data-md-component="palette"] .md-option + label {
+		outline: none;
+	}
 
-  [data-md-component='palette'] .md-option:checked {
-    appearance: none;
-    background: transparent;
-    border: 0;
-    margin: 0;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    opacity: 1;
-    pointer-events: none;
-  }
+	[data-md-component="palette"] .md-option:checked {
+		appearance: none;
+		background: transparent;
+		border: 0;
+		margin: 0;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		opacity: 1;
+		pointer-events: none;
+	}
 
-  /* MaterialX's back-to-top button sets display: flex over [hidden]. */
-  .md-top[hidden] {
-    display: none;
-  }
+	/* MaterialX's back-to-top button sets display: flex over [hidden]. */
+	.md-top[hidden] {
+		display: none;
+	}
 }

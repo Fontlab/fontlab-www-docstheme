@@ -7,6 +7,7 @@ this_file: src_docs/md/compare/choices.md
 Try the same export options in each column. Each control changes its own local state.
 
 <!-- specimen:compare-choices -->
+
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">

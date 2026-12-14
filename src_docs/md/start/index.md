@@ -21,6 +21,7 @@ fits the surrounding content. You do not need to choose a library for an entire
 page.
 
 <!-- specimen:start-links -->
+
 <div class="fltheme-components fl-demo-row" markdown="1">
 
 [Explore FontLab](https://www.fontlab.com/font-editor/fontlab/){ .md-button }
@@ -37,9 +38,9 @@ styles. MaterialX classes keep their `md-` names. daisyUI component classes use
 ## Build the page in reading order
 
 1. [Choose a pattern](choose.md) for the reader's next decision.
-2. [Copy and adapt](copy.md) the compiled HTML or authored Markdown.
-3. Check the [theme and setup](setup.md) before you reuse a component elsewhere.
-4. Read [Type and emphasis](../text/type.md) for the smallest useful building blocks.
+1. [Copy and adapt](copy.md) the compiled HTML or authored Markdown.
+1. Check the [theme and setup](setup.md) before you reuse a component elsewhere.
+1. Read [Type and emphasis](../text/type.md) for the smallest useful building blocks.
 
 The examples use FontLab and Vexy content so you can judge line length, labels,
 screenshots and reading order with real material. Product text is attributed
@@ -52,6 +53,7 @@ The paragraph below needs no interactive control. Its title and two sentences
 give the reader enough context to follow the link.
 
 <!-- specimen:start-paragraph -->
+
 ### Keep the family together
 
 Font conversion is about preserving intent: names, outlines, spacing, kerning,
@@ -59,6 +61,7 @@ and family structure should survive the trip.
 
 [TransType](https://www.fontlab.com/font-converter/transtype/) is FontLab's
 dedicated tool for converting and organizing font families.
+
 <!-- /specimen -->
 
 Text from [Font Converter](https://www.fontlab.com/font-converter/), stored in

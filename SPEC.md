@@ -15,16 +15,16 @@ adoption by every FontLab and Vexy documentation site listed in the brief.
 
 ## 2. Deliverables
 
-| # | Deliverable | Home |
-|---|---|---|
-| D1 | Python package `fly-january` (theme + `fly` plugin) | this repo, `theme/fly_january/`, PyPI `fly-january` |
-| D2 | CSS/JS sources in a layered structure | this repo, `src/fly/` |
-| D3 | Demo site + mini-CDN | this repo, `src_docs/` → `docs/` → https://fontlab.dev/fontlab-www-docstheme/ |
-| D4 | `vexy-mkdocs-page-import` plugin | new repo `vexyart/vexy-mkdocs-page-import`, PyPI same name |
-| D5 | Markdown extension(s) `vexy-python-markdown-*`, only where §9 says one is needed | new repo(s) under `vexyart/` |
-| D6 | `fontlab-www-toolkit` using D1 + D4 | existing repo |
-| D7 | Migrated `whats-new-fontlab-9` with chapter hues | Marketing repo |
-| D8 | Adoption in all listed sites | their repos |
+| #   | Deliverable                                                                      | Home                                                                          |
+| --- | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| D1  | Python package `fly-january` (theme + `fly` plugin)                              | this repo, `theme/fly_january/`, PyPI `fly-january`                           |
+| D2  | CSS/JS sources in a layered structure                                            | this repo, `src/fly/`                                                         |
+| D3  | Demo site + mini-CDN                                                             | this repo, `src_docs/` → `docs/` → https://fontlab.dev/fontlab-www-docstheme/ |
+| D4  | `vexy-mkdocs-page-import` plugin                                                 | new repo `vexyart/vexy-mkdocs-page-import`, PyPI same name                    |
+| D5  | Markdown extension(s) `vexy-python-markdown-*`, only where §9 says one is needed | new repo(s) under `vexyart/`                                                  |
+| D6  | `fontlab-www-toolkit` using D1 + D4                                              | existing repo                                                                 |
+| D7  | Migrated `whats-new-fontlab-9` with chapter hues                                 | Marketing repo                                                                |
+| D8  | Adoption in all listed sites                                                     | their repos                                                                   |
 
 The existing fltheme26 bundle (`i.fontlab.com/fltheme26/1.0.0/`, Basecoat + daisyUI
 components, navigation and keyboard bridges) keeps working unchanged until a site has moved.
@@ -34,13 +34,17 @@ components, navigation and keyboard bridges) keeps working unchanged until a sit
 - Layout: `pyproject.toml` at repo root; importable package `theme/fly_january/` containing
   `__init__.py`, `mkdocs_theme.yml` (`extends: materialx`), `main.html`, `partials/`,
   `assets/fly/` (built CSS/JS), `plugin.py` and helpers.
+
 - Build backend hatchling + hatch-vcs; version from git tags (`vX.Y.Z`); generated
   `theme/fly_january/__version__.py` is git-ignored.
+
 - Entry points: `mkdocs.themes` → `fly-january = fly_january` (only this group: ProperDocs
   reads both `mkdocs.themes` and `properdocs.themes`, so registering in both makes every
   build warn about a duplicate `fly-january` provider); `mkdocs.plugins` →
   `fly = fly_january.plugin:FlyPlugin`.
+
 - Dependencies: `mkdocs-materialx>=10.1.8`, `properdocs>=1.6.7`. Python >=3.12.
+
 - Consumer contract:
 
   ```yaml
@@ -54,6 +58,7 @@ components, navigation and keyboard bridges) keeps working unchanged until a sit
   `properdocs build --strict`. No Node at site build time: all CSS is prebuilt and shipped in
   the wheel (fltheme27 compiled Tailwind on every build; that goes away. Sites that need
   Tailwind utilities get a prebuilt utility file, see §7).
+
 - No hooks file is needed in consumers for theme behaviour (a site may still have hooks of
   its own, as the demo site does for its specimen pages). Everything `fltheme27/hooks.py` did moves into the `fly`
   plugin or a D5 extension, with its tests.
@@ -78,11 +83,11 @@ layer `fly.tokens`. Naming is `--fly-<group>-<name>[-<variant>]`.
 
 Continuous text and navigation use exactly three sizes:
 
-| Token | Use |
-|---|---|
+| Token           | Use                                 |
+| --------------- | ----------------------------------- |
 | `--fly-size-xs` | captions, `th`, navigation, footers |
-| `--fly-size-sm` | body text, tables |
-| `--fly-size-md` | lead paragraphs, blockquotes |
+| `--fly-size-sm` | body text, tables                   |
+| `--fly-size-md` | lead paragraphs, blockquotes        |
 
 Headings use fluid display sizes held in the role's own `-size` variable (`--fly-h1-size` …
 `--fly-h6-size`), each a `clamp()` of a rem floor, a viewport-relative slope and a rem
@@ -113,30 +118,35 @@ uses Sole Serif Small at 400. Navigation, H3–H6 and inline strong and em use G
 
 - Twelve perceptually spaced hues, defined in OKLCH with sRGB fallbacks, named
   `cherry tangerine amber lime emerald teal sky cobalt indigo violet magenta rose`.
+
 - Per hue: `--fly-<hue>` (lead), `--fly-<hue>-soft` (lighter), `--fly-<hue>-deep` (darker),
   `--fly-<hue>-tint` (surface wash). Values differ for light and dark schemes.
+
 - Greys: `--fly-gray-1` … `--fly-gray-9`; surfaces `--fly-paper-1/2/3`, `--fly-ink`,
   `--fly-quiet`, `--fly-edge`, `--fly-bar`.
+
 - Semantic tokens map strictly onto the hues: `--fly-accent` (page hue), `--fly-primary`,
   `--fly-link`, `--fly-success`, `--fly-warning`, `--fly-danger`, `--fly-info`, and one hue
   per admonition type. Primary buttons, alerts, marks and focus rings use semantic tokens only.
 
-  | Semantic | Hue | Admonitions |
-  |---|---|---|
-  | primary, link, info | accent (site default `cobalt`) / `cobalt` | note, info |
-  | success | `emerald` | tip, success |
-  | warning | `amber` | warning |
-  | danger | `cherry` | danger, failure, bug |
-  | — | `violet` | question |
-  | — | `indigo` | example |
-  | — | `teal` | abstract |
-  | — | grey | quote |
+  | Semantic            | Hue                                       | Admonitions          |
+  | ------------------- | ----------------------------------------- | -------------------- |
+  | primary, link, info | accent (site default `cobalt`) / `cobalt` | note, info           |
+  | success             | `emerald`                                 | tip, success         |
+  | warning             | `amber`                                   | warning              |
+  | danger              | `cherry`                                  | danger, failure, bug |
+  | —                   | `violet`                                  | question             |
+  | —                   | `indigo`                                  | example              |
+  | —                   | `teal`                                    | abstract             |
+  | —                   | grey                                      | quote                |
 
 - Visual reference for the mood: the vexy.art front page
   (`https://res.cloudinary.com/fontlab/image/upload/c_limit,w_3000/f_auto,q_auto,dpr_auto/vw/6a3e97f80d8bed4238e52e97_vexy.art--front-4k.png`).
+
 - Lead colours must be saturated and modern, neither primary-school nor fashion-trend.
   Acceptance: text set in `-deep` on `--fly-paper-3` (light) and `-soft` on dark canvas
   reaches WCAG 4.5:1; adjacent hues differ by ΔE(OK) ≥ 0.08. A Node test checks both.
+
 - MaterialX `--md-*` colour tokens are bridged from the fly tokens for both
   `[data-md-color-scheme]` values.
 
@@ -260,11 +270,11 @@ becomes a one-page minisite that keeps serving those files and points at the new
 
 `vexy-mkdocs-page-import`, plugin name `page-import`. Frontmatter on a Markdown page:
 
-| Key | Behaviour |
-|---|---|
-| `import-url: <url>` | fetch the URL; its HTML replaces the page's whole output document (the theme does not wrap it) |
+| Key                         | Behaviour                                                                                                                                                         |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `import-url: <url>`         | fetch the URL; its HTML replaces the page's whole output document (the theme does not wrap it)                                                                    |
 | `webflow-import-url: <url>` | as above, then Webflow post-processing: remove the badge, split multi-family Google Fonts links, optional Cloudinary rewriting, `data-cfasync="false"` on scripts |
-| `copy-file: <path>` | copy a local precompiled HTML file (relative to the config file) in place of the page |
+| `copy-file: <path>`         | copy a local precompiled HTML file (relative to the config file) in place of the page                                                                             |
 
 At most one key per page; two is a build error. The page keeps its place in navigation and
 search. Fetches use a timeout, at most 3 attempts, and an on-disk cache

@@ -11,8 +11,10 @@ Name the destination or action so the label makes sense outside its paragraph.
 ## Start with a text link
 
 <!-- specimen:links-text -->
+
 Read the [FontLab 8 manual](https://help.fontlab.com/fontlab/8/) when you need
 the exact behaviour of a tool or panel.
+
 <!-- /specimen -->
 
 Use a plain link inside prose. A paragraph full of buttons makes it harder to
@@ -24,8 +26,10 @@ MaterialX link buttons work directly with Markdown attribute lists. Use the
 primary modifier for the route that follows from the page's main idea.
 
 <!-- specimen:links-materialx -->
+
 [Read the manual](https://help.fontlab.com/fontlab/8/){ .md-button .md-button--primary }
 [Explore font tools](https://www.fontlab.com/){ .md-button }
+
 <!-- /specimen -->
 
 ## Use the same link semantics with component styles
@@ -35,6 +39,7 @@ class names, so you can keep the link in Markdown while matching nearby HTML
 controls.
 
 <!-- specimen:links-components -->
+
 <div class="fltheme-components fl-demo-row" markdown="1">
 
 [Font converters](https://www.fontlab.com/font-converter/){ .btn data-variant="outline" }
@@ -53,6 +58,7 @@ neither button sends information to a server. Change the sample family name,
 then click the reset button to restore it.
 
 <!-- specimen:links-reset html -->
+
 <div class="fltheme-components fl-pattern-grid">
   <form>
     <label for="basecoat-family">Sample family name</label>
@@ -73,6 +79,7 @@ input IDs and the matching `for` attributes.
 ## Show an unavailable action honestly
 
 <!-- specimen:links-disabled html -->
+
 <div class="fltheme-components fl-demo-row">
   <button class="btn" type="button" disabled>Export unavailable</button>
   <button class="du-btn du-btn-primary" type="button" disabled>Export unavailable</button>
@@ -87,6 +94,7 @@ text in your application; colour or a tooltip alone is insufficient.
 Change the text, then reset the form. The second button demonstrates a native disabled control. Give unavailable actions an explanation in a real interface.
 
 <!-- specimen:basecoat-button html -->
+
 <div class="fltheme-components">
 <form class="fl-demo-row"><input aria-label="Basecoat demonstration text" class="input" value="Sample text"><button class="btn" type="reset">Reset text</button><button class="btn" disabled>Export unavailable</button></form>
 </div>
@@ -99,6 +107,7 @@ Change the text, then reset the form. The second button demonstrates a native di
 Change the text, then reset the form. The second button demonstrates a native disabled control. Give unavailable actions an explanation in a real interface.
 
 <!-- specimen:daisyui-button html -->
+
 <div class="fltheme-components">
 <form class="fl-demo-row"><input aria-label="Demonstration text" class="du-input" value="Sample text"><button class="du-btn du-btn-primary" type="reset">Reset text</button><button class="du-btn" disabled>Export unavailable</button></form>
 </div>
@@ -111,6 +120,7 @@ Change the text, then reset the form. The second button demonstrates a native di
 Joined links can express a small group of peer destinations. Each link keeps its own accessible name and focus stop.
 
 <!-- specimen:basecoat-button-group html -->
+
 <div class="fltheme-components">
 <nav aria-label="Reading group" class="button-group"><a class="btn" data-variant="outline" href="../../text/type/">Type</a><a class="btn" data-variant="outline" href="../../text/lists/">Lists</a></nav>
 </div>
@@ -123,8 +133,10 @@ Joined links can express a small group of peer destinations. Each link keeps its
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-buttons -->
+
 [Read the manual](https://help.fontlab.com/fontlab/8/){ .md-button }
 [Explore font conversion :material-arrow-right:](https://www.fontlab.com/font-converter/){ .md-button .md-button--primary }
+
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/buttons.md)
@@ -134,6 +146,7 @@ MaterialX renders this pattern from Markdown. The source panel contains the actu
 A floating action button fits a compact application workspace. Focus the plus control to reveal two real destinations. Absolute positioning keeps the example inside its preview; copied HTML retains that boundary.
 
 <!-- specimen:daisyui-fab html -->
+
 <div class="fltheme-components">
 <div style="position:relative;min-height:12rem"><div class="du-fab" style="position:absolute;bottom:1rem;right:1rem"><div aria-label="Open reading destinations" class="du-btn du-btn-circle du-btn-primary" role="button" tabindex="0">+</div><a class="du-btn" href="https://help.fontlab.com/fontlab/8/">Manual</a><a class="du-btn" href="https://www.fontlab.com/">Products</a></div></div>
 </div>
@@ -147,6 +160,7 @@ Use `.link` when an interface fragment needs daisyUI's link treatment. Normal
 article links already have the house style and do not need the class.
 
 <!-- specimen:daisyui-link html -->
+
 <div class="fltheme-components">
 <a class="du-link du-link-primary" href="https://help.fontlab.com/fontlab/8/">FontLab 8 manual</a>
 </div>
@@ -162,7 +176,7 @@ Use the base treatment for a visible but secondary route.
 
 [Read the action guidance](../design/actions.md#button-system){ .md-button }
 
-``` markdown
+```markdown
 [Read the action guidance](../design/actions.md#button-system){ .md-button }
 ```
 
@@ -172,7 +186,7 @@ Add the primary modifier only when this is the page's single main route.
 
 [Start reading](https://fontlab.dev/vexy-fontlab-writing-styleguide/fl1992mk/){ .md-button .md-button--primary }
 
-``` markdown
+```markdown
 [Start reading](https://fontlab.dev/vexy-fontlab-writing-styleguide/fl1992mk/){ .md-button .md-button--primary }
 ```
 
@@ -182,7 +196,7 @@ An icon may reinforce the label, but must not replace it.
 
 [Continue :material-arrow-right:](links.md#daisyui-fab){ .md-button }
 
-``` markdown
+```markdown
 [Continue :material-arrow-right:](links.md#daisyui-fab){ .md-button }
 ```
 
@@ -197,6 +211,7 @@ reset the sample field so that every enabled control has an observable action.
 A warning or error colour belongs to that state, not to ordinary emphasis.
 
 <!-- specimen:links-semantic-buttons html -->
+
 <div class="fltheme-components"><form><label for="semantic-button-sample">Editable sample</label><input class="du-input" id="semantic-button-sample" value="Studio Sans"><div class="fl-demo-row">
 <button type="reset" class="du-btn du-btn-primary">Primary reset</button>
 <button type="reset" class="du-btn du-btn-secondary">Secondary reset</button>
@@ -214,6 +229,7 @@ variants change the control size; preserve a comfortable touch target when
 using them on a phone. All four controls below reset the same editable field.
 
 <!-- specimen:links-button-variants html -->
+
 <div class="fltheme-components"><form><label for="variant-button-sample">Editable sample</label><input class="du-input" id="variant-button-sample" value="Studio Sans"><div class="fl-demo-row">
 <button type="reset" class="du-btn du-btn-outline">Outline reset</button>
 <button type="reset" class="du-btn du-btn-ghost">Ghost reset</button>
@@ -230,5 +246,6 @@ and announce the result. The spinner is decorative because the label says
 what is happening.
 
 <!-- specimen:links-busy-button html -->
+
 <div class="fltheme-components"><button type="button" class="du-btn" aria-busy="true" disabled><span class="du-loading du-loading-spinner" aria-hidden="true"></span>Preparing preview…</button></div>
 <!-- /specimen -->

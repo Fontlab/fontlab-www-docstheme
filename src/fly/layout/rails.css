@@ -12,202 +12,234 @@
    body.fly-no-l2, and L1 becomes the full rail; with no section navigation (the active
    tab is a single page) L1 shrinks to the sliver, which still holds the palette toggle. */
 @layer fly.layout {
-  .md-sidebar {
-    padding: 2.0833rem 0;
-  }
+	.md-sidebar {
+		padding: 2.0833rem 0;
+	}
 
-  @media screen and (max-width: 59.984375em) {
-    body:not([data-md-color-scheme='slate']) .md-sidebar--primary {
-      background-color: var(--fly-paper-1);
-    }
+	@media screen and (max-width: 59.984375em) {
+		body:not([data-md-color-scheme="slate"]) .md-sidebar--primary {
+			background-color: var(--fly-paper-1);
+		}
 
-    body:not([data-md-color-scheme='slate']) .md-sidebar--secondary .md-sidebar__scrollwrap {
-      background-color: var(--fly-paper-2);
-    }
+		body:not([data-md-color-scheme="slate"])
+			.md-sidebar--secondary
+			.md-sidebar__scrollwrap {
+			background-color: var(--fly-paper-2);
+		}
 
-    /* Clip the moving panel in its fixed shell so article popovers can still overflow. */
-    .md-sidebar--secondary {
-      inset-inline: 0;
-      width: auto;
-      overflow-x: clip;
-      overflow-y: visible;
-      pointer-events: none;
-      background: transparent;
-      -webkit-backdrop-filter: none;
-      backdrop-filter: none;
-    }
+		/* Clip the moving panel in its fixed shell so article popovers can still overflow. */
+		.md-sidebar--secondary {
+			inset-inline: 0;
+			width: auto;
+			overflow-x: clip;
+			overflow-y: visible;
+			pointer-events: none;
+			background: transparent;
+			-webkit-backdrop-filter: none;
+			backdrop-filter: none;
+		}
 
-    .md-sidebar--secondary .md-sidebar__scrollwrap {
-      inset-inline: auto var(--md-sidebar-drawer-offset);
-      width: var(--md-sidebar-primary-width);
-      border-radius: inherit;
-      background-color: var(--md-default-bg-color--light);
-      -webkit-backdrop-filter: blur(0.5556rem);
-      backdrop-filter: blur(0.5556rem);
-      transform: translateX(calc(var(--mx-dir) * (var(--md-sidebar-primary-width) + var(--md-sidebar-drawer-offset))));
-      transition: transform 0.15s cubic-bezier(0.5, 0, 0.5, 0), box-shadow 0.15s;
-    }
+		.md-sidebar--secondary .md-sidebar__scrollwrap {
+			inset-inline: auto var(--md-sidebar-drawer-offset);
+			width: var(--md-sidebar-primary-width);
+			border-radius: inherit;
+			background-color: var(--md-default-bg-color--light);
+			-webkit-backdrop-filter: blur(0.5556rem);
+			backdrop-filter: blur(0.5556rem);
+			transform: translateX(
+				calc(
+					var(--mx-dir) *
+					(var(--md-sidebar-primary-width) + var(--md-sidebar-drawer-offset))
+				)
+			);
+			transition:
+				transform 0.15s cubic-bezier(0.5, 0, 0.5, 0),
+				box-shadow 0.15s;
+		}
 
-    #__toc:checked ~ .md-container .md-sidebar--secondary {
-      transform: none;
-      box-shadow: none;
-    }
+		#__toc:checked ~ .md-container .md-sidebar--secondary {
+			transform: none;
+			box-shadow: none;
+		}
 
-    #__toc:checked ~ .md-container .md-sidebar--secondary .md-sidebar__scrollwrap {
-      pointer-events: auto;
-      transform: none;
-      box-shadow: var(--fly-drawer-shadow);
-      transition: transform 0.2s cubic-bezier(0.7, 0, 0.1, 1), box-shadow 0.2s;
-    }
-  }
+		#__toc:checked
+			~ .md-container
+			.md-sidebar--secondary
+			.md-sidebar__scrollwrap {
+			pointer-events: auto;
+			transform: none;
+			box-shadow: var(--fly-drawer-shadow);
+			transition:
+				transform 0.2s cubic-bezier(0.7, 0, 0.1, 1),
+				box-shadow 0.2s;
+		}
+	}
 
-  @media screen and (min-width: 60em) {
-    .md-sidebar--secondary {
-      order: 1;
-      z-index: 2;
-      width: var(--fly-part-rail);
-    }
+	@media screen and (min-width: 60em) {
+		.md-sidebar--secondary {
+			order: 1;
+			z-index: 2;
+			width: var(--fly-part-rail);
+		}
 
-    .md-content {
-      order: 2;
-    }
+		.md-content {
+			order: 2;
+		}
 
-    /* L1 spans the whole article, so its background is a target top to bottom; the nav
+		/* L1 spans the whole article, so its background is a target top to bottom; the nav
        list inside stays sticky. */
-    .md-sidebar--primary {
-      align-self: stretch;
-      position: relative;
-      z-index: 0;
-      width: var(--fly-l1);
-      top: auto !important; /* MaterialX's sidebar script sets an inline top */
-      height: auto;
-    }
+		.md-sidebar--primary {
+			align-self: stretch;
+			position: relative;
+			z-index: 0;
+			width: var(--fly-l1);
+			top: auto !important; /* MaterialX's sidebar script sets an inline top */
+			height: auto;
+		}
 
-    .md-sidebar--primary .md-sidebar__scrollwrap {
-      position: sticky;
-      top: 0;
-      right: auto;
-      width: var(--fly-rail);
-    }
-  }
+		.md-sidebar--primary .md-sidebar__scrollwrap {
+			position: sticky;
+			top: 0;
+			right: auto;
+			width: var(--fly-rail);
+		}
+	}
 
-  @media screen and (76.25em <= width < 100em) {
-    .md-main__inner.md-grid {
-      overflow-x: clip;
-    }
+	@media screen and (76.25em <= width < 100em) {
+		.md-main__inner.md-grid {
+			overflow-x: clip;
+		}
 
-    /* The rail is as wide as the reveal, so links and focus rings end before L2. */
-    .md-sidebar--primary .md-sidebar__scrollwrap {
-      width: var(--fly-l1-reveal);
-    }
+		/* The rail is as wide as the reveal, so links and focus rings end before L2. */
+		.md-sidebar--primary .md-sidebar__scrollwrap {
+			width: var(--fly-l1-reveal);
+		}
 
-    .md-main__inner::before,
-    .md-sidebar--secondary {
-      transition: transform 200ms ease;
-    }
+		.md-main__inner::before,
+		.md-sidebar--secondary {
+			transition: transform 200ms ease;
+		}
 
-    body:where(:not(.fly-no-l2):has(.md-sidebar--secondary .md-nav__link)) .md-main {
-      background-color: var(--fly-paper-1-covered);
-      transition: background-color 200ms ease;
-    }
+		body:where(:not(.fly-no-l2):has(.md-sidebar--secondary .md-nav__link))
+			.md-main {
+			background-color: var(--fly-paper-1-covered);
+			transition: background-color 200ms ease;
+		}
 
-    :root:not(:has(.md-sidebar--secondary:focus-within)):is(
-      [data-fly-l2='in'],
-      :not([data-fly-l2='out']):has(.md-sidebar--primary:is(:hover, :focus-within))
-    ) .md-main {
-      --fly-l2-transform: translateX(calc(var(--fly-l1-reveal) - var(--fly-sliver)));
-      background-color: var(--fly-paper-1);
-    }
+		:root:not(:has(.md-sidebar--secondary:focus-within)):is(
+				[data-fly-l2="in"],
+				:not([data-fly-l2="out"]):has(
+					.md-sidebar--primary:is(:hover, :focus-within)
+				)
+			)
+			.md-main {
+			--fly-l2-transform: translateX(
+				calc(var(--fly-l1-reveal) - var(--fly-sliver))
+			);
+			background-color: var(--fly-paper-1);
+		}
 
-    .md-main__inner::before,
-    .md-sidebar--secondary {
-      transform: var(--fly-l2-transform, none);
-    }
-  }
+		.md-main__inner::before,
+		.md-sidebar--secondary {
+			transform: var(--fly-l2-transform, none);
+		}
+	}
 
-  @media (prefers-reduced-motion: reduce) {
-    body .md-main,
-    .md-main__inner::before,
-    .md-sidebar--secondary,
-    .md-sidebar--secondary .md-sidebar__scrollwrap,
-    #__toc:checked ~ .md-container .md-sidebar--secondary .md-sidebar__scrollwrap {
-      transition: none;
-    }
-  }
+	@media (prefers-reduced-motion: reduce) {
+		body .md-main,
+		.md-main__inner::before,
+		.md-sidebar--secondary,
+		.md-sidebar--secondary .md-sidebar__scrollwrap,
+		#__toc:checked
+			~ .md-container
+			.md-sidebar--secondary
+			.md-sidebar__scrollwrap {
+			transition: none;
+		}
+	}
 
-  @media screen and (min-width: 60em) and (max-width: 76.234375em) {
-    .md-main__inner::before,
-    .md-sidebar.md-sidebar--secondary,
-    .md-nav--primary :is(label[for='__toc'], .md-nav--secondary),
-    .md-nav--primary > .md-nav__title[for='__drawer'],
-    .md-header__button[for='__drawer'],
-    .md-overlay[for='__drawer'] {
-      display: none;
-    }
+	@media screen and (min-width: 60em) and (max-width: 76.234375em) {
+		.md-main__inner::before,
+		.md-sidebar.md-sidebar--secondary,
+		.md-nav--primary :is(label[for="__toc"], .md-nav--secondary),
+		.md-nav--primary > .md-nav__title[for="__drawer"],
+		.md-header__button[for="__drawer"],
+		.md-overlay[for="__drawer"] {
+			display: none;
+		}
 
-    .md-sidebar.md-sidebar--primary {
-      left: auto;
-      transform: none;
-      transition: none;
-      overflow: visible;
-      border-radius: 0;
-      background-color: transparent;
-      -webkit-backdrop-filter: none;
-      backdrop-filter: none;
-      box-shadow: none;
-    }
+		.md-sidebar.md-sidebar--primary {
+			left: auto;
+			transform: none;
+			transition: none;
+			overflow: visible;
+			border-radius: 0;
+			background-color: transparent;
+			-webkit-backdrop-filter: none;
+			backdrop-filter: none;
+			box-shadow: none;
+		}
 
-    .md-sidebar--primary .md-sidebar__scrollwrap {
-      left: auto;
-      bottom: auto;
-    }
+		.md-sidebar--primary .md-sidebar__scrollwrap {
+			left: auto;
+			bottom: auto;
+		}
 
-    .md-nav--primary {
-      margin: 0;
-    }
+		.md-nav--primary {
+			margin: 0;
+		}
 
-    .md-content > .md-content__inner {
-      margin-inline: 0;
-    }
-  }
+		.md-content > .md-content__inner {
+			margin-inline: 0;
+		}
+	}
 
-  @media screen and (76.25em <= width < 100em) {
-    /* Keep the complete label inside the exposed strip, even before L2 retracts. */
-    body:not(.fly-no-l2):has(.md-sidebar--secondary .md-nav__link)
-      .md-sidebar--primary .md-nav__link {
-      max-inline-size: calc(var(--fly-l1) - 0.5rem);
-      padding-inline: 0.65rem;
-    }
+	@media screen and (76.25em <= width < 100em) {
+		/* Keep the complete label inside the exposed strip, even before L2 retracts. */
+		body:not(.fly-no-l2):has(.md-sidebar--secondary .md-nav__link)
+			.md-sidebar--primary
+			.md-nav__link {
+			max-inline-size: calc(var(--fly-l1) - 0.5rem);
+			padding-inline: 0.65rem;
+		}
 
-    body:not(.fly-no-l2):has(.md-sidebar--secondary .md-nav__link)
-      .md-sidebar--primary .md-nav__link .md-ellipsis {
-      white-space: normal;
-      overflow-wrap: break-word;
-      hyphens: auto;
-      overflow: visible;
-    }
-  }
+		body:not(.fly-no-l2):has(.md-sidebar--secondary .md-nav__link)
+			.md-sidebar--primary
+			.md-nav__link
+			.md-ellipsis {
+			white-space: normal;
+			overflow-wrap: break-word;
+			hyphens: auto;
+			overflow: visible;
+		}
+	}
 
-  /* No page headings: no L2 sheet; L1 is the full rail at every desktop width. */
-  @media screen and (min-width: 60em) {
-    body:not(:has(.md-sidebar--secondary .md-nav__link)) {
-      --fly-rail: inherit; /* the root's full rail, not the 100em L2 width */
-      --fly-l1: var(--fly-rail);
-      --fly-l1-reveal: var(--fly-rail);
-    }
+	/* No page headings: no L2 sheet; L1 is the full rail at every desktop width. */
+	@media screen and (min-width: 60em) {
+		body:not(:has(.md-sidebar--secondary .md-nav__link)) {
+			--fly-rail: inherit; /* the root's full rail, not the 100em L2 width */
+			--fly-l1: var(--fly-rail);
+			--fly-l1-reveal: var(--fly-rail);
+		}
 
-    body:not(:has(.md-sidebar--secondary .md-nav__link)) .md-main__inner::before,
-    body:not(:has(.md-sidebar--secondary .md-nav__link)) .md-sidebar--secondary {
-      display: none;
-    }
-  }
+		body:not(:has(.md-sidebar--secondary .md-nav__link))
+			.md-main__inner::before,
+		body:not(:has(.md-sidebar--secondary .md-nav__link))
+			.md-sidebar--secondary {
+			display: none;
+		}
+	}
 
-  /* No section navigation (navigation.tabs, the active tab is one page): L1 is only as wide
+	/* No section navigation (navigation.tabs, the active tab is one page): L1 is only as wide
      as the palette toggle needs (the sliver's floor), and hovering it reveals nothing. */
-  @media screen and (min-width: 76.25em) {
-    body:has(.md-nav--primary.md-nav--lifted > .md-nav__list > .md-nav__item--active:not(.md-nav__item--nested)) {
-      --fly-l1: 4.1667rem;
-      --fly-l1-reveal: 4.1667rem;
-    }
-  }
+	@media screen and (min-width: 76.25em) {
+		body:has(
+				.md-nav--primary.md-nav--lifted
+					> .md-nav__list
+					> .md-nav__item--active:not(.md-nav__item--nested)
+			) {
+			--fly-l1: 4.1667rem;
+			--fly-l1-reveal: 4.1667rem;
+		}
+	}
 }

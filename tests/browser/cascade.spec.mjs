@@ -1,6 +1,6 @@
 // this_file: tests/browser/cascade.spec.mjs
-import { test, expect } from '@playwright/test';
-import { readFile } from 'node:fs/promises';
+import { test, expect } from "@playwright/test";
+import { readFile } from "node:fs/promises";
 
 const markup = `<div class="fltheme-components">
   <button class="btn">Basecoat</button><button class="du-btn du-btn-primary">Daisy</button>
@@ -13,35 +13,56 @@ const markup = `<div class="fltheme-components">
   <input class="du-validator" aria-invalid="true"><p class="du-validator-hint">Invalid</p>
 </div>`;
 const cases = [
-  ['.btn', ['backgroundColor', 'color', 'borderRadius', 'height']],
-  ['.du-btn', ['backgroundColor', 'color', 'borderRadius', 'height']],
-  ['.du-badge', ['borderWidth', 'borderColor', 'height']],
-  ['.du-collapse-open .du-collapse-content', ['overflow', 'visibility']],
-  ['details.du-collapse .du-collapse-content', ['overflow', 'visibility']],
-  ['.du-dropdown', ['overflow']],
-  ['.du-menu details ul', ['backgroundColor', 'borderRadius', 'boxShadow', 'animationName', 'transitionProperty']],
-  ['.du-drawer-side', ['scrollbarColor']],
-  ['.du-validator-hint', ['display', 'visibility']],
+	[".btn", ["backgroundColor", "color", "borderRadius", "height"]],
+	[".du-btn", ["backgroundColor", "color", "borderRadius", "height"]],
+	[".du-badge", ["borderWidth", "borderColor", "height"]],
+	[".du-collapse-open .du-collapse-content", ["overflow", "visibility"]],
+	["details.du-collapse .du-collapse-content", ["overflow", "visibility"]],
+	[".du-dropdown", ["overflow"]],
+	[
+		".du-menu details ul",
+		[
+			"backgroundColor",
+			"borderRadius",
+			"boxShadow",
+			"animationName",
+			"transitionProperty",
+		],
+	],
+	[".du-drawer-side", ["scrollbarColor"]],
+	[".du-validator-hint", ["display", "visibility"]],
 ];
 
-test('compiled component appearance matches native cascade layers', async ({ browser }) => {
-  const reference = await browser.newPage();
-  const compiled = await browser.newPage();
-  await reference.setContent(markup);
-  await compiled.setContent(markup);
-  await reference.addStyleTag({ content: await readFile('.cache/native.css', 'utf8') });
-  for (const path of ['components.css', 'theme.css']) {
-    await compiled.addStyleTag({ content: await readFile(`dist/1.0.0/${path}`, 'utf8') });
-  }
-  await reference.screenshot({ animations: 'disabled' });
-  await compiled.screenshot({ animations: 'disabled' });
-  for (const [selector, properties] of cases) {
-    const values = async page => page.locator(selector).first().evaluate((el, props) => {
-      const style = getComputedStyle(el);
-      return Object.fromEntries(props.map(prop => [prop, style[prop]]));
-    }, properties);
-    expect.soft(await values(compiled), selector).toEqual(await values(reference));
-  }
-  await reference.close();
-  await compiled.close();
+test("compiled component appearance matches native cascade layers", async ({
+	browser,
+}) => {
+	const reference = await browser.newPage();
+	const compiled = await browser.newPage();
+	await reference.setContent(markup);
+	await compiled.setContent(markup);
+	await reference.addStyleTag({
+		content: await readFile(".cache/native.css", "utf8"),
+	});
+	for (const path of ["components.css", "theme.css"]) {
+		await compiled.addStyleTag({
+			content: await readFile(`dist/1.0.0/${path}`, "utf8"),
+		});
+	}
+	await reference.screenshot({ animations: "disabled" });
+	await compiled.screenshot({ animations: "disabled" });
+	for (const [selector, properties] of cases) {
+		const values = async (page) =>
+			page
+				.locator(selector)
+				.first()
+				.evaluate((el, props) => {
+					const style = getComputedStyle(el);
+					return Object.fromEntries(props.map((prop) => [prop, style[prop]]));
+				}, properties);
+		expect
+			.soft(await values(compiled), selector)
+			.toEqual(await values(reference));
+	}
+	await reference.close();
+	await compiled.close();
 });

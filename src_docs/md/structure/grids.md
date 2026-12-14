@@ -9,25 +9,25 @@ A grid expresses a relationship between peers. Start with two columns and let na
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
-
 ## Grids · MaterialX { #materialx-grids }
 
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-grids -->
+
 <div class="grid cards" markdown="1">
 
--   :material-format-text: **Write the text**
+- :material-format-text: **Write the text**
 
-    Give the reader one clear subject and a useful heading.
+  Give the reader one clear subject and a useful heading.
 
-    [Type and emphasis](../text/type.md)
+  [Type and emphasis](../text/type.md)
 
--   :material-image: **Add a picture**
+- :material-image: **Add a picture**
 
-    Show the detail that the prose asks the reader to inspect.
+  Show the detail that the prose asks the reader to inspect.
 
-    [Pictures and captions](../images/pictures.md)
+  [Pictures and captions](../images/pictures.md)
 
 </div>
 <!-- /specimen -->
@@ -48,26 +48,27 @@ The list form is the shortest authoring syntax when every item has the same
 basic shape.
 
 <!-- specimen:materialx-grids-list-syntax-sample -->
+
 <div class="grid cards" markdown>
 
--   **Read the foundations**
+- **Read the foundations**
 
-    Establish type, measure, colour, and baseline imagery before composing a
-    page.
+  Establish type, measure, colour, and baseline imagery before composing a
+  page.
 
-    [Open Foundations](../design/foundations.md)
+  [Open Foundations](../design/foundations.md)
 
--   **Choose a layout**
+- **Choose a layout**
 
-    Add only the structure the relationship between items requires.
+  Add only the structure the relationship between items requires.
 
-    [Continue on this page](disclosure.md#daisyui-accordion)
+  [Continue on this page](disclosure.md#daisyui-accordion)
 
--   **Apply a house pattern**
+- **Apply a house pattern**
 
-    Use FontLab-owned widths and editorial compositions for exceptional media.
+  Use FontLab-owned widths and editorial compositions for exceptional media.
 
-    [Open FontLab patterns](../design/fontlab-patterns.md)
+  [Open FontLab patterns](../design/fontlab-patterns.md)
 
 </div>
 <!-- /specimen -->
@@ -79,11 +80,11 @@ tracks. Use it when the content types differ, not merely to avoid writing a
 list.
 
 <!-- specimen:materialx-grids-block-syntax-sample -->
+
 <div class="grid" markdown>
 
 **A short principle**
 { .card }
-
 
 </div>
 <!-- /specimen -->
@@ -94,20 +95,21 @@ Generic grids arrange arbitrary authored blocks without adding card treatment.
 They suit comparisons in which the content already carries its own structure.
 
 <!-- specimen:materialx-grids-using-generic-grids-sample -->
+
 <div class="grid" markdown>
 
 !!! note "Editorial column"
-    Best for explanation, evidence, and a single reading path.
+Best for explanation, evidence, and a single reading path.
 
 !!! tip "Component row"
-    Best for comparable controls or states that need direct visual inspection.
+Best for comparable controls or states that need direct visual inspection.
 
 </div>
 
 Do not wrap this structure in `.fl-ui`; doing so would blur the declared
 MaterialX/daisyUI ownership boundary.
-<!-- /specimen -->
 
+<!-- /specimen -->
 
 ## Wrap a row of actions { #fl-ui-row }
 
@@ -117,6 +119,7 @@ This pattern uses the shared FontLab editorial styles described in
 [Theme and setup](../start/setup.md).
 
 <!-- specimen:fl-ui-row -->
+
 <div class="fltheme-components fl-ui-row">
 <a class="du-btn" href="https://help.fontlab.com/fontlab/8/">FontLab 8 manual</a>
 <a class="du-btn du-btn-outline" href="https://www.fontlab.com/font-converter/">Font conversion</a>
@@ -131,6 +134,7 @@ This pattern uses the shared FontLab editorial styles described in
 [Theme and setup](../start/setup.md).
 
 <!-- specimen:fl-ui-stack -->
+
 <div class="fltheme-components fl-ui-stack">
 <a class="du-btn" href="https://help.fontlab.com/fontlab/8/">FontLab 8 manual</a>
 <a class="du-btn du-btn-outline" href="https://help.vexy.art/lines/">Vexy Lines help</a>
@@ -145,6 +149,7 @@ This pattern uses the shared FontLab editorial styles described in
 [Theme and setup](../start/setup.md).
 
 <!-- specimen:fl-showcase-grid -->
+
 <div class="fl-showcase-grid" markdown="1">
 
 <section class="fl-card" markdown="1">

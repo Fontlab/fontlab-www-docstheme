@@ -12,20 +12,27 @@ The owner brief is in `issues/401.md`. `SPEC.md` governs the theme and `DESIGN-T
 
 - CSS custom properties use the prefix `--fly-`. The strings `fl27` and `fltheme27` must not
   appear in any new source file, class name, data attribute or storage key.
+
 - `1rem` = half a baseline line; body line-height is `2rem`; flowing text uses exactly three
   sizes (`xs`, `sm`, `md`). See SPEC §4.
+
 - The theme is the package `fly-january`, `extends: materialx`, consumed as
   `theme.name: fly-january` + `plugins: [fly]`. No hooks file and no Node at site build time.
+
 - Engine pins for builds and tests: properdocs==1.6.7, mkdocs==1.6.1,
   mkdocs-materialx==10.1.8, pymdown-extensions==11.0.1, Python 3.13 via `uv`.
+
 - Python packages: hatchling + hatch-vcs, version file `__version__.py` git-ignored,
   `requires-python >=3.12`, ruff line length 100, pytest.
+
 - Every source file carries a `this_file:` record.
+
 - `docs/` in this repo is build output; never hand-edit it. `dist/` and
   `../img/docs/fltheme26` (the fltheme26 bundle) must keep building (`npm run build`) and
   passing `npm test`. The legacy browser suite (`npm run test:browser`, `tests/browser/*.spec.mjs`,
   `playwright test`, `npx playwright`) is Playwright and is NOT run in this initiative; prove the
   legacy bundle unchanged with `git diff origin/main -- dist` instead.
+
 - Gates for this repo: `npm run build`, `npm test`, `uv run --python 3.13 pytest`, and
   `node scripts/verify-fly.mjs` (agent-browser) for fly CSS/JS changes. Do not launch
   Playwright's headless Chromium in this initiative; it crashes on the owner's machine.

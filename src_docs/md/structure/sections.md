@@ -9,12 +9,12 @@ Headings establish the document structure. Dividers can mark a change of subject
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
-
 ## Aura · daisyUI { #daisyui-aura }
 
 The aura is decorative. It does not indicate loading, success or selection. Keep a readable foreground and respect reduced-motion preferences when you add animation.
 
 <!-- specimen:daisyui-aura html -->
+
 <div class="fltheme-components">
 <div class="du-aura" style="padding:2rem;text-align:center"><strong>Vexy Lines</strong><p>Line direction, density and rhythm.</p></div>
 </div>
@@ -29,6 +29,7 @@ in prose, use the semantic horizontal rule documented in
 [Foundations](../text/type.md) instead.
 
 <!-- specimen:daisyui-divider html -->
+
 <div class="fltheme-components">
 <div class="fl-ui">
 <div>Structure first</div>
@@ -53,6 +54,7 @@ site’s global `fontlab-footer`. Give its navigation a specific name when
 another navigation region appears on the same page.
 
 <!-- specimen:daisyui-footer html -->
+
 <div class="fltheme-components">
 <footer class="du-footer" style="padding:1rem"><nav aria-label="Example footer"><h3 class="du-footer-title">Font resources</h3><a class="du-link" href="https://help.fontlab.com/fontlab/8/">FontLab 8 manual</a><a class="du-link" href="https://www.fontlab.com/">FontLab products</a></nav></footer>
 </div>
@@ -68,6 +70,7 @@ This pattern uses the shared FontLab editorial styles described in
 [Theme and setup](../start/setup.md).
 
 <!-- specimen:fl-ui -->
+
 <div class="fltheme-components fl-ui">
 <a class="du-btn" href="https://help.fontlab.com/fontlab/8/">Read the manual</a>
 </div>

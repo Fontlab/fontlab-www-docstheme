@@ -186,7 +186,9 @@ def test_build_when_page_classes_invalid_then_fails_even_without_strict(tmp_path
     (fixture / "docs/index.md").write_text("---\nclasses: {body: [3]}\n---\n# Home\n")
     result = subprocess.run(
         [sys.executable, "-m", "properdocs", "build", "-f", str(fixture / "mkdocs.yml")],
-        capture_output=True, text=True, check=False,
+        capture_output=True,
+        text=True,
+        check=False,
     )
     assert result.returncode != 0
     assert "index.md: classes.body: invalid class name" in result.stderr + result.stdout

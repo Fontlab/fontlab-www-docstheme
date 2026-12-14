@@ -19,6 +19,7 @@ find the part of the release that matters to them, without replacing the
 details below.
 
 <!-- specimen:release-overview -->
+
 <header markdown="1">
 
 FontLab 8.4.0.8887 · 27 June 2024 · Archive
@@ -69,6 +70,7 @@ from the source. If the behaviour has an exception, put it near the instruction
 that the exception affects.
 
 <!-- specimen:release-detail -->
+
 <div class="fl-editorial" markdown="1">
 
 <article markdown="1">
@@ -80,8 +82,8 @@ tool. In FontLab 8.4, more tools also have context menus, so you can reach
 their operations where the pointer is, even when the toolbox is not visible.
 
 1. Activate a tool in the Toolbar.
-2. Right-click the Glyph window.
-3. Choose the operation from the tool's context menu.
+1. Right-click the Glyph window.
+1. Choose the operation from the tool's context menu.
 
 For the Eraser, Brush and Guide tools, the context menu appears when you
 release the right mouse button. These tools also use right-dragging, so their
@@ -110,18 +112,20 @@ shape identifies the kind of point. The explanation stays in words, so the
 table remains useful without colour or a screenshot.
 
 <!-- specimen:release-reference -->
+
 ### Node and handle shapes
 
-| Shape | Meaning in the archived release notes |
-| :--- | :--- |
-| Circle | Smooth node: smooth connection between two curve segments |
+| Shape    | Meaning in the archived release notes                      |
+| :------- | :--------------------------------------------------------- |
+| Circle   | Smooth node: smooth connection between two curve segments  |
 | Triangle | Tangent node: smooth connection between a line and a curve |
-| Square | Corner node: sharp connection between two segments |
-| Rhombus | Handle, an off-curve point |
+| Square   | Corner node: sharp connection between two segments         |
+| Rhombus  | Handle, an off-curve point                                 |
 
 The Glyph Window preferences let you adjust the rendering of nodes and
 handles. The shape and colour settings communicate different properties;
 keep the shape descriptions available when illustrating the colour settings.
+
 <!-- /specimen -->
 
 Source: `fldoc/docs/fontlab/8/whats-new/release-notes/8.4.0.8887/index.md`.

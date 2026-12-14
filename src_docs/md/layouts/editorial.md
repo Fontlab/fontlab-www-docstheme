@@ -16,6 +16,7 @@ and limits the claim. On a narrow screen, the note follows the text in the same
 DOM order; no content depends on its desktop position.
 
 <!-- specimen:editorial-article -->
+
 <div class="fl-editorial" markdown="1">
 
 <article markdown="1">
@@ -78,6 +79,7 @@ description and destination together. A caption should explain what to inspect
 rather than repeat the headline.
 
 <!-- specimen:editorial-feature -->
+
 <div class="fl-feature" markdown="1">
 
 <div markdown="1">

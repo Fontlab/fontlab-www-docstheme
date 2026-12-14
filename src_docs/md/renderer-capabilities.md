@@ -17,9 +17,9 @@ Annotations can be nested inside Markdown-aware blocks. (1)
 { .annotate }
 
 1. The annotation body can contain **formatted text** and a nested marker. (2)
-    { .annotate }
+   { .annotate }
 
-    1. This is the nested annotation.
+   1. This is the nested annotation.
 
 ### Formatting proof { #renderer-formatting }
 
@@ -34,7 +34,7 @@ The numbered annotation bodies above exercise the configured list renderer.
 
 ### Code-block proof { #renderer-code-blocks }
 
-``` yaml title="renderer.yml" data-download="blob" data-fold="3"
+```yaml title="renderer.yml" data-download="blob" data-fold="3"
 theme:
   name: materialx
   code:
@@ -46,7 +46,7 @@ theme:
 
 The canonical include marker is `--8<-- "includes/renderer-snippet.md"`.
 
---8<-- "includes/renderer-snippet.md:renderer"
+--8\<-- "includes/renderer-snippet.md:renderer"
 
 ### Copy-action proof { #renderer-code-copy }
 
@@ -82,11 +82,15 @@ The tracked include above exercises the configured snippets extension.
 
 === "Source"
 
-    The selected tab is linked across tab groups.
+```
+The selected tab is linked across tab groups.
+```
 
 === "Result"
 
-    The rendered result stays selected.
+```
+The rendered result stays selected.
+```
 
 ## Footnotes and glossary tooltips
 
@@ -94,7 +98,7 @@ The tracked include above exercises the configured snippets extension.
 
 The DOM tooltip comes from the tracked glossary.[^renderer]
 
-[^renderer]: Footnote tooltips keep short notes in the reader's context.
+\[^renderer\]: Footnote tooltips keep short notes in the reader's context.
 
 ## Emoji
 
@@ -108,7 +112,7 @@ The DOM tooltip comes from the tracked glossary.[^renderer]
 
 ### Flowchart proof { #renderer-mermaid-flowchart }
 
-``` mermaid
+```mermaid
 flowchart LR
   Markdown --> HTML
 ```
@@ -125,7 +129,7 @@ $$
 
 ### Inline-math proof { #renderer-mathjax-inline }
 
-The inline expression \(a^2 + b^2 = c^2\) is typeset by MathJax.
+The inline expression (a^2 + b^2 = c^2) is typeset by MathJax.
 
 ## Captions and lightbox
 

@@ -10,18 +10,18 @@
      each of the two margins, so the text column matches the other pages' measure.
    - An excerpt starts at its top: the heading's page margin is dropped. */
 @layer fly.layout {
-  .md-content--post > .md-content__inner {
-    min-width: 0;
-    max-width: 100%;
-  }
+	.md-content--post > .md-content__inner {
+		min-width: 0;
+		max-width: 100%;
+	}
 
-  @media screen and (min-width: 76.25em) {
-    .md-content--post > .md-content__inner {
-      --m: calc(var(--fly-margin-col) - var(--fly-post-bar) / 2);
-    }
-  }
+	@media screen and (min-width: 76.25em) {
+		.md-content--post > .md-content__inner {
+			--m: calc(var(--fly-margin-col) - var(--fly-post-bar) / 2);
+		}
+	}
 
-  .md-post__content > :is(h1, h2):first-child {
-    margin-top: 0;
-  }
+	.md-post__content > :is(h1, h2):first-child {
+		margin-top: 0;
+	}
 }

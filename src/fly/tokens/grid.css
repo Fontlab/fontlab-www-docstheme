@@ -4,31 +4,31 @@
    28.8px. MaterialX's own steps at 100em and 125em keep their proportion (125% and 137.5%
    of the old 125% become 99% and 108%). Percentages keep the reader's font-size setting. */
 @layer fly.tokens {
-  html {
-    font-size: 90%;
-  }
+	html {
+		font-size: 90%;
+	}
 
-  @media screen and (min-width: 100em) {
-    html {
-      font-size: 99%;
-    }
-  }
+	@media screen and (min-width: 100em) {
+		html {
+			font-size: 99%;
+		}
+	}
 
-  @media screen and (min-width: 125em) {
-    html {
-      font-size: 108%;
-    }
-  }
+	@media screen and (min-width: 125em) {
+		html {
+			font-size: 108%;
+		}
+	}
 
-  /* Typed, so round(…, var(--fly-line)) and lh comparisons compute as lengths. */
-  @property --fly-line {
-    syntax: '<length>';
-    inherits: true;
-    initial-value: 0px;
-  }
+	/* Typed, so round(…, var(--fly-line)) and lh comparisons compute as lengths. */
+	@property --fly-line {
+		syntax: "<length>";
+		inherits: true;
+		initial-value: 0px;
+	}
 
-  :root {
-    --fly-half: 1rem; /* half a line: the grid step for every vertical length */
-    --fly-line: 2rem; /* the body line */
-  }
+	:root {
+		--fly-half: 1rem; /* half a line: the grid step for every vertical length */
+		--fly-line: 2rem; /* the body line */
+	}
 }

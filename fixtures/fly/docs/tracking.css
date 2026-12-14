@@ -1,2 +1,4 @@
 /* this_file: fixtures/fly/docs/tracking.css */
-.md-typeset h2 { --fly-h2-tracking: 2px; }
+.md-typeset h2 {
+	--fly-h2-tracking: 2px;
+}

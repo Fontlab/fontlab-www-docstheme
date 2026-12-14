@@ -62,6 +62,7 @@ the sites that still load it.
 ## Scope a component area
 
 <!-- specimen:setup-scope html -->
+
 <div class="fltheme-components">
   <a class="btn" href="https://www.fontlab.com/font-converter/">Font converters</a>
   <a class="du-btn du-btn-outline" href="https://www.fontlab.com/font-editor/">Font editors</a>
@@ -81,6 +82,7 @@ isolated area can pin its mode with `data-fltheme-mode`. This changes component
 colours, not the surrounding article's typography.
 
 <!-- specimen:setup-modes html -->
+
 <div class="fl-pattern-grid">
   <div class="fltheme-components" data-fltheme-mode="light">
     <div class="card"><header><h3 style="color: inherit;">Light component area</h3></header><section><p>Check labels against a light surface.</p></section></div>
@@ -114,6 +116,7 @@ The upstream contracts are [Basecoat installation](https://basecoatui.com/instal
 The page owns theme state. This control changes only its enclosing component area by setting its `data-fltheme-mode`, which the theme applies at once. Keep the attribute when you copy it; the host page retains its own theme and preference.
 
 <!-- specimen:daisyui-theme-controller html -->
+
 <div class="fltheme-components" data-fltheme-mode="light">
 <label><input class="du-toggle du-theme-controller" onchange="this.closest('.fltheme-components').dataset.flthemeMode=this.checked?'dark':'light'" type="checkbox" value="dark"> Dark example</label><p style="color:var(--foreground);background:var(--background);padding:1rem">Only this component area changes.</p>
 </div>
@@ -126,6 +129,7 @@ The page owns theme state. This control changes only its enclosing component are
 The page owns theme state. This control changes only its enclosing component area by setting its `data-fltheme-mode`, which the theme applies at once. Keep the attribute when you copy it; the host page retains its own theme and preference.
 
 <!-- specimen:basecoat-theme-switcher html -->
+
 <div class="fltheme-components" data-fltheme-mode="light">
 <button class="btn" onclick="const area=this.closest('.fltheme-components');area.dataset.flthemeMode=area.dataset.flthemeMode==='dark'?'light':'dark'" type="button">Change example appearance</button><p style="color:var(--foreground);background:var(--background);padding:1rem">Only this component area changes.</p>
 </div>

@@ -259,9 +259,7 @@ def parse_roles(where: str, value: Any) -> Roles:
     for role, props in mapping(where, value, tuple(ROLE_PROPS)).items():
         here = f"{where}.{role}"
         props = mapping(here, props, ROLE_PROPS[role])
-        roles[role] = {
-            p: role_value(f"{here}.{p}", p, v) for p, v in props.items()
-        }
+        roles[role] = {p: role_value(f"{here}.{p}", p, v) for p, v in props.items()}
     return roles
 
 

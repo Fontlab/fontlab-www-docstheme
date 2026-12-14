@@ -115,7 +115,10 @@ def test_parse_site_when_no_fly_then_defaults():
         ({"fonts": {"roles": {"h2": {"measure": 12}}}}, "must be a CSS length"),
         ({"fonts": {"roles": {"h2": {"measure": "10vw"}}}}, "must be a CSS length"),
         ({"fonts": {"roles": {"h2": {"measure": "calc(1ch)"}}}}, "must be a CSS length"),
-        ({"fonts": {"roles": {"h3": {"measure": "12ch"}}}}, "fonts.roles.h3: unknown key(s) measure"),
+        (
+            {"fonts": {"roles": {"h3": {"measure": "12ch"}}}},
+            "fonts.roles.h3: unknown key(s) measure",
+        ),
         ({"fonts": {"roles": {"body": {"measure": "12ch"}}}}, "unknown key(s) measure"),
         ({"fonts": {"sources": ["google:A&display=block"]}}, "font source must be"),
         ({"presets": {"Bad Name": {}}}, "preset name must match"),
@@ -337,8 +340,17 @@ def test_page_classes_when_body_sets_margin_class_then_no_default_added(side):
 
 @pytest.mark.parametrize(
     "value",
-    [None, "foo", 5, ["body"], {"div": "x"}, {"main": 5}, {"article": ["9bad"]},
-     {"body": [False]}, {"main": ["a<b"]}],
+    [
+        None,
+        "foo",
+        5,
+        ["body"],
+        {"div": "x"},
+        {"main": 5},
+        {"article": ["9bad"]},
+        {"body": [False]},
+        {"main": ["a<b"]},
+    ],
 )
 def test_parse_page_when_classes_invalid_then_error_names_page_and_key(value):
     with pytest.raises(PluginError, match=r"p\.md: classes"):
@@ -405,7 +417,9 @@ def test_chrome_view_when_options_then_override_menu_attribute_defaults():
 def test_chrome_view_when_site_url_option_then_overrides_site_url(chrome, url):
     out = chrome_view(site(chrome=chrome, chrome_options={"site-url": url}), CONFIG)
     assert out.header_attrs["site-url"] == url
-    assert chrome_view(site(chrome=chrome), CONFIG).header_attrs["site-url"] == "https://site.example/"
+    assert (
+        chrome_view(site(chrome=chrome), CONFIG).header_attrs["site-url"] == "https://site.example/"
+    )
 
 
 def test_view_when_debug_then_json_lists_presets_and_is_script_safe():
@@ -455,7 +469,9 @@ def test_version_links_when_extra_css_and_js_then_local_ones_versioned(tmp_path,
     config["extra_css"] = ["assets/fly/unlisted.css"]
     config["extra_javascript"] = ["assets/fly/unlisted.js"]
     assets.version_links(config, "https://cdn.example/")
-    assert all(path in caplog.text for path in ("assets/fly/unlisted.css", "assets/fly/unlisted.js"))
+    assert all(
+        path in caplog.text for path in ("assets/fly/unlisted.css", "assets/fly/unlisted.js")
+    )
 
 
 def test_theme_versions_when_built_assets_then_one_hash_each():
@@ -583,8 +599,7 @@ def test_on_post_page_when_frontmatter_then_classes_and_hue_patched():
     )
     assert (
         '<body dir="ltr" class="p subtheme-sitka fly-margin-left fly-chrome-fontlab" '
-        'data-fly-hue="magenta" data-fly-h1="accent">'
-        in html
+        'data-fly-hue="magenta" data-fly-h1="accent">' in html
     )
     assert '<main class="md-main m">' in html
 
@@ -640,7 +655,12 @@ def test_roles_when_sans_then_family_stretch_variation_adjust_emitted():
     config = site(
         fonts={
             "roles": {
-                "sans": {"family": "system-ui", "stretch": "normal", "variation": "normal", "adjust": 1}
+                "sans": {
+                    "family": "system-ui",
+                    "stretch": "normal",
+                    "variation": "normal",
+                    "adjust": 1,
+                }
             }
         }
     )
@@ -672,7 +692,9 @@ def test_roles_when_invalid_sans_or_style_then_error_names_key(roles, message):
 def test_parse_site_when_links_then_inherit_or_accent():
     assert site().links == "inherit"
     assert site(links="accent").links == "accent"
-    with pytest.raises(PluginError, match=re.escape("extra.fly.links: must be one of inherit, accent")):
+    with pytest.raises(
+        PluginError, match=re.escape("extra.fly.links: must be one of inherit, accent")
+    ):
         site(links="blue")
 
 
@@ -682,7 +704,9 @@ def test_parse_site_when_sticky_then_bool_and_menu_attribute():
     config = site(chrome_options={"site-label": "X", "sticky": True})
     assert config.sticky and "sticky" not in config.chrome_options
     assert chrome_view(config, CONFIG).header_attrs["sticky"] == ""
-    with pytest.raises(PluginError, match=re.escape("extra.fly.chrome_options.sticky: must be true")):
+    with pytest.raises(
+        PluginError, match=re.escape("extra.fly.chrome_options.sticky: must be true")
+    ):
         site(chrome_options={"sticky": "yes"})
 
 
@@ -738,7 +762,8 @@ def test_parse_site_when_h1_invalid_then_error(bad):
 
 
 @pytest.mark.parametrize(
-    "url", ["https://host/fly", "/fly/", "https:///", "https://host/?x=/", "https://host:abc/", None]
+    "url",
+    ["https://host/fly", "/fly/", "https:///", "https://host/?x=/", "https://host:abc/", None],
 )
 def test_site_rejects_invalid_asset_directory(url):
     with pytest.raises(PluginError, match="extra.fly.assets_url"):

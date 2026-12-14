@@ -94,7 +94,15 @@ packages = ["theme/fly_january"]
 
 [tool.hatch.build.targets.sdist]
 # Anchor the root files; a bare README.md also matches private review documents.
-include = ["theme/fly_january", "tests/py", "fixtures/fly", "/README.md", "/LICENSE", "/CHANGELOG.md", "/pyproject.toml"]
+include = [
+  "theme/fly_january",
+  "tests/py",
+  "fixtures/fly",
+  "/README.md",
+  "/LICENSE",
+  "/CHANGELOG.md",
+  "/pyproject.toml",
+]
 skip-excluded-dirs = true
 
 [tool.pytest.ini_options]

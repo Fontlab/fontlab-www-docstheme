@@ -93,7 +93,11 @@ class FlyPlugin(BasePlugin):
         """Omit remote theme assets and the disabled local utility sheet."""
         if self.site.assets == "remote":
             for file in list(files):
-                if file.src_uri.startswith("assets/fly/") and file.src_dir and Path(file.src_dir).resolve() == THEME_DIR.resolve():
+                if (
+                    file.src_uri.startswith("assets/fly/")
+                    and file.src_dir
+                    and Path(file.src_dir).resolve() == THEME_DIR.resolve()
+                ):
                     files.remove(file)
         elif not self.site.utilities:
             bundle = files.get_file_from_path("assets/fly/fly-utilities.css")

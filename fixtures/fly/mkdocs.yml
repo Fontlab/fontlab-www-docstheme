@@ -34,11 +34,11 @@ extra:
     presets:
       fl9-color:
         fonts:
-          sources: [google:Blaka+Ink, typekit:gav0zux]
+          sources: ['google:Blaka+Ink', 'typekit:gav0zux']
           roles: {h1: {family: "'Blaka Ink'", weight: 400, scale: 1.1}}
         hue: magenta
       plain:
-        fonts: {sources: [https://fonts.example.com/plain.css]}
+        fonts: {sources: ['https://fonts.example.com/plain.css']}
 nav:
   - Home: index.md
   - Guide: guide.md

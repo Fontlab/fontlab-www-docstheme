@@ -17,6 +17,7 @@ can compare their line structure. Captions name the treatment; the surrounding
 text explains where to continue reading.
 
 <!-- specimen:portfolio-fills -->
+
 <div class="fl-pattern-grid" markdown="1">
 
 <figure markdown="1">
@@ -68,6 +69,7 @@ explanation. This image shows a layered portrait, with a description adapted
 from the source's “Inside the studio” section.
 
 <!-- specimen:portfolio-project -->
+
 <div class="fl-feature" markdown="1">
 
 <section markdown="1">
@@ -102,28 +104,29 @@ into the same image shape. These entries draw on the FontLab converter page,
 the TransType blog article and the Vexy Lines introduction.
 
 <!-- specimen:portfolio-tools -->
+
 <div class="grid cards" markdown="1">
 
--   **Font conversion**
+- **Font conversion**
 
-    Preserve names, outlines, spacing, kerning and family structure while
-    moving a typeface between formats.
+  Preserve names, outlines, spacing, kerning and family structure while
+  moving a typeface between formats.
 
-    [Explore font converters](https://www.fontlab.com/font-converter/)
+  [Explore font converters](https://www.fontlab.com/font-converter/)
 
--   **Font editing**
+- **Font editing**
 
-    Continue the design work: extend a character set, develop OpenType
-    features or work on the family in FontLab.
+  Continue the design work: extend a character set, develop OpenType
+  features or work on the family in FontLab.
 
-    [Explore font editors](https://www.fontlab.com/font-editor/)
+  [Explore font editors](https://www.fontlab.com/font-editor/)
 
--   **Vector artwork**
+- **Vector artwork**
 
-    Transform image tone and edges into lines, waves, dots and letters,
-    with layers and masks controlling the composition.
+  Transform image tone and edges into lines, waves, dots and letters,
+  with layers and masks controlling the composition.
 
-    [Explore Vexy Lines](https://www.vexy.art/lines/)
+  [Explore Vexy Lines](https://www.vexy.art/lines/)
 
 </div>
 <!-- /specimen -->

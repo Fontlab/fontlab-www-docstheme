@@ -294,7 +294,11 @@ class Ids(HTMLParser):
 
 
 def test_demo_build_when_parsed_then_ids_are_unique_and_example_blocks_are_named():
-    pages = [p for p in sorted((ROOT / "docs").rglob("*.html")) if "fly" not in p.relative_to(ROOT / "docs").parts]
+    pages = [
+        p
+        for p in sorted((ROOT / "docs").rglob("*.html"))
+        if "fly" not in p.relative_to(ROOT / "docs").parts
+    ]
     assert len(pages) >= 70, len(pages)
     block_count = 0
     for page in pages:

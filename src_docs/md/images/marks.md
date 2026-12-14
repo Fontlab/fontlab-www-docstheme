@@ -9,7 +9,6 @@ A name carries the identity; a portrait, icon or badge helps the reader recognis
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
-
 ## Avatar · Basecoat { #basecoat-avatar }
 
 Represent a person or team in a compact identity marker.
@@ -17,6 +16,7 @@ Represent a person or team in a compact identity marker.
 **Behaviour and access.** Use meaningful image alternative text when the name is absent. Initials are a useful fallback; online state also needs visible text.
 
 <!-- specimen:basecoat-avatar html -->
+
 <div class="fltheme-components">
 <span aria-label="FontLab team" class="avatar"><span>FL</span></span>
 </div>
@@ -30,6 +30,7 @@ An avatar identifies a person or account. Initials are a useful fallback, but
 the adjacent name remains the real label.
 
 <!-- specimen:daisyui-avatar html -->
+
 <div class="fltheme-components">
 <div class="fl-ui">
 <div aria-label="Avatar states" class="fl-ui-row">
@@ -53,6 +54,7 @@ Attach a short status to a nearby item.
 **Behaviour and access.** Keep the badge as text, not a pretend button. Use data-variant for secondary, outline or destructive emphasis and include the meaning in its label.
 
 <!-- specimen:basecoat-badge html -->
+
 <div class="fltheme-components">
 <span class="badge" data-variant="secondary">Draft</span>
 </div>
@@ -66,6 +68,7 @@ Badges label, count, or qualify something already named. Keep their text short
 and do not use a badge as an unlabeled action.
 
 <!-- specimen:daisyui-badge html -->
+
 <div class="fltheme-components">
 <div class="fl-ui">
 <div aria-label="Badge treatments" class="fl-ui-row">
@@ -94,10 +97,12 @@ and do not use a badge as an unlabeled action.
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-icons-emojis -->
+
 :material-check: Source files retained.
 { .fl-source-note }
 
 :material-information-outline: Keep a written status beside the icon.
+
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/icons-emojis.md)
@@ -108,6 +113,7 @@ Mask changes an image silhouette without changing its meaning. Keep essential
 details away from the cropped edges and retain the image’s alternative text.
 
 <!-- specimen:daisyui-mask html -->
+
 <div class="fltheme-components">
 <div class="fl-ui">
 <img alt="Blue and green Vexy Lines strokes cropped to a rounded square" class="du-mask du-mask-squircle" height="240" loading="lazy" src="https://res.cloudinary.com/fontlab/image/upload/c_fill,w_320,h_320/f_auto,q_auto/vw/68daa71678eede3413b20f4e_fill-linear.png" width="240">
@@ -150,6 +156,7 @@ The sample labels name the colour roles. In a product, replace them with the
 actual status: colour should reinforce readable text.
 
 <!-- specimen:marks-semantic-badges html -->
+
 <div class="fltheme-components fl-demo-row">
 <span class="du-badge du-badge-primary">Primary</span>
 <span class="du-badge du-badge-secondary">Secondary</span>

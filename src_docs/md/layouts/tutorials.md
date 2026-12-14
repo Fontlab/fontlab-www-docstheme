@@ -15,6 +15,7 @@ compose with layers, then export. The specimen gives each stage enough space
 for an explanation without turning the sequence into four unrelated cards.
 
 <!-- specimen:tutorial-sequence -->
+
 <div class="fl-editorial" markdown="1">
 
 <article markdown="1">
@@ -31,25 +32,25 @@ source with visible differences in tone so you can inspect how a fill responds.
 
 1. Bring a source image into Vexy Lines.
 
-    The product accepts PNG, JPEG, TIFF, BMP, SVG and PDF sources. Start with one
-    image so you can compare the source and the marks produced by the fill.
+   The product accepts PNG, JPEG, TIFF, BMP, SVG and PDF sources. Start with one
+   image so you can compare the source and the marks produced by the fill.
 
-2. Choose a fill.
+1. Choose a fill.
 
-    Linear fills create engraving-like lines. Wave fills bend the strokes.
-    Halftone fills use dots. Try the same source with more than one fill before
-    you commit to a composition.
+   Linear fills create engraving-like lines. Wave fills bend the strokes.
+   Halftone fills use dots. Try the same source with more than one fill before
+   you commit to a composition.
 
-3. Compose with layers and masks.
+1. Compose with layers and masks.
 
-    Stack fills or put them in groups. Use masks to control where a fill
-    contributes to the image. Inspect both the overall composition and the
-    places where two treatments meet.
+   Stack fills or put them in groups. Use masks to control where a fill
+   contributes to the image. Inspect both the overall composition and the
+   places where two treatments meet.
 
-4. Export the artwork.
+1. Export the artwork.
 
-    SVG, PDF and EPS carry vector output. PNG and JPEG provide raster output
-    for sharing. Choose the format for the next application that will use it.
+   SVG, PDF and EPS carry vector output. PNG and JPEG provide raster output
+   for sharing. Choose the format for the next application that will use it.
 
 </div>
 
@@ -84,17 +85,18 @@ can explain the boundary, while an optional disclosure holds a longer example.
 This composition combines MaterialX Markdown with a native HTML disclosure.
 
 <!-- specimen:tutorial-reference -->
+
 ### Choose the output for the next task
 
-| Next task | Output to consider | What to inspect |
-| --- | --- | --- |
-| Continue working with vector paths | SVG | The imported paths and their appearance |
-| Place artwork in a page | PDF | Scale, clipping and the rendered result |
-| Share a raster preview | PNG or JPEG | Pixel dimensions and compression |
+| Next task                          | Output to consider | What to inspect                         |
+| ---------------------------------- | ------------------ | --------------------------------------- |
+| Continue working with vector paths | SVG                | The imported paths and their appearance |
+| Place artwork in a page            | PDF                | Scale, clipping and the rendered result |
+| Share a raster preview             | PNG or JPEG        | Pixel dimensions and compression        |
 
 !!! note "Check the destination"
-    A format name does not guarantee identical rendering in every application.
-    Open the exported file in the application that will use it.
+A format name does not guarantee identical rendering in every application.
+Open the exported file in the application that will use it.
 
 <details markdown="1">
 <summary>Example: a page illustration</summary>

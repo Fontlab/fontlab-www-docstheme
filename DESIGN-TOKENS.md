@@ -8,15 +8,15 @@ The `--fly-*` custom properties that every fly-january rule reads. SPEC.md §4 i
 contract; this file records the values, where they came from and why. The sources are
 `src/fly/tokens/`, one file per concern, every rule inside `@layer fly.tokens`:
 
-| File | Holds |
-|---|---|
-| `grid.css` | the root size and the line unit |
-| `size.css` | the three text sizes |
-| `type.css` | the typographic roles, heading sizes included |
-| `color.css` | twelve hues, greys and surfaces, light and dark |
-| `semantic.css` | accent, primary, link, status and admonition colours |
-| `materialx.css` | MaterialX `--md-*` colour and font variables, set from the above |
-| `components.css` | shared control metrics, surface borders and focus |
+| File             | Holds                                                            |
+| ---------------- | ---------------------------------------------------------------- |
+| `grid.css`       | the root size and the line unit                                  |
+| `size.css`       | the three text sizes                                             |
+| `type.css`       | the typographic roles, heading sizes included                    |
+| `color.css`      | twelve hues, greys and surfaces, light and dark                  |
+| `semantic.css`   | accent, primary, link, status and admonition colours             |
+| `materialx.css`  | MaterialX `--md-*` colour and font variables, set from the above |
+| `components.css` | shared control metrics, surface borders and focus                |
 
 `tests/fly-tokens.test.mjs` (run by `npm test`) checks every token named in this file
 exists, every colour token in the CSS is named here, every role has all its properties,
@@ -41,10 +41,10 @@ the heading table below matches the CSS, and the contrast and hue-spacing limits
 
 ## Grid
 
-| Token | Value | Meaning |
-|---|---|---|
+| Token        | Value  | Meaning                                                              |
+| ------------ | ------ | -------------------------------------------------------------------- |
 | `--fly-half` | `1rem` | half a body line; the step for every vertical length in flowing text |
-| `--fly-line` | `2rem` | the body line, 28.8px at the default root |
+| `--fly-line` | `2rem` | the body line, 28.8px at the default root                            |
 
 `html` is `90%`, `99%` from `100em` and `108%` from `125em`: MaterialX's 125%, 137.5% and
 150% times 0.72, so 1rem stays half of an 18px body's 1.6 line and wide screens scale as
@@ -62,14 +62,13 @@ in the source or put it in a code block.
 
 The prose scale has three base sizes. Table data and control labels default to 90% of body size. Card and dialog titles use a component token that defaults to the large prose size. Admonition and disclosure titles follow the body or margin-aside size.
 
-| Token | Value | px at 14.4px root | Use |
-|---|---|---|---|
-| `--fly-size-xs` | `0.9722rem` | 14 | captions, `th`, navigation, footers |
-| `--fly-size-sm` | `1.25rem` | 18 | body text |
-| `--fly-size-md` | `1.625rem` | 23.4 | lead paragraphs, blockquotes |
+| Token           | Value       | px at 14.4px root | Use                                 |
+| --------------- | ----------- | ----------------- | ----------------------------------- |
+| `--fly-size-xs` | `0.9722rem` | 14                | captions, `th`, navigation, footers |
+| `--fly-size-sm` | `1.25rem`   | 18                | body text                           |
+| `--fly-size-md` | `1.625rem`  | 23.4              | lead paragraphs, blockquotes        |
 
-Headings are fluid: `--fly-h<n>-size` is `calc(clamp(floor, base + slope, ceiling) *
-var(--fly-h<n>-scale))`, a rem floor, a rem-plus-vw slope and a rem ceiling. The technique
+Headings are fluid: `--fly-h<n>-size` is `calc(clamp(floor, base + slope, ceiling) * var(--fly-h<n>-scale))`, a rem floor, a rem-plus-vw slope and a rem ceiling. The technique
 is the `clamp(floor, base + vw, ceil)` of the fontlab-9-zvx release-notes page
 (`Marketing/src/fontlab-9-zvx/fl9-relinfo-1/release-notes/fontlab-page/style.css`), with the
 per-role unitless multiplier of the gav0zux newspaper tool
@@ -84,14 +83,14 @@ H3 sits 0.125rem above H4 throughout the range. H5 keeps its separate card-title
 
 Computed sizes in CSS px (scale 1); the browser test asserts them within 0.5px:
 
-| Heading | 390px | 1024px | 1440px | 1920px | `clamp()` |
-|---|---|---|---|---|---|
-| h1 | 37.8 | 61.4 | 86.4 | 95.0 | `2.625rem, 6vw, 6rem` |
-| h2 | 25.2 | 28.2 | 31.5 | 34.6 | `1.75rem, 1.25rem + 1vw, 2.1875rem` |
-| h3 | 18.9 | 19.8 | 19.8 | 21.8 | `1.3125rem, 1.125rem + 0.5vw, 1.375rem` |
-| h4 | 17.1 | 18.0 | 18.0 | 19.8 | `1.1875rem, 1rem + 0.5vw, 1.25rem` |
-| h5 | 25.2 | 28.2 | 31.5 | 34.6 | `1.75rem, 1.25rem + 1vw, 2.1875rem` |
-| h6 | 17.1 | 18.0 | 18.0 | 19.8 | `1.1875rem, 1rem + 0.5vw, 1.25rem` |
+| Heading | 390px | 1024px | 1440px | 1920px | `clamp()`                               |
+| ------- | ----- | ------ | ------ | ------ | --------------------------------------- |
+| h1      | 37.8  | 61.4   | 86.4   | 95.0   | `2.625rem, 6vw, 6rem`                   |
+| h2      | 25.2  | 28.2   | 31.5   | 34.6   | `1.75rem, 1.25rem + 1vw, 2.1875rem`     |
+| h3      | 18.9  | 19.8   | 19.8   | 21.8   | `1.3125rem, 1.125rem + 0.5vw, 1.375rem` |
+| h4      | 17.1  | 18.0   | 18.0   | 19.8   | `1.1875rem, 1rem + 0.5vw, 1.25rem`      |
+| h5      | 25.2  | 28.2   | 31.5   | 34.6   | `1.75rem, 1.25rem + 1vw, 2.1875rem`     |
+| h6      | 17.1  | 18.0   | 18.0   | 19.8   | `1.1875rem, 1rem + 0.5vw, 1.25rem`      |
 
 ## Typographic roles
 
@@ -102,20 +101,20 @@ Roles: `h1 h2 h3 h4 h5 h6 body lead nav table caption code`. Each has nine varia
 `--fly-table-features`, `--fly-caption-leading`, `--fly-code-tracking`. `th` uses the
 control face at caption size and weight 600. Data cells use `table`.
 
-| Role | family | weight | stretch | features | variation | size | leading | tracking |
-|---|---|---|---|---|---|---|---|---|
-| `h1` | `'polymath-display', Arial, sans-serif` | `900` | `normal` | `normal` | `normal` | `calc(clamp(2.625rem, 6vw, 6rem) * var(--fly-h1-scale))` | `round(up, 0.8em, 1rem)` | `-0.01em` |
-| `h2` | `'polymath', Arial, sans-serif` | `500` | `normal` | `normal` | `normal` | `calc(clamp(1.75rem, 1.25rem + 1vw, 2.1875rem) * var(--fly-h2-scale))` | `round(up, 1em, 1rem)` | `0` |
-| `h3` | `var(--fly-nav-family)` | `400` | `var(--fly-nav-stretch)` | `normal` | `var(--fly-nav-variation)` | `calc(clamp(1.1875rem, 1rem + 0.5vw, 1.25rem) * var(--fly-h3-scale))` | `round(up, 1.3em, 1rem)` | `0` |
-| `h4` | `var(--fly-nav-family)` | `300` | `var(--fly-nav-stretch)` | `normal` | `var(--fly-nav-variation)` | `calc(clamp(1.1875rem, 1rem + 0.5vw, 1.25rem) * var(--fly-h4-scale))` | `round(up, 1.3em, 1rem)` | `0` |
-| `h5` | `var(--fly-sans-family)` | `400` | `normal` | `normal` | `normal` | `calc(clamp(1.75rem, 1.25rem + 1vw, 2.1875rem) * var(--fly-h5-scale))` | `round(up, 1.1em, 1rem)` | `0` |
-| `h6` | `var(--fly-sans-family)` | `500` | `var(--fly-sans-stretch)` | `normal` | `'slnt' 0` | `calc(clamp(1.1875rem, 1rem + 0.5vw, 1.25rem) * var(--fly-h6-scale))` | `var(--fly-line)` | `0` |
-| `body` | `'sole-serif-small-variable', Georgia, serif` | `400` | `normal` | `normal` | `normal` | `calc(var(--fly-size-sm) * var(--fly-body-scale))` | `var(--fly-line)` | `0` |
-| `lead` | `var(--fly-h2-family)` | `500` | `normal` | `normal` | `normal` | `calc(var(--fly-size-md) * var(--fly-lead-scale))` | `var(--fly-line)` | `0` |
-| `nav` | `'grtsk-vf', Arial, sans-serif` | `400` | `60%` | `normal` | `'wdth' 60, 'slnt' 0` | `calc(var(--fly-size-xs) * var(--fly-nav-scale))` | `1.25` | `0` |
-| `table` | `var(--fly-body-family)` | `var(--fly-body-weight)` | `var(--fly-body-stretch)` | `var(--fly-body-features)` | `var(--fly-body-variation)` | `calc(var(--fly-body-size) * 0.9 * var(--fly-table-scale))` | `1.3` | `0` |
-| `caption` | `var(--fly-nav-family)` | `500` | `var(--fly-nav-stretch)` | `normal` | `var(--fly-nav-variation)` | `calc(var(--fly-size-xs) * var(--fly-caption-scale))` | `1.35` | `0` |
-| `code` | `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` | `400` | `normal` | `normal` | `normal` | `calc(var(--fly-size-xs) * var(--fly-code-scale))` | `1.5` | `0` |
+| Role      | family                                                     | weight                   | stretch                   | features                   | variation                   | size                                                                   | leading                  | tracking  |
+| --------- | ---------------------------------------------------------- | ------------------------ | ------------------------- | -------------------------- | --------------------------- | ---------------------------------------------------------------------- | ------------------------ | --------- |
+| `h1`      | `'polymath-display', Arial, sans-serif`                    | `900`                    | `normal`                  | `normal`                   | `normal`                    | `calc(clamp(2.625rem, 6vw, 6rem) * var(--fly-h1-scale))`               | `round(up, 0.8em, 1rem)` | `-0.01em` |
+| `h2`      | `'polymath', Arial, sans-serif`                            | `500`                    | `normal`                  | `normal`                   | `normal`                    | `calc(clamp(1.75rem, 1.25rem + 1vw, 2.1875rem) * var(--fly-h2-scale))` | `round(up, 1em, 1rem)`   | `0`       |
+| `h3`      | `var(--fly-nav-family)`                                    | `400`                    | `var(--fly-nav-stretch)`  | `normal`                   | `var(--fly-nav-variation)`  | `calc(clamp(1.1875rem, 1rem + 0.5vw, 1.25rem) * var(--fly-h3-scale))`  | `round(up, 1.3em, 1rem)` | `0`       |
+| `h4`      | `var(--fly-nav-family)`                                    | `300`                    | `var(--fly-nav-stretch)`  | `normal`                   | `var(--fly-nav-variation)`  | `calc(clamp(1.1875rem, 1rem + 0.5vw, 1.25rem) * var(--fly-h4-scale))`  | `round(up, 1.3em, 1rem)` | `0`       |
+| `h5`      | `var(--fly-sans-family)`                                   | `400`                    | `normal`                  | `normal`                   | `normal`                    | `calc(clamp(1.75rem, 1.25rem + 1vw, 2.1875rem) * var(--fly-h5-scale))` | `round(up, 1.1em, 1rem)` | `0`       |
+| `h6`      | `var(--fly-sans-family)`                                   | `500`                    | `var(--fly-sans-stretch)` | `normal`                   | `'slnt' 0`                  | `calc(clamp(1.1875rem, 1rem + 0.5vw, 1.25rem) * var(--fly-h6-scale))`  | `var(--fly-line)`        | `0`       |
+| `body`    | `'sole-serif-small-variable', Georgia, serif`              | `400`                    | `normal`                  | `normal`                   | `normal`                    | `calc(var(--fly-size-sm) * var(--fly-body-scale))`                     | `var(--fly-line)`        | `0`       |
+| `lead`    | `var(--fly-h2-family)`                                     | `500`                    | `normal`                  | `normal`                   | `normal`                    | `calc(var(--fly-size-md) * var(--fly-lead-scale))`                     | `var(--fly-line)`        | `0`       |
+| `nav`     | `'grtsk-vf', Arial, sans-serif`                            | `400`                    | `60%`                     | `normal`                   | `'wdth' 60, 'slnt' 0`       | `calc(var(--fly-size-xs) * var(--fly-nav-scale))`                      | `1.25`                   | `0`       |
+| `table`   | `var(--fly-body-family)`                                   | `var(--fly-body-weight)` | `var(--fly-body-stretch)` | `var(--fly-body-features)` | `var(--fly-body-variation)` | `calc(var(--fly-body-size) * 0.9 * var(--fly-table-scale))`            | `1.3`                    | `0`       |
+| `caption` | `var(--fly-nav-family)`                                    | `500`                    | `var(--fly-nav-stretch)`  | `normal`                   | `var(--fly-nav-variation)`  | `calc(var(--fly-size-xs) * var(--fly-caption-scale))`                  | `1.35`                   | `0`       |
+| `code`    | `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` | `400`                    | `normal`                  | `normal`                   | `normal`                    | `calc(var(--fly-size-xs) * var(--fly-code-scale))`                     | `1.5`                    | `0`       |
 
 Every `-scale` is `1`. Leadings in flowing text are whole multiples of `1rem`: `body`,
 `lead` and `h6` take `var(--fly-line)`; `h1`–`h5` round their design leading
@@ -139,29 +138,29 @@ the adjust. `mono` is always `--fly-mono-adjust` times the text around it. `--fl
 `em` font-style; the `em` role's `style` property sets it (`italic`). The `sans` role sets the
 values of `--fly-sans-family`, `-stretch`, `-variation` and `-adjust`:
 
-| Role | family | weight | adjust |
-|---|---|---|---|
-| `em` | `var(--fly-sans-family)` | `550` | `0.95` |
-| `strong` | `var(--fly-sans-family)` | `550` | `0.95` |
-| `mono` | `var(--fly-code-family)` | `400` | `0.95` |
+| Role     | family                   | weight | adjust |
+| -------- | ------------------------ | ------ | ------ |
+| `em`     | `var(--fly-sans-family)` | `550`  | `0.95` |
+| `strong` | `var(--fly-sans-family)` | `550`  | `0.95` |
+| `mono`   | `var(--fly-code-family)` | `400`  | `0.95` |
 
 Faces outside the roles, used by the rules in `src/fly/`:
 
-| Token | Value | Use |
-|---|---|---|
-| `--fly-body-ratio` | `1.6` | `.md-typeset` line-height as a ratio, inherited by smaller nested text (paragraphs get `--fly-body-leading`) |
-| `--fly-sans-family` | `'grtsk-vf', Arial, sans-serif` | inline sans runs (links, strong, em, mark), h6 |
-| `--fly-sans-stretch` | `90%` | width of the inline sans and of h6 |
-| `--fly-sans-variation` | `'slnt' 0` | the root's variation settings; h3/h4 below 60em |
-| `--fly-sans-adjust` | `0.95` | inline sans size relative to the text around it |
-| `--fly-button-family` | `var(--fly-control-font)` | button family |
-| `--fly-button-size` | `var(--fly-control-size)` | default button label size |
-| `--fly-button-weight` | `var(--fly-control-weight)` | button label weight |
-| `--fly-button-tracking` | `normal` | button letter-spacing |
-| `--fly-ui-family` | `system-ui, sans-serif` | search results, drawer close button |
-| `--fly-icon-family` | `'Material Symbols Outlined'` | palette toggle, arrows |
-| `--fly-nav-current-weight` | `600` | the current page in L1, the page title over L2 |
-| `--fly-nav-section-weight` | `500` | the current section in L2 |
+| Token                      | Value                           | Use                                                                                                          |
+| -------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| `--fly-body-ratio`         | `1.6`                           | `.md-typeset` line-height as a ratio, inherited by smaller nested text (paragraphs get `--fly-body-leading`) |
+| `--fly-sans-family`        | `'grtsk-vf', Arial, sans-serif` | inline sans runs (links, strong, em, mark), h6                                                               |
+| `--fly-sans-stretch`       | `90%`                           | width of the inline sans and of h6                                                                           |
+| `--fly-sans-variation`     | `'slnt' 0`                      | the root's variation settings; h3/h4 below 60em                                                              |
+| `--fly-sans-adjust`        | `0.95`                          | inline sans size relative to the text around it                                                              |
+| `--fly-button-family`      | `var(--fly-control-font)`       | button family                                                                                                |
+| `--fly-button-size`        | `var(--fly-control-size)`       | default button label size                                                                                    |
+| `--fly-button-weight`      | `var(--fly-control-weight)`     | button label weight                                                                                          |
+| `--fly-button-tracking`    | `normal`                        | button letter-spacing                                                                                        |
+| `--fly-ui-family`          | `system-ui, sans-serif`         | search results, drawer close button                                                                          |
+| `--fly-icon-family`        | `'Material Symbols Outlined'`   | palette toggle, arrows                                                                                       |
+| `--fly-nav-current-weight` | `600`                           | the current page in L1, the page title over L2                                                               |
+| `--fly-nav-section-weight` | `500`                           | the current section in L2                                                                                    |
 
 ## Components
 
@@ -170,22 +169,22 @@ and prefixed daisyUI inside `.md-typeset .fltheme-components`. The default butto
 and text-entry field height is at least 44px. Button variants
 can change height while retaining the shared family and weight.
 
-| Token | Default | Applies to |
-|---|---|---|
-| `--fly-control-height` | `max(44px, 3rem)` | standard buttons, single-line fields and minimum tab height |
-| `--fly-control-radius` | `0.5rem` | standard buttons, text fields, badges and keycaps |
-| `--fly-control-font` | `var(--fly-sans-family)` | controls, labels and component titles |
-| `--fly-control-size` | 90% of body size | default control text |
-| `--fly-control-weight` | `500` | labels and buttons |
-| `--fly-selection` | `var(--fly-ink)` | primary actions, selected tabs, choice marks and range fill |
-| `--fly-control-border` | 58% ink mixed into paper 3 in sRGB | controls that need a visible boundary |
-| `--fly-surface-raised` | `var(--fly-paper-2)` | cards, modal panels and quiet fills |
-| `--fly-focus-ring` | `var(--fly-accent-text)` | 2px keyboard outline on buttons and fields |
-| `--fly-card-padding` | `var(--fly-half)` | inset for cards and related panels |
-| `--fly-card-radius` | `0.75rem` | cards and modal panels |
-| `--fly-card-border` | 35% ink mixed into paper 3 in sRGB | surface outlines |
-| `--fly-card-title-size` | `var(--fly-size-md)` | card, alert and dialog titles in the control face at weight 600 |
-| `--fly-dialog-width` | `28rem` | preferred modal panel width, limited by the available viewport |
+| Token                   | Default                            | Applies to                                                      |
+| ----------------------- | ---------------------------------- | --------------------------------------------------------------- |
+| `--fly-control-height`  | `max(44px, 3rem)`                  | standard buttons, single-line fields and minimum tab height     |
+| `--fly-control-radius`  | `0.5rem`                           | standard buttons, text fields, badges and keycaps               |
+| `--fly-control-font`    | `var(--fly-sans-family)`           | controls, labels and component titles                           |
+| `--fly-control-size`    | 90% of body size                   | default control text                                            |
+| `--fly-control-weight`  | `500`                              | labels and buttons                                              |
+| `--fly-selection`       | `var(--fly-ink)`                   | primary actions, selected tabs, choice marks and range fill     |
+| `--fly-control-border`  | 58% ink mixed into paper 3 in sRGB | controls that need a visible boundary                           |
+| `--fly-surface-raised`  | `var(--fly-paper-2)`               | cards, modal panels and quiet fills                             |
+| `--fly-focus-ring`      | `var(--fly-accent-text)`           | 2px keyboard outline on buttons and fields                      |
+| `--fly-card-padding`    | `var(--fly-half)`                  | inset for cards and related panels                              |
+| `--fly-card-radius`     | `0.75rem`                          | cards and modal panels                                          |
+| `--fly-card-border`     | 35% ink mixed into paper 3 in sRGB | surface outlines                                                |
+| `--fly-card-title-size` | `var(--fly-size-md)`               | card, alert and dialog titles in the control face at weight 600 |
+| `--fly-dialog-width`    | `28rem`                            | preferred modal panel width, limited by the available viewport  |
 
 Colour aliases resolve on the active scheme or hue. The control border targets
 at least 3:1 on the canvas and raised paper, while surface outlines target 1.5:1
@@ -196,19 +195,19 @@ on the canvas.
 `src/fly/tokens/layout.css` holds the sheet geometry the layout layer reads (the
 prototype's values):
 
-| Token | Value | Use |
-|---|---|---|
-| `--fly-rail` | `clamp(13.8889rem, 17vw, 25rem)` | full L1 rail; the L2 width from 100em |
-| `--fly-part-rail` | `clamp(12.5rem, 15vw, 19.4444rem)` | L2 rail |
-| `--fly-sliver` | `clamp(4.1667rem, 5vw, 6.9444rem)`; `10rem` at 76.25em–100em | exposed part of L1 under an extended L2 |
-| `--fly-l1` | `var(--fly-rail)`; sliver, rail or `0.5208rem` per width | the L1 width L2 starts after |
-| `--fly-l1-reveal` | `var(--fly-rail)` | exposed L1 width when L2 retracts |
-| `--fly-notch` | `var(--fly-size-sm)` | heading permalink notch height |
-| `--fly-margin-col` | `clamp(11.1111rem, 20cqi, 20.8333rem)` | the margin column (`--m`) from 66.67rem of canvas; the blog post layout takes half of `--fly-post-bar` off it |
-| `--fly-bar-h` | `3.8889rem` | the global bar's height (56px at the default root); sticky rails and anchors clear it |
-| `--fly-post-bar` | `16.8rem` | the blog post sidebar's width; half comes off each margin so the post's text column matches other pages |
-| `--fly-h1-measure` | `16ch` | H1 maximum width |
-| `--fly-h2-measure` | `20ch` | H2 maximum width from 76.25em |
+| Token              | Value                                                        | Use                                                                                                           |
+| ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| `--fly-rail`       | `clamp(13.8889rem, 17vw, 25rem)`                             | full L1 rail; the L2 width from 100em                                                                         |
+| `--fly-part-rail`  | `clamp(12.5rem, 15vw, 19.4444rem)`                           | L2 rail                                                                                                       |
+| `--fly-sliver`     | `clamp(4.1667rem, 5vw, 6.9444rem)`; `10rem` at 76.25em–100em | exposed part of L1 under an extended L2                                                                       |
+| `--fly-l1`         | `var(--fly-rail)`; sliver, rail or `0.5208rem` per width     | the L1 width L2 starts after                                                                                  |
+| `--fly-l1-reveal`  | `var(--fly-rail)`                                            | exposed L1 width when L2 retracts                                                                             |
+| `--fly-notch`      | `var(--fly-size-sm)`                                         | heading permalink notch height                                                                                |
+| `--fly-margin-col` | `clamp(11.1111rem, 20cqi, 20.8333rem)`                       | the margin column (`--m`) from 66.67rem of canvas; the blog post layout takes half of `--fly-post-bar` off it |
+| `--fly-bar-h`      | `3.8889rem`                                                  | the global bar's height (56px at the default root); sticky rails and anchors clear it                         |
+| `--fly-post-bar`   | `16.8rem`                                                    | the blog post sidebar's width; half comes off each margin so the post's text column matches other pages       |
+| `--fly-h1-measure` | `16ch`                                                       | H1 maximum width                                                                                              |
+| `--fly-h2-measure` | `20ch`                                                       | H2 maximum width from 76.25em                                                                                 |
 
 Both measures are also the `measure` property of the `h1` and `h2` roles: a site, preset or page
 sets `roles: {h1: {measure: 12ch}}` (a plain length in ch, rem, em, px or %, or `none`) and the fly plugin writes
@@ -272,133 +271,132 @@ scrolls in its own column.
 - **Dark scheme**: leads +0.05 lightness, 90% chroma (vivid fills on dark paper glare);
   soft is the text colour, at least L 0.80 and above the lead, reaching 4.75:1 on the dark
   `--fly-paper-3`; deep is the darker fill; tint is L 0.30, a coloured dark wash.
-- **Fallbacks**: every OKLCH value lies inside sRGB, so the `@supports not (color: oklch(0%
-  0 0))` hex values are the same colours, not approximations (test: ΔE(OK) ≤ 0.005).
+- **Fallbacks**: every OKLCH value lies inside sRGB, so the `@supports not (color: oklch(0% 0 0))` hex values are the same colours, not approximations (test: ΔE(OK) ≤ 0.005).
 - The spacing limit (ΔE(OK) ≥ 0.08) applies to the lead colours of adjacent hues, rose
   wrapping to cherry. The variants are not held to it: tints are meant to be quiet.
 
 ### Hues, light scheme
 
-| Hue | Lead | Soft | Deep | Tint |
-|---|---|---|---|---|
-| cherry | `--fly-cherry`<br>`oklch(60% 0.231 25)` #ea1e2f | `--fly-cherry-soft`<br>`oklch(72% 0.131 25)` #eb827a | `--fly-cherry-deep`<br>`oklch(52% 0.194 25)` #bf1e28 | `--fly-cherry-tint`<br>`oklch(96.5% 0.015 25)` #fef0ee |
+| Hue       | Lead                                               | Soft                                                    | Deep                                                      | Tint                                                      |
+| --------- | -------------------------------------------------- | ------------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------- |
+| cherry    | `--fly-cherry`<br>`oklch(60% 0.231 25)` #ea1e2f    | `--fly-cherry-soft`<br>`oklch(72% 0.131 25)` #eb827a    | `--fly-cherry-deep`<br>`oklch(52% 0.194 25)` #bf1e28      | `--fly-cherry-tint`<br>`oklch(96.5% 0.015 25)` #fef0ee    |
 | tangerine | `--fly-tangerine`<br>`oklch(70% 0.181 48)` #f5741d | `--fly-tangerine-soft`<br>`oklch(82% 0.083 48)` #f1b495 | `--fly-tangerine-deep`<br>`oklch(56.6% 0.142 48)` #b7571a | `--fly-tangerine-tint`<br>`oklch(96.5% 0.017 48)` #fef0ea |
-| amber | `--fly-amber`<br>`oklch(80% 0.158 78)` #f5af26 | `--fly-amber-soft`<br>`oklch(92% 0.053 78)` #f8e1be | `--fly-amber-deep`<br>`oklch(55.7% 0.107 78)` #966b19 | `--fly-amber-tint`<br>`oklch(96.5% 0.027 78)` #fef2e0 |
-| lime | `--fly-lime`<br>`oklch(80% 0.199 128)` #98d425 | `--fly-lime-soft`<br>`oklch(92% 0.14 128)` #caf68e | `--fly-lime-deep`<br>`oklch(54.4% 0.131 128)` #597d19 | `--fly-lime-tint`<br>`oklch(96.5% 0.03 128)` #eef8e2 |
-| emerald | `--fly-emerald`<br>`oklch(66% 0.142 160)` #1eac73 | `--fly-emerald-soft`<br>`oklch(78% 0.132 160)` #5fd19a | `--fly-emerald-deep`<br>`oklch(54% 0.112 160)` #1d8258 | `--fly-emerald-tint`<br>`oklch(96.5% 0.03 160)` #e3faed |
-| teal | `--fly-teal`<br>`oklch(62% 0.101 195)` #1a9999 | `--fly-teal-soft`<br>`oklch(74% 0.095 195)` #57bebd | `--fly-teal-deep`<br>`oklch(54% 0.085 195)` #1c7e7e | `--fly-teal-tint`<br>`oklch(96.5% 0.03 195)` #ddfafa |
-| sky | `--fly-sky`<br>`oklch(68% 0.129 230)` #1fa6d8 | `--fly-sky-soft`<br>`oklch(80% 0.095 230)` #7ac9ef | `--fly-sky-deep`<br>`oklch(54.7% 0.1 230)` #1d7ba0 | `--fly-sky-tint`<br>`oklch(96.5% 0.019 230)` #e7f6fe |
-| cobalt | `--fly-cobalt`<br>`oklch(56% 0.197 258)` #126ee5 | `--fly-cobalt-soft`<br>`oklch(68% 0.128 258)` #6599e6 | `--fly-cobalt-deep`<br>`oklch(48% 0.164 258)` #1259b8 | `--fly-cobalt-tint`<br>`oklch(96.5% 0.015 258)` #edf4fe |
-| indigo | `--fly-indigo`<br>`oklch(52% 0.259 278)` #543df8 | `--fly-indigo-soft`<br>`oklch(64% 0.14 278)` #7981df | `--fly-indigo-deep`<br>`oklch(44% 0.2 278)` #4136bc | `--fly-indigo-tint`<br>`oklch(96.5% 0.015 278)` #f1f3fe |
-| violet | `--fly-violet`<br>`oklch(56% 0.27 305)` #9b23ef | `--fly-violet-soft`<br>`oklch(68% 0.14 305)` #ad80dd | `--fly-violet-deep`<br>`oklch(48% 0.2 305)` #792fb5 | `--fly-violet-tint`<br>`oklch(96.5% 0.019 305)` #f6f0fe |
-| magenta | `--fly-magenta`<br>`oklch(62% 0.256 340)` #e01eb5 | `--fly-magenta-soft`<br>`oklch(74% 0.14 340)` #e486c6 | `--fly-magenta-deep`<br>`oklch(54% 0.2 340)` #b42c92 | `--fly-magenta-tint`<br>`oklch(96.5% 0.021 340)` #feeef8 |
-| rose | `--fly-rose`<br>`oklch(68% 0.21 5)` #fb4f87 | `--fly-rose-soft`<br>`oklch(80% 0.09 5)` #f0a6b6 | `--fly-rose-deep`<br>`oklch(57.9% 0.2 5)` #d2306a | `--fly-rose-tint`<br>`oklch(96.5% 0.016 5)` #feeff2 |
+| amber     | `--fly-amber`<br>`oklch(80% 0.158 78)` #f5af26     | `--fly-amber-soft`<br>`oklch(92% 0.053 78)` #f8e1be     | `--fly-amber-deep`<br>`oklch(55.7% 0.107 78)` #966b19     | `--fly-amber-tint`<br>`oklch(96.5% 0.027 78)` #fef2e0     |
+| lime      | `--fly-lime`<br>`oklch(80% 0.199 128)` #98d425     | `--fly-lime-soft`<br>`oklch(92% 0.14 128)` #caf68e      | `--fly-lime-deep`<br>`oklch(54.4% 0.131 128)` #597d19     | `--fly-lime-tint`<br>`oklch(96.5% 0.03 128)` #eef8e2      |
+| emerald   | `--fly-emerald`<br>`oklch(66% 0.142 160)` #1eac73  | `--fly-emerald-soft`<br>`oklch(78% 0.132 160)` #5fd19a  | `--fly-emerald-deep`<br>`oklch(54% 0.112 160)` #1d8258    | `--fly-emerald-tint`<br>`oklch(96.5% 0.03 160)` #e3faed   |
+| teal      | `--fly-teal`<br>`oklch(62% 0.101 195)` #1a9999     | `--fly-teal-soft`<br>`oklch(74% 0.095 195)` #57bebd     | `--fly-teal-deep`<br>`oklch(54% 0.085 195)` #1c7e7e       | `--fly-teal-tint`<br>`oklch(96.5% 0.03 195)` #ddfafa      |
+| sky       | `--fly-sky`<br>`oklch(68% 0.129 230)` #1fa6d8      | `--fly-sky-soft`<br>`oklch(80% 0.095 230)` #7ac9ef      | `--fly-sky-deep`<br>`oklch(54.7% 0.1 230)` #1d7ba0        | `--fly-sky-tint`<br>`oklch(96.5% 0.019 230)` #e7f6fe      |
+| cobalt    | `--fly-cobalt`<br>`oklch(56% 0.197 258)` #126ee5   | `--fly-cobalt-soft`<br>`oklch(68% 0.128 258)` #6599e6   | `--fly-cobalt-deep`<br>`oklch(48% 0.164 258)` #1259b8     | `--fly-cobalt-tint`<br>`oklch(96.5% 0.015 258)` #edf4fe   |
+| indigo    | `--fly-indigo`<br>`oklch(52% 0.259 278)` #543df8   | `--fly-indigo-soft`<br>`oklch(64% 0.14 278)` #7981df    | `--fly-indigo-deep`<br>`oklch(44% 0.2 278)` #4136bc       | `--fly-indigo-tint`<br>`oklch(96.5% 0.015 278)` #f1f3fe   |
+| violet    | `--fly-violet`<br>`oklch(56% 0.27 305)` #9b23ef    | `--fly-violet-soft`<br>`oklch(68% 0.14 305)` #ad80dd    | `--fly-violet-deep`<br>`oklch(48% 0.2 305)` #792fb5       | `--fly-violet-tint`<br>`oklch(96.5% 0.019 305)` #f6f0fe   |
+| magenta   | `--fly-magenta`<br>`oklch(62% 0.256 340)` #e01eb5  | `--fly-magenta-soft`<br>`oklch(74% 0.14 340)` #e486c6   | `--fly-magenta-deep`<br>`oklch(54% 0.2 340)` #b42c92      | `--fly-magenta-tint`<br>`oklch(96.5% 0.021 340)` #feeef8  |
+| rose      | `--fly-rose`<br>`oklch(68% 0.21 5)` #fb4f87        | `--fly-rose-soft`<br>`oklch(80% 0.09 5)` #f0a6b6        | `--fly-rose-deep`<br>`oklch(57.9% 0.2 5)` #d2306a         | `--fly-rose-tint`<br>`oklch(96.5% 0.016 5)` #feeff2       |
 
 ### Hues, dark scheme
 
-| Hue | Lead | Soft | Deep | Tint |
-|---|---|---|---|---|
-| cherry | `--fly-cherry`<br>`oklch(65% 0.212 25)` #f54647 | `--fly-cherry-soft`<br>`oklch(80% 0.097 25)` #f6a59e | `--fly-cherry-deep`<br>`oklch(46% 0.168 25)` #a11b22 | `--fly-cherry-tint`<br>`oklch(30% 0.05 25)` #442321 |
-| tangerine | `--fly-tangerine`<br>`oklch(75% 0.147 48)` #f88e55 | `--fly-tangerine-soft`<br>`oklch(81% 0.1 48)` #f7ad88 | `--fly-tangerine-deep`<br>`oklch(56% 0.137 48)` #b3571e | `--fly-tangerine-tint`<br>`oklch(30% 0.05 48)` #422617 |
-| amber | `--fly-amber`<br>`oklch(85% 0.124 78)` #fac36a | `--fly-amber-soft`<br>`oklch(91% 0.068 78)` #fbddaf | `--fly-amber-deep`<br>`oklch(66% 0.124 78)` #bb8727 | `--fly-amber-tint`<br>`oklch(30% 0.05 78)` #3c2a0d |
-| lime | `--fly-lime`<br>`oklch(85% 0.2 128)` #a7e53d | `--fly-lime-soft`<br>`oklch(91% 0.17 128)` #c0f673 | `--fly-lime-deep`<br>`oklch(66% 0.155 128)` #76a329 | `--fly-lime-tint`<br>`oklch(30% 0.05 128)` #263316 |
-| emerald | `--fly-emerald`<br>`oklch(71% 0.145 160)` #33bc82 | `--fly-emerald-soft`<br>`oklch(80% 0.154 160)` #4cdb9b | `--fly-emerald-deep`<br>`oklch(52% 0.106 160)` #1e7b53 | `--fly-emerald-tint`<br>`oklch(30% 0.05 160)` #143525 |
-| teal | `--fly-teal`<br>`oklch(67% 0.103 195)` #2fa9a9 | `--fly-teal-soft`<br>`oklch(80% 0.116 195)` #4cd5d5 | `--fly-teal-deep`<br>`oklch(48% 0.074 195)` #1a6a6a | `--fly-teal-tint`<br>`oklch(30% 0.046 195)` #083535 |
-| sky | `--fly-sky`<br>`oklch(73% 0.131 230)` #34b6ea | `--fly-sky-soft`<br>`oklch(80% 0.107 230)` #6ecbf5 | `--fly-sky-deep`<br>`oklch(54% 0.097 230)` #1f789c | `--fly-sky-tint`<br>`oklch(30% 0.05 230)` #0d3242 |
-| cobalt | `--fly-cobalt`<br>`oklch(61% 0.192 258)` #2b7ff3 | `--fly-cobalt-soft`<br>`oklch(80% 0.086 258)` #9bc0f5 | `--fly-cobalt-deep`<br>`oklch(42% 0.14 258)` #104a97 | `--fly-cobalt-tint`<br>`oklch(30% 0.05 258)` #1e2e47 |
-| indigo | `--fly-indigo`<br>`oklch(57% 0.216 278)` #615df2 | `--fly-indigo-soft`<br>`oklch(80% 0.087 278)` #b0b9f6 | `--fly-indigo-deep`<br>`oklch(42% 0.2 278)` #3d2fb6 | `--fly-indigo-tint`<br>`oklch(30% 0.05 278)` #282b47 |
-| violet | `--fly-violet`<br>`oklch(61% 0.24 305)` #a64bf3 | `--fly-violet-soft`<br>`oklch(80% 0.107 305)` #ceacf5 | `--fly-violet-deep`<br>`oklch(42% 0.197 305)` #6719a0 | `--fly-violet-tint`<br>`oklch(30% 0.05 305)` #342742 |
-| magenta | `--fly-magenta`<br>`oklch(67% 0.25 340)` #f03cc4 | `--fly-magenta-soft`<br>`oklch(80% 0.133 340)` #f69bd9 | `--fly-magenta-deep`<br>`oklch(48% 0.188 340)` #9c1c7e | `--fly-magenta-tint`<br>`oklch(30% 0.05 340)` #3e2336 |
-| rose | `--fly-rose`<br>`oklch(73% 0.158 5)` #f7799a | `--fly-rose-soft`<br>`oklch(80% 0.102 5)` #f6a2b5 | `--fly-rose-deep`<br>`oklch(54% 0.195 5)` #c3245f | `--fly-rose-tint`<br>`oklch(30% 0.05 5)` #43232a |
+| Hue       | Lead                                               | Soft                                                   | Deep                                                    | Tint                                                   |
+| --------- | -------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------ |
+| cherry    | `--fly-cherry`<br>`oklch(65% 0.212 25)` #f54647    | `--fly-cherry-soft`<br>`oklch(80% 0.097 25)` #f6a59e   | `--fly-cherry-deep`<br>`oklch(46% 0.168 25)` #a11b22    | `--fly-cherry-tint`<br>`oklch(30% 0.05 25)` #442321    |
+| tangerine | `--fly-tangerine`<br>`oklch(75% 0.147 48)` #f88e55 | `--fly-tangerine-soft`<br>`oklch(81% 0.1 48)` #f7ad88  | `--fly-tangerine-deep`<br>`oklch(56% 0.137 48)` #b3571e | `--fly-tangerine-tint`<br>`oklch(30% 0.05 48)` #422617 |
+| amber     | `--fly-amber`<br>`oklch(85% 0.124 78)` #fac36a     | `--fly-amber-soft`<br>`oklch(91% 0.068 78)` #fbddaf    | `--fly-amber-deep`<br>`oklch(66% 0.124 78)` #bb8727     | `--fly-amber-tint`<br>`oklch(30% 0.05 78)` #3c2a0d     |
+| lime      | `--fly-lime`<br>`oklch(85% 0.2 128)` #a7e53d       | `--fly-lime-soft`<br>`oklch(91% 0.17 128)` #c0f673     | `--fly-lime-deep`<br>`oklch(66% 0.155 128)` #76a329     | `--fly-lime-tint`<br>`oklch(30% 0.05 128)` #263316     |
+| emerald   | `--fly-emerald`<br>`oklch(71% 0.145 160)` #33bc82  | `--fly-emerald-soft`<br>`oklch(80% 0.154 160)` #4cdb9b | `--fly-emerald-deep`<br>`oklch(52% 0.106 160)` #1e7b53  | `--fly-emerald-tint`<br>`oklch(30% 0.05 160)` #143525  |
+| teal      | `--fly-teal`<br>`oklch(67% 0.103 195)` #2fa9a9     | `--fly-teal-soft`<br>`oklch(80% 0.116 195)` #4cd5d5    | `--fly-teal-deep`<br>`oklch(48% 0.074 195)` #1a6a6a     | `--fly-teal-tint`<br>`oklch(30% 0.046 195)` #083535    |
+| sky       | `--fly-sky`<br>`oklch(73% 0.131 230)` #34b6ea      | `--fly-sky-soft`<br>`oklch(80% 0.107 230)` #6ecbf5     | `--fly-sky-deep`<br>`oklch(54% 0.097 230)` #1f789c      | `--fly-sky-tint`<br>`oklch(30% 0.05 230)` #0d3242      |
+| cobalt    | `--fly-cobalt`<br>`oklch(61% 0.192 258)` #2b7ff3   | `--fly-cobalt-soft`<br>`oklch(80% 0.086 258)` #9bc0f5  | `--fly-cobalt-deep`<br>`oklch(42% 0.14 258)` #104a97    | `--fly-cobalt-tint`<br>`oklch(30% 0.05 258)` #1e2e47   |
+| indigo    | `--fly-indigo`<br>`oklch(57% 0.216 278)` #615df2   | `--fly-indigo-soft`<br>`oklch(80% 0.087 278)` #b0b9f6  | `--fly-indigo-deep`<br>`oklch(42% 0.2 278)` #3d2fb6     | `--fly-indigo-tint`<br>`oklch(30% 0.05 278)` #282b47   |
+| violet    | `--fly-violet`<br>`oklch(61% 0.24 305)` #a64bf3    | `--fly-violet-soft`<br>`oklch(80% 0.107 305)` #ceacf5  | `--fly-violet-deep`<br>`oklch(42% 0.197 305)` #6719a0   | `--fly-violet-tint`<br>`oklch(30% 0.05 305)` #342742   |
+| magenta   | `--fly-magenta`<br>`oklch(67% 0.25 340)` #f03cc4   | `--fly-magenta-soft`<br>`oklch(80% 0.133 340)` #f69bd9 | `--fly-magenta-deep`<br>`oklch(48% 0.188 340)` #9c1c7e  | `--fly-magenta-tint`<br>`oklch(30% 0.05 340)` #3e2336  |
+| rose      | `--fly-rose`<br>`oklch(73% 0.158 5)` #f7799a       | `--fly-rose-soft`<br>`oklch(80% 0.102 5)` #f6a2b5      | `--fly-rose-deep`<br>`oklch(54% 0.195 5)` #c3245f       | `--fly-rose-tint`<br>`oklch(30% 0.05 5)` #43232a       |
 
 ### Checks
 
 Contrast against `--fly-paper-3` (light #fefefe, dark #1d1e1f) and OKLab distance between
 each lead and the next hue's lead:
 
-| Hue | deep on light paper-3 | soft on dark paper-3 | ΔE to next hue, light | ΔE to next hue, dark |
-|---|---|---|---|---|
-| cherry | 6.04:1 | 8.60:1 | 0.138 (tangerine) | 0.138 (tangerine) |
-| tangerine | 4.76:1 | 8.98:1 | 0.135 (amber) | 0.124 (amber) |
-| amber | 4.74:1 | 12.72:1 | 0.155 (lime) | 0.153 (lime) |
-| lime | 4.74:1 | 13.29:1 | 0.177 (emerald) | 0.177 (emerald) |
-| emerald | 4.74:1 | 9.51:1 | 0.092 (teal) | 0.094 (teal) |
-| teal | 4.81:1 | 9.36:1 | 0.095 (sky) | 0.096 (sky) |
-| sky | 4.76:1 | 9.14:1 | 0.158 (cobalt) | 0.155 (cobalt) |
-| cobalt | 6.63:1 | 8.94:1 | 0.108 (indigo) | 0.085 (indigo) |
-| indigo | 8.36:1 | 8.82:1 | 0.130 (violet) | 0.116 (violet) |
-| violet | 7.22:1 | 8.63:1 | 0.170 (magenta) | 0.159 (magenta) |
-| magenta | 5.62:1 | 8.43:1 | 0.126 (rose) | 0.140 (rose) |
-| rose | 4.75:1 | 8.55:1 | 0.113 (cherry) | 0.116 (cherry) |
+| Hue       | deep on light paper-3 | soft on dark paper-3 | ΔE to next hue, light | ΔE to next hue, dark |
+| --------- | --------------------- | -------------------- | --------------------- | -------------------- |
+| cherry    | 6.04:1                | 8.60:1               | 0.138 (tangerine)     | 0.138 (tangerine)    |
+| tangerine | 4.76:1                | 8.98:1               | 0.135 (amber)         | 0.124 (amber)        |
+| amber     | 4.74:1                | 12.72:1              | 0.155 (lime)          | 0.153 (lime)         |
+| lime      | 4.74:1                | 13.29:1              | 0.177 (emerald)       | 0.177 (emerald)      |
+| emerald   | 4.74:1                | 9.51:1               | 0.092 (teal)          | 0.094 (teal)         |
+| teal      | 4.81:1                | 9.36:1               | 0.095 (sky)           | 0.096 (sky)          |
+| sky       | 4.76:1                | 9.14:1               | 0.158 (cobalt)        | 0.155 (cobalt)       |
+| cobalt    | 6.63:1                | 8.94:1               | 0.108 (indigo)        | 0.085 (indigo)       |
+| indigo    | 8.36:1                | 8.82:1               | 0.130 (violet)        | 0.116 (violet)       |
+| violet    | 7.22:1                | 8.63:1               | 0.170 (magenta)       | 0.159 (magenta)      |
+| magenta   | 5.62:1                | 8.43:1               | 0.126 (rose)          | 0.140 (rose)         |
+| rose      | 4.75:1                | 8.55:1               | 0.113 (cherry)        | 0.116 (cherry)       |
 
 ### Greys and surfaces
 
-| Token | Light | Dark |
-|---|---|---|
+| Token          | Light                           | Dark                          |
+| -------------- | ------------------------------- | ----------------------------- |
 | `--fly-gray-1` | `oklch(95.5% 0.004 95)` #f1f0ed | `oklch(25% 0.004 95)` #22221f |
-| `--fly-gray-2` | `oklch(91% 0.004 95)` #e2e1de | `oklch(30% 0.004 95)` #2e2e2c |
-| `--fly-gray-3` | `oklch(85% 0.004 95)` #cececb | `oklch(36% 0.004 95)` #3e3d3b |
-| `--fly-gray-4` | `oklch(77% 0.004 95)` #b5b4b1 | `oklch(44% 0.004 95)` #535250 |
-| `--fly-gray-5` | `oklch(67% 0.004 95)` #969592 | `oklch(53% 0.004 95)` #6c6c69 |
-| `--fly-gray-6` | `oklch(57% 0.004 95)` #787775 | `oklch(62% 0.004 95)` #878683 |
-| `--fly-gray-7` | `oklch(47% 0.004 95)` #5b5b58 | `oklch(72% 0.004 95)` #a5a4a2 |
-| `--fly-gray-8` | `oklch(37% 0.004 95)` #40403d | `oklch(82% 0.004 95)` #c5c4c1 |
-| `--fly-gray-9` | `oklch(27% 0.004 95)` #272624 | `oklch(91% 0.004 95)` #e2e1de |
+| `--fly-gray-2` | `oklch(91% 0.004 95)` #e2e1de   | `oklch(30% 0.004 95)` #2e2e2c |
+| `--fly-gray-3` | `oklch(85% 0.004 95)` #cececb   | `oklch(36% 0.004 95)` #3e3d3b |
+| `--fly-gray-4` | `oklch(77% 0.004 95)` #b5b4b1   | `oklch(44% 0.004 95)` #535250 |
+| `--fly-gray-5` | `oklch(67% 0.004 95)` #969592   | `oklch(53% 0.004 95)` #6c6c69 |
+| `--fly-gray-6` | `oklch(57% 0.004 95)` #787775   | `oklch(62% 0.004 95)` #878683 |
+| `--fly-gray-7` | `oklch(47% 0.004 95)` #5b5b58   | `oklch(72% 0.004 95)` #a5a4a2 |
+| `--fly-gray-8` | `oklch(37% 0.004 95)` #40403d   | `oklch(82% 0.004 95)` #c5c4c1 |
+| `--fly-gray-9` | `oklch(27% 0.004 95)` #272624   | `oklch(91% 0.004 95)` #e2e1de |
 
 `--fly-gray-1` is nearest the canvas and `--fly-gray-9` nearest the ink in both schemes, so
 the dark scale runs from dark to light.
 
-| Token | Light | Dark | Use |
-|---|---|---|---|
-| `--fly-paper-1` | #f6f7f8 | #24252a | first sheet: site navigation |
-| `--fly-paper-1-covered` | #eff0f1 | `var(--fly-paper-1)` | L1 sliver under extended L2 |
-| `--fly-paper-2` | #f6f7f8 | #24252a | second sheet: page navigation, code |
-| `--fly-paper-3` | #fefefe | #1d1e1f | the reading canvas |
-| `--fly-ink` | #191917 | #e9e9e6 | text |
-| `--fly-quiet` | #5c5c58 | #a9a9a4 | secondary text |
-| `--fly-edge` | #19191729 | #000000a0 | sheet edges and borders |
-| `--fly-rule` | #cececb | #3e3d3b | hairlines drawn on the canvas (the hr); at least 1.3:1 against `--fly-paper-3` in both schemes, which `--fly-edge` is not in the dark one |
-| `--fly-hover` | #0000000d | #ffffff12 | hover wash |
-| `--fly-shadow-ink` | rgb(0 0 0 / 3%) | same | shadow colour in both schemes |
-| `--fly-bar` | #24252a | same | global menu, footer, previous/next strip |
-| `--fly-bar-drop` | #1d1e1f | same | dropdowns on the bar |
-| `--fly-bar-ink` | #e9e9e6 | same | text on the bar and on dark primary fills (never on lime or amber) |
-| `--fly-key` | #f4f4f5 | #313137 | key cap fill |
-| `--fly-scrollbar` | rgb(128 128 128 / 30%) | same | scrollbar thumbs |
-| `--fly-scrim` | #00000088 | same | behind the search panel |
-| `--fly-scrim-strong` | #000000bb | same | under lightbox captions |
+| Token                   | Light                  | Dark                 | Use                                                                                                                                       |
+| ----------------------- | ---------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `--fly-paper-1`         | #f6f7f8                | #24252a              | first sheet: site navigation                                                                                                              |
+| `--fly-paper-1-covered` | #eff0f1                | `var(--fly-paper-1)` | L1 sliver under extended L2                                                                                                               |
+| `--fly-paper-2`         | #f6f7f8                | #24252a              | second sheet: page navigation, code                                                                                                       |
+| `--fly-paper-3`         | #fefefe                | #1d1e1f              | the reading canvas                                                                                                                        |
+| `--fly-ink`             | #191917                | #e9e9e6              | text                                                                                                                                      |
+| `--fly-quiet`           | #5c5c58                | #a9a9a4              | secondary text                                                                                                                            |
+| `--fly-edge`            | #19191729              | #000000a0            | sheet edges and borders                                                                                                                   |
+| `--fly-rule`            | #cececb                | #3e3d3b              | hairlines drawn on the canvas (the hr); at least 1.3:1 against `--fly-paper-3` in both schemes, which `--fly-edge` is not in the dark one |
+| `--fly-hover`           | #0000000d              | #ffffff12            | hover wash                                                                                                                                |
+| `--fly-shadow-ink`      | rgb(0 0 0 / 3%)        | same                 | shadow colour in both schemes                                                                                                             |
+| `--fly-bar`             | #24252a                | same                 | global menu, footer, previous/next strip                                                                                                  |
+| `--fly-bar-drop`        | #1d1e1f                | same                 | dropdowns on the bar                                                                                                                      |
+| `--fly-bar-ink`         | #e9e9e6                | same                 | text on the bar and on dark primary fills (never on lime or amber)                                                                        |
+| `--fly-key`             | #f4f4f5                | #313137              | key cap fill                                                                                                                              |
+| `--fly-scrollbar`       | rgb(128 128 128 / 30%) | same                 | scrollbar thumbs                                                                                                                          |
+| `--fly-scrim`           | #00000088              | same                 | behind the search panel                                                                                                                   |
+| `--fly-scrim-strong`    | #000000bb              | same                 | under lightbox captions                                                                                                                   |
 
 The covered L1 keeps the cool hue of L2 and lowers HSL lightness by 2.75 percentage points. This marks the overlap at mid-desktop widths. When L2 retracts, L1 returns to its full sheet colour over the same 200ms, or immediately with reduced motion.
 
 Shadows are declared on `:root` and on every `[data-md-color-scheme]`, so their
 `--fly-shadow-ink` resolves per scheme:
 
-| Token | Value | Use |
-|---|---|---|
-| `--fly-shadow` | `-1px 0 2px var(--fly-shadow-ink)` | vertical sheet edges |
-| `--fly-shadow-down` | `0 2px 2px var(--fly-shadow-ink)` | light-edged screenshots |
-| `--fly-shadow-up` | `0 -2px 2px var(--fly-shadow-ink)` | previous/next strip, cast up |
-| `--fly-drawer-shadow` | `-2px 0 2px var(--fly-shadow-ink)` | phone navigation drawer |
+| Token                 | Value                              | Use                          |
+| --------------------- | ---------------------------------- | ---------------------------- |
+| `--fly-shadow`        | `-1px 0 2px var(--fly-shadow-ink)` | vertical sheet edges         |
+| `--fly-shadow-down`   | `0 2px 2px var(--fly-shadow-ink)`  | light-edged screenshots      |
+| `--fly-shadow-up`     | `0 -2px 2px var(--fly-shadow-ink)` | previous/next strip, cast up |
+| `--fly-drawer-shadow` | `-2px 0 2px var(--fly-shadow-ink)` | phone navigation drawer      |
 
 ### Semantic colours
 
 Semantic tokens reference hue tokens through `var()` only. Primary buttons, alerts, marks
 and focus rings use these, never a hue directly.
 
-| Tokens | Hue |
-|---|---|
-| `--fly-accent` `--fly-accent-soft` `--fly-accent-deep` `--fly-accent-tint` `--fly-accent-text` | cobalt (or the page hue) |
-| `--fly-primary` `--fly-primary-soft` `--fly-primary-deep` `--fly-primary-tint` `--fly-primary-text` | accent |
-| `--fly-info` `--fly-info-soft` `--fly-info-deep` `--fly-info-tint` `--fly-info-text` | cobalt |
-| `--fly-success` `--fly-success-soft` `--fly-success-deep` `--fly-success-tint` `--fly-success-text` | emerald |
-| `--fly-warning` `--fly-warning-soft` `--fly-warning-deep` `--fly-warning-tint` `--fly-warning-text` | amber |
-| `--fly-danger` `--fly-danger-soft` `--fly-danger-deep` `--fly-danger-tint` `--fly-danger-text` | cherry |
-| `--fly-link` | `--fly-accent-text` |
-| `--fly-link-color` | undefined (article links inherit); `--fly-link` under `data-fly-links="accent"` (`extra.fly.links: accent`) |
-| `--fly-link-hover-color` | undefined; `--fly-ink` under `data-fly-links="accent"` |
-| `--fly-h1-color` | `--fly-ink`; `--fly-accent-text` under `data-fly-h1="accent"` (page-level hue, or `h1: accent`) |
-| `--fly-focus` | `--fly-accent` |
-| `--fly-mark` | `--fly-accent-tint` |
+| Tokens                                                                                              | Hue                                                                                                         |
+| --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `--fly-accent` `--fly-accent-soft` `--fly-accent-deep` `--fly-accent-tint` `--fly-accent-text`      | cobalt (or the page hue)                                                                                    |
+| `--fly-primary` `--fly-primary-soft` `--fly-primary-deep` `--fly-primary-tint` `--fly-primary-text` | accent                                                                                                      |
+| `--fly-info` `--fly-info-soft` `--fly-info-deep` `--fly-info-tint` `--fly-info-text`                | cobalt                                                                                                      |
+| `--fly-success` `--fly-success-soft` `--fly-success-deep` `--fly-success-tint` `--fly-success-text` | emerald                                                                                                     |
+| `--fly-warning` `--fly-warning-soft` `--fly-warning-deep` `--fly-warning-tint` `--fly-warning-text` | amber                                                                                                       |
+| `--fly-danger` `--fly-danger-soft` `--fly-danger-deep` `--fly-danger-tint` `--fly-danger-text`      | cherry                                                                                                      |
+| `--fly-link`                                                                                        | `--fly-accent-text`                                                                                         |
+| `--fly-link-color`                                                                                  | undefined (article links inherit); `--fly-link` under `data-fly-links="accent"` (`extra.fly.links: accent`) |
+| `--fly-link-hover-color`                                                                            | undefined; `--fly-ink` under `data-fly-links="accent"`                                                      |
+| `--fly-h1-color`                                                                                    | `--fly-ink`; `--fly-accent-text` under `data-fly-h1="accent"` (page-level hue, or `h1: accent`)             |
+| `--fly-focus`                                                                                       | `--fly-accent`                                                                                              |
+| `--fly-mark`                                                                                        | `--fly-accent-tint`                                                                                         |
 
 The H1 is set in `--fly-h1-color` (`.md-typeset h1`; the H2 stays ink). It is ink unless the plugin
 puts `data-fly-h1="accent"` on the body: a page that sets its own hue (front matter or preset) does,
@@ -415,16 +413,16 @@ fill with `--fly-hover` or `--fly-quiet`; labels are never underlined. `mark` in
 
 Admonitions:
 
-| Token | Maps to | MaterialX types |
-|---|---|---|
-| `--fly-admonition-note`, `--fly-admonition-info` | `--fly-info` (cobalt) | note, info |
-| `--fly-admonition-tip`, `--fly-admonition-success` | `--fly-success` (emerald) | tip, success |
-| `--fly-admonition-warning` | `--fly-warning` (amber) | warning |
-| `--fly-admonition-danger`, `--fly-admonition-failure`, `--fly-admonition-bug` | `--fly-danger` (cherry) | danger, failure, bug |
-| `--fly-admonition-question` | `--fly-violet` | question |
-| `--fly-admonition-example` | `--fly-indigo` | example |
-| `--fly-admonition-abstract` | `--fly-teal` | abstract |
-| `--fly-admonition-quote` | `--fly-gray-5` | quote |
+| Token                                                                         | Maps to                   | MaterialX types      |
+| ----------------------------------------------------------------------------- | ------------------------- | -------------------- |
+| `--fly-admonition-note`, `--fly-admonition-info`                              | `--fly-info` (cobalt)     | note, info           |
+| `--fly-admonition-tip`, `--fly-admonition-success`                            | `--fly-success` (emerald) | tip, success         |
+| `--fly-admonition-warning`                                                    | `--fly-warning` (amber)   | warning              |
+| `--fly-admonition-danger`, `--fly-admonition-failure`, `--fly-admonition-bug` | `--fly-danger` (cherry)   | danger, failure, bug |
+| `--fly-admonition-question`                                                   | `--fly-violet`            | question             |
+| `--fly-admonition-example`                                                    | `--fly-indigo`            | example              |
+| `--fly-admonition-abstract`                                                   | `--fly-teal`              | abstract             |
+| `--fly-admonition-quote`                                                      | `--fly-gray-5`            | quote                |
 
 `[data-fly-hue='<hue>']` sets `--fly-accent`, `--fly-accent-soft`, `--fly-accent-deep` and
 `--fly-accent-tint` to that hue's variants; `gray` uses greys 6, 4, 8 and 1 (soft and

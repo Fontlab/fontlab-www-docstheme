@@ -7,28 +7,28 @@
    (the fly plugin sets body.fly-chrome-<kind>); with chrome none or a custom component it
    stays, keeping search, palette toggle and drawer. */
 @layer fly.chrome {
-  :is(fontlab-menu, fontlab-footer) {
-    --fl-bg: var(--fly-bar);
-    --fl-dropdown-bg: var(--fly-bar-drop);
-    --fontlab-menu-z: 3;
-    --fontlab-footer-z: 3;
-  }
+	:is(fontlab-menu, fontlab-footer) {
+		--fl-bg: var(--fly-bar);
+		--fl-dropdown-bg: var(--fly-bar-drop);
+		--fontlab-menu-z: 3;
+		--fontlab-footer-z: 3;
+	}
 
-  vexy-menu {
-    --vexy-menu-z: 3;
-  }
+	vexy-menu {
+		--vexy-menu-z: 3;
+	}
 
-  body:is(.fly-chrome-fontlab, .fly-chrome-vexy) header.md-header {
-    display: none;
-  }
+	body:is(.fly-chrome-fontlab, .fly-chrome-vexy) header.md-header {
+		display: none;
+	}
 
-  /* The strip casts its shadow up onto the paper; its focus ring reads on the bar. */
-  .md-footer {
-    position: relative;
-    z-index: 2;
-    background-color: var(--fly-bar);
-    box-shadow: var(--fly-shadow-up);
-    color: var(--md-footer-fg-color);
-    --fl-focus-color: var(--fly-accent-soft);
-  }
+	/* The strip casts its shadow up onto the paper; its focus ring reads on the bar. */
+	.md-footer {
+		position: relative;
+		z-index: 2;
+		background-color: var(--fly-bar);
+		box-shadow: var(--fly-shadow-up);
+		color: var(--md-footer-fg-color);
+		--fl-focus-color: var(--fly-accent-soft);
+	}
 }

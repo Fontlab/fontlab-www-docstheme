@@ -11,8 +11,10 @@ they are not interactive buttons.
 ## A literal name inside prose
 
 <!-- specimen:code-inline -->
+
 Put component markup inside `.fltheme-components`. Add `du-` to daisyUI
 component classes, as in `du-btn` and `du-btn-outline`.
+
 <!-- /specimen -->
 
 ## A copyable code sample
@@ -21,11 +23,13 @@ The specimen is a rendered code block, so its compiled HTML includes the code
 block's markup. Copy Markdown to author the same block in another document.
 
 <!-- specimen:code-block -->
+
 ```html
 <div class="fltheme-components">
   <a class="du-btn" href="https://www.fontlab.com/">FontLab</a>
 </div>
 ```
+
 <!-- /specimen -->
 
 This distinction matters in a reference page: the HTML copy reproduces what
@@ -37,7 +41,9 @@ MaterialX's key notation suits a sentence. Keep the surrounding verb so the
 reader knows what to do with the key.
 
 <!-- specimen:code-materialx-keys -->
+
 Press ++tab++ to move to the next control. Press ++shift+tab++ to move back.
+
 <!-- /specimen -->
 
 ## Keep keycaps consistent with nearby controls
@@ -46,6 +52,7 @@ Basecoat and daisyUI keycaps can appear beside their respective controls. The
 examples describe browser focus navigation, not a product-specific shortcut.
 
 <!-- specimen:code-component-keys html -->
+
 <div class="fltheme-components fl-pattern-grid">
   <p>Next control: <kbd class="kbd">Tab</kbd></p>
   <p>Previous control: <kbd class="du-kbd">Shift</kbd> + <kbd class="du-kbd">Tab</kbd></p>
@@ -60,11 +67,13 @@ platform-specific shortcut as universal when the two operating systems differ.
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-code-blocks -->
-``` yaml title="mkdocs.yml" linenums="1" hl_lines="2"
+
+```yaml title="mkdocs.yml" linenums="1" hl_lines="2"
 markdown_extensions:
   - attr_list
   - md_in_html
 ```
+
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/code-blocks.md)
@@ -74,6 +83,7 @@ markdown_extensions:
 Use a keyboard element for literal input. Keep the action in the surrounding sentence so the key does not become an unexplained symbol.
 
 <!-- specimen:basecoat-kbd html -->
+
 <div class="fltheme-components">
 <p>Press <kbd class="kbd">Tab</kbd> to move to the next control.</p>
 </div>
@@ -86,6 +96,7 @@ Use a keyboard element for literal input. Keep the action in the surrounding sen
 Use a keyboard element for literal input. Keep the action in the surrounding sentence so the key does not become an unexplained symbol.
 
 <!-- specimen:daisyui-kbd html -->
+
 <div class="fltheme-components">
 <p>Press <kbd class="du-kbd">Tab</kbd> to move to the next control.</p>
 </div>
@@ -100,10 +111,11 @@ Use a keyboard element for literal input. Keep the action in the surrounding sen
 This one block combines copy, line selection, download, folding, a title, line
 numbers and a highlighted line. The annotation explains the changed setting.
 Expand it before copying if you want to inspect every line; copying and
- downloading retain the complete source regardless of the folded view.
+downloading retain the complete source regardless of the folded view.
 
 <!-- specimen:code-actions -->
-``` yaml title="renderer.yml" linenums="1" hl_lines="5" data-download="blob" data-fold="3"
+
+```yaml title="renderer.yml" linenums="1" hl_lines="5" data-download="blob" data-fold="3"
 theme:
   name: materialx
   code:
@@ -113,12 +125,15 @@ theme:
 ```
 
 1. Fold long examples to shorten a page while retaining their source.
+
 <!-- /specimen -->
 
 ### Highlight a literal inside prose
 
 <!-- specimen:code-inline-highlight -->
+
 `#!python range(3)` produces the indexes 0, 1 and 2.
+
 <!-- /specimen -->
 
 ### Include tracked source
@@ -127,12 +142,15 @@ The Markdown snippet refers to a tracked source file. The compiled HTML
 contains the included code, so it is independent of that file after building.
 
 <!-- specimen:code-include -->
---8<-- "includes/renderer-snippet.md:renderer"
+
+--8\<-- "includes/renderer-snippet.md:renderer"
+
 <!-- /specimen -->
 
 ### Show a platform shortcut
 
 <!-- specimen:code-command-keys html -->
+
 <div class="fltheme-components"><p>A macOS command shortcut can be written as <kbd class="kbd">⌘</kbd> + <kbd class="kbd">K</kbd>. Use the equivalent named shortcut for other platforms.</p></div>
 <!-- /specimen -->
 

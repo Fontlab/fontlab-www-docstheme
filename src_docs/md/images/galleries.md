@@ -9,13 +9,13 @@ Use a gallery when the comparison needs several views. Readers control movement;
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
-
 ## Carousel · daisyUI { #daisyui-carousel }
 
 A carousel is a horizontally scrollable series, not an automatic slideshow.
 The reader controls movement; this specimen never advances on a timer.
 
 <!-- specimen:daisyui-carousel html -->
+
 <div class="fltheme-components">
 <div class="fl-ui">
 <div aria-label="Writing volumes" class="du-carousel du-carousel-center w-full gap-4">
@@ -35,6 +35,7 @@ Diff reveals two versions of the same visual area. Pair it with a written
 summary so the comparison remains useful without dragging the divider.
 
 <!-- specimen:daisyui-diff html -->
+
 <div class="fltheme-components">
 <figure aria-label="Draft and reviewed label comparison" class="du-diff aspect-[16/5]" tabindex="0">
 <div aria-label="After: Reviewed" class="du-diff-item-1" role="img"><div class="grid h-full place-content-center bg-success text-success-content"><strong>Reviewed</strong></div></div>
@@ -51,6 +52,7 @@ summary so the comparison remains useful without dragging the divider.
 Hover to compare the same image with a grayscale treatment. Both images link to Vexy Lines. The treatment is decorative; no essential information requires hover.
 
 <!-- specimen:daisyui-hover-gallery html -->
+
 <div class="fltheme-components">
 <a class="du-hover-gallery" href="https://www.vexy.art/lines/" style="max-width:30rem"><img alt="Vexy Lines workspace" src="https://i.vexy.art/vl/landing/home-vexy-lines.jpg"><img alt="The same workspace with a grayscale treatment" src="https://i.vexy.art/vl/landing/home-vexy-lines.jpg" style="filter:grayscale(1)"></a>
 </div>
@@ -65,6 +67,7 @@ buttons or links inside it. If the whole object is an action, make the wrapper
 the single link and give it an explicit focus label.
 
 <!-- specimen:daisyui-hover-3d html -->
+
 <div class="fltheme-components">
 <div class="fl-ui">
 <div aria-label="Decorative tilted sample" class="du-hover-3d">

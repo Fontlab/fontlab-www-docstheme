@@ -23,15 +23,21 @@ Press ++ctrl+s++ to save. ==Marked text== keeps black text on a transparent back
 
 ??? tip "Collapsible note"
 
-    Extra instructions.
+```
+Extra instructions.
+```
 
 === "macOS"
 
-    macOS instructions.
+```
+macOS instructions.
+```
 
 === "Windows"
 
-    Windows instructions.
+```
+Windows instructions.
+```
 
 - [x] Check the exported font.
 
@@ -41,10 +47,10 @@ print("FontLab")
 
 Inline code: `#!python print("FontLab")`.
 
-| Format | File |
-| --- | --- |
+| Format   | File |
+| -------- | ---- |
 | OpenType | .otf |
 
 A footnote example.[^format]
 
-[^format]: Choose the format your application supports.
+\[^format\]: Choose the format your application supports.

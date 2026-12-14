@@ -27,7 +27,9 @@ def test_distributions_contain_only_public_sources_and_complete_theme(tmp_path):
             _, path = member.name.split("/", 1)
             assert member.isfile(), path
             assert path in SDIST_ROOT or path.startswith(SDIST_DIRS), path
-            assert not {".superpowers", "review", "issues", "consumers.json"} & set(Path(path).parts)
+            assert not {".superpowers", "review", "issues", "consumers.json"} & set(
+                Path(path).parts
+            )
             assert home_prefix not in archive.extractfile(member).read(), path
             source_paths.add(path)
         assert {"README.md", "LICENSE", "CHANGELOG.md", "pyproject.toml"} <= source_paths

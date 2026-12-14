@@ -7,6 +7,7 @@ this_file: src_docs/md/compare/cards.md
 The same card groups one title, one description and one link.
 
 <!-- specimen:compare-cards -->
+
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">

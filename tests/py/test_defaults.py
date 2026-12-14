@@ -116,7 +116,9 @@ def assert_search_markup(site):
 
 
 @pytest.mark.parametrize("config", ["mkdocs-minimal", "mkdocs-search", "mkdocs-search-explicit"])
-def test_header_when_search_plugin_bare_or_spelled_out_then_search_markup_rendered(config, tmp_path):
+def test_header_when_search_plugin_bare_or_spelled_out_then_search_markup_rendered(
+    config, tmp_path
+):
     result = build(FIXTURE / f"{config}.yml", tmp_path)
     assert result.returncode == 0, result.stdout + result.stderr
     assert_search_markup(tmp_path)
@@ -260,7 +262,8 @@ def test_fixture_asset_delivery(tmp_path, theme, options, cdn):
     components = (
         "extra_css: [assets/fly/fly-tokens.css, assets/fly/components.css]\n"
         "extra_javascript: [{path: assets/fly/basecoat.js, defer: true}]\n"
-        if cdn else "extra_css: [assets/fly/fly-tokens.css]\n"
+        if cdn
+        else "extra_css: [assets/fly/fly-tokens.css]\n"
     )
     config.write_text(
         f"INHERIT: {FIXTURE / 'mkdocs-minimal.yml'}\ndocs_dir: {FIXTURE / 'docs-minimal'}\n"
@@ -273,7 +276,12 @@ def test_fixture_asset_delivery(tmp_path, theme, options, cdn):
     assert_search_markup(site)
     html = (site / "guide/index.html").read_text()
     files = [
-        "fly.css", "fly-utilities.css", "fly.js", "fly-bridge.js", "fly-debug.js", "fly-tokens.css"
+        "fly.css",
+        "fly-utilities.css",
+        "fly.js",
+        "fly-bridge.js",
+        "fly-debug.js",
+        "fly-tokens.css",
     ]
     if cdn:
         files.extend(["components.css", "basecoat.js"])

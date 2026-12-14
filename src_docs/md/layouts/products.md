@@ -9,12 +9,12 @@ A product page connects a clear task to visible evidence and a next step. Lead w
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
-
 ## Hero · daisyUI { #daisyui-hero }
 
 This opening adapts the FontLab font-conversion page. Its call to action goes to the current product information; the example makes no price or compatibility claim.
 
 <!-- specimen:daisyui-hero html -->
+
 <div class="fltheme-components">
 <section class="du-hero" style="background:var(--color-base-200);padding:2rem"><div class="du-hero-content" style="display:block"><p>Font conversion</p><h3>Keep the intent of the typeface</h3><p>Font conversion is about preserving intent: names, outlines, spacing, kerning, and family structure should survive the trip.</p><a class="du-btn du-btn-primary" href="https://www.fontlab.com/font-converter/">Explore conversion</a></div></section>
 </div>
@@ -38,6 +38,7 @@ This feature adapts the Vexy Lines introduction. The picture shows the actual
 workspace; the text explains the relationship between source, fill and layer.
 
 <!-- specimen:product-workspace -->
+
 <div class="fl-feature" markdown="1">
 
 <section markdown="1">
@@ -78,6 +79,7 @@ a font contains decisions made during its design, not just a collection of
 outlines. This three-part composition gives those decisions room.
 
 <!-- specimen:product-conversion-path -->
+
 <div class="fl-pattern-grid" markdown="1">
 
 <section markdown="1">
@@ -130,6 +132,7 @@ If the page shows ratings or reviews, show them as received, not filtered by
 stars, with a link to the full set.
 
 <!-- specimen:product-next-step -->
+
 <section markdown="1">
 
 ### Find the right route for your files
@@ -198,6 +201,7 @@ This pattern uses the shared FontLab editorial styles described in
 [Theme and setup](../start/setup.md).
 
 <!-- specimen:fl-hero -->
+
 <section class="fltheme-components du-hero fl-hero" markdown="1">
 <div class="du-hero-content" markdown="1">
 <div markdown="1">
@@ -221,10 +225,12 @@ This pattern uses the shared FontLab editorial styles described in
 [Theme and setup](../start/setup.md).
 
 <!-- specimen:fl-hero-title -->
+
 <section class="fl-hero" markdown="1">
 
 ### Preserve the design
-{ .fl-hero__title }
+
+{ .fl-hero\_\_title }
 
 Conversion changes the format while preserving the intent of the typeface.
 

@@ -7,6 +7,7 @@ this_file: src_docs/md/compare/tabs.md
 Switch between the same two inspection views. The focus and selection behaviour comes from each renderer.
 
 <!-- specimen:compare-tabs -->
+
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">
@@ -47,11 +48,15 @@ Switch between the same two inspection views. The focus and selection behaviour 
 
 === "Outlines"
 
-    Inspect curves and contour direction.
+```
+Inspect curves and contour direction.
+```
 
 === "Spacing"
 
-    Inspect sidebearings and representative pairs.
+```
+Inspect sidebearings and representative pairs.
+```
 
 </section>
 
