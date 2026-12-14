@@ -307,16 +307,16 @@
       "sha256": "8171a2b4fb58acb3e9aa2aca170e93de6befc5b938124d569243727a5dbd8ff2"
     },
     "0.4.2/fly-tokens.css": {
-      "size": 27117,
-      "sha256": "9e537e8075a9e2f57745a0b6ba7e51eb691784ce208eedeba8e837a87c384599"
+      "size": 27092,
+      "sha256": "10849d9406b633080731b5c7f6e8d9204002e627326c1eaa622c7555a2545cbb"
     },
     "0.4.2/fly-utilities.css": {
       "size": 2225469,
       "sha256": "f12faa3fcbd7225fa96700834f78c5ac73eaddee98841eb3e67f29abfd7e50de"
     },
     "0.4.2/fly.css": {
-      "size": 136483,
-      "sha256": "7f2f75cc9ccc6845001e3768fef82446cf5ee5cf17124fec89372165b194ca4d"
+      "size": 136778,
+      "sha256": "6d8d7e28a0634da4ab74d324960edc9c3bb755f721a406e43f46cfcdee049cfc"
     },
     "0.4.2/fly.js": {
       "size": 5491,
@@ -355,16 +355,16 @@
       "sha256": "8171a2b4fb58acb3e9aa2aca170e93de6befc5b938124d569243727a5dbd8ff2"
     },
     "latest/fly-tokens.css": {
-      "size": 27117,
-      "sha256": "9e537e8075a9e2f57745a0b6ba7e51eb691784ce208eedeba8e837a87c384599"
+      "size": 27092,
+      "sha256": "10849d9406b633080731b5c7f6e8d9204002e627326c1eaa622c7555a2545cbb"
     },
     "latest/fly-utilities.css": {
       "size": 2225469,
       "sha256": "f12faa3fcbd7225fa96700834f78c5ac73eaddee98841eb3e67f29abfd7e50de"
     },
     "latest/fly.css": {
-      "size": 136483,
-      "sha256": "7f2f75cc9ccc6845001e3768fef82446cf5ee5cf17124fec89372165b194ca4d"
+      "size": 136778,
+      "sha256": "6d8d7e28a0634da4ab74d324960edc9c3bb755f721a406e43f46cfcdee049cfc"
     },
     "latest/fly.js": {
       "size": 5491,

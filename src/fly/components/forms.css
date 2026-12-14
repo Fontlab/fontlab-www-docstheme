@@ -92,9 +92,9 @@
 		font-size: var(--fly-control-size) !important;
 		font-weight: var(--fly-control-weight) !important;
 		line-height: 1.25;
-		/* Lower the value onto the optical centre (see --fly-field-drop): the
+		/* Lower the value onto the optical centre (see --fly-label-drop): the
 		   content box moves by half the difference between the two paddings. */
-		--fly-field-shift: calc(var(--fly-control-size) * var(--fly-field-drop));
+		--fly-field-shift: calc(var(--fly-control-size) * var(--fly-label-drop));
 		padding-block: calc(var(--fly-field-shift) * 2) 0 !important;
 	}
 

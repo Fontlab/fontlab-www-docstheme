@@ -860,7 +860,6 @@
 		--fly-control-size: calc(var(--fly-body-size) * 0.9);
 		--fly-control-weight: 500;
 		--fly-label-drop: 0.15;
-		--fly-field-drop: 0.1;
 		--fly-dialog-width: 28rem;
 		--fly-card-padding: var(--fly-half);
 		--fly-card-radius: 0.75rem;
@@ -2754,6 +2753,15 @@
 		padding-inline: 0.85rem;
 		white-space: normal;
 	}
+	.md-typeset:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#)
+		:is(.md-button, .fltheme-components :is(.btn, .du-btn)):not(
+			[data-size^="icon"],
+			.du-btn-circle,
+			.du-btn-square
+		)
+		> :is(svg, img, .twemoji, .md-icon, [class*="material-symbols"], i) {
+		translate: 0 calc(var(--fly-button-drop) * -1);
+	}
 	.md-typeset:not(#\#)
 		.fltheme-components
 		:is(.btn, .du-btn):not([data-size^="icon"], .du-btn-circle, .du-btn-square) {
@@ -3058,7 +3066,7 @@
 		max-inline-size: 100%;
 		padding-inline-start: 0.7rem;
 		line-height: 1.25;
-		--fly-field-shift: calc(var(--fly-control-size) * var(--fly-field-drop));
+		--fly-field-shift: calc(var(--fly-control-size) * var(--fly-label-drop));
 	}
 	.md-typeset:not(#\#)
 		:is(

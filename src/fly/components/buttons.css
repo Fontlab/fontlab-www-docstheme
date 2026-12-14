@@ -67,6 +67,17 @@
 		white-space: normal;
 	}
 
+	/* Icons are already centred; only the text needed the drop, so they rise by it. */
+	.md-typeset
+		:is(.md-button, .fltheme-components :is(.btn, .du-btn)):not(
+			[data-size^="icon"],
+			.du-btn-circle,
+			.du-btn-square
+		)
+		> :is(svg, img, .twemoji, .md-icon, [class*="material-symbols"], i) {
+		translate: 0 calc(var(--fly-button-drop) * -1);
+	}
+
 	.md-typeset
 		.fltheme-components
 		:is(.btn, .du-btn):not([data-size^="icon"], .du-btn-circle, .du-btn-square) {

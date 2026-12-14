@@ -176,8 +176,7 @@ can change height while retaining the shared family and weight.
 | `--fly-control-font`    | `var(--fly-sans-family)`           | controls, labels and component titles                           |
 | `--fly-control-size`    | 90% of body size                   | default control text                                            |
 | `--fly-control-weight`  | `500`                              | labels and buttons                                              |
-| `--fly-label-drop`      | `0.15`                             | fraction of the label size that buttons and choice marks shift to centre grtsk capitals |
-| `--fly-field-drop`      | `0.1`                              | fraction of the control size that text-field values shift down |
+| `--fly-label-drop`      | `0.15`                             | fraction of the label size that buttons, fields and choice marks shift to centre grtsk capitals |
 | `--fly-selection`       | `var(--fly-ink)`                   | primary actions, selected tabs, choice marks and range fill     |
 | `--fly-control-border`  | 58% ink mixed into paper 3 in sRGB | controls that need a visible boundary                           |
 | `--fly-surface-raised`  | `var(--fly-paper-2)`               | cards, modal panels and quiet fills                             |

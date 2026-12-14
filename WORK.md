@@ -6,7 +6,14 @@ this_file: WORK.md
 
 ## 0.4.2 label centring
 
-Buttons, fields and choices on the Compare pages now centre their labels optically. Pixel measurements at 2x, comparing the ink gap below with the gap above, came out as follows. Single-line buttons went from +5.5 to +6.5px to between -0.5 and +1.5px. Text fields went from +3 to +4px to 0 to +2px. For choice marks against capitals, HEAD was 1.4 to 2.9px off and the new build is within 0.5px. Wrapped buttons now have 13 to 16px gaps, up from 1.5 to 4px.
+Buttons, fields, selects and choices on the Compare pages now centre their capitals optically. Capital centre minus box centre, measured from ink at 2x and 4x:
+
+- Outlined buttons: -3.0px at HEAD, 0.0px now.
+- Text fields: -2.0px at HEAD, 0 to +1px now.
+- Selects: -1.75px at HEAD, +0.25px now. The label is level with the chevron.
+- Choice marks: 1.4–2.9px off at HEAD, within 0.5px now.
+- Icons inside `.md-button`: they stay centred, with icon minus capitals within 0.6px.
+- Wrapped buttons: gaps were 1.5–4px, now 13–16px.
 
 The build exited 0 and the strict site build found 0 broken links in 86 pages. Node tests: 46 pass and 16 fail, against 23 failures at HEAD. Python tests: 242 pass and 6 fail, the same failures as HEAD. `verify:fly`: 323 ok and 16 FAIL, none involving buttons, fields or choices. `verify-fly-components`: the same two duplicate-ID failures as HEAD. The remaining failures come from the 0.4.1 reformat (padded tables, multi-line values, quote style) and are still open.
 
