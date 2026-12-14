@@ -25,6 +25,9 @@ def on_page_markdown(markdown: str, **kwargs: object) -> str:
 
     def expand(match: re.Match[str]) -> str:
         name, html_only, source = match.groups()
+        # Markdown formatters pad markers with blank lines; a trailing one would
+        # leave a bare closing fence beside the hidden source attribute.
+        source = source.strip("\n")
         if name in ids or "<!-- specimen:" in source:
             raise ValueError(f"Duplicate or nested specimen: {name}")
         ids.add(name)

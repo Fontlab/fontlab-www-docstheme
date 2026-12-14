@@ -50,7 +50,7 @@ const check = (name, ok, detail = "") => {
 // --- heading table parsed from DESIGN-TOKENS.md (never duplicated here) -------------------
 const parseHeadingTable = (text) => {
 	const table = {};
-	const header = /^\| Heading \| 390px \| 1024px \| 1440px \| 1920px \|/m.exec(
+	const header = /^\|\s*Heading\s*\|\s*390px\s*\|\s*1024px\s*\|\s*1440px\s*\|\s*1920px\s*\|/m.exec(
 		text,
 	);
 	if (!header)
@@ -60,7 +60,7 @@ const parseHeadingTable = (text) => {
 	for (const m of text
 		.slice(header.index)
 		.matchAll(
-			/^\| (h[1-6]) \| ([\d.]+) \| ([\d.]+) \| ([\d.]+) \| ([\d.]+) \|/gm,
+			/^\|\s*(h[1-6])\s*\|\s*([\d.]+)\s*\|\s*([\d.]+)\s*\|\s*([\d.]+)\s*\|\s*([\d.]+)\s*\|/gm,
 		)) {
 		table[m[1]] = { 390: +m[2], 1024: +m[3], 1440: +m[4], 1920: +m[5] };
 	}

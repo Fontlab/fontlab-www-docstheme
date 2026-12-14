@@ -28,7 +28,7 @@ export const LAYERS = [
 ];
 export const LAYER_STATEMENT = `@layer ${LAYERS.join(", ")};`;
 export const SCRIPTS = ["fly.js", "fly-bridge.js", "fly-debug.js"];
-const IMPORT = /^@import '([^']+)';$/gm;
+const IMPORT = /^@import (["'])([^"']+)\1;$/gm;
 const TAILWIND_SKIP = ["mask-", "-mask-"];
 // Responsive variants (tw:sm:flex-row, tw:md:w-auto) for the layout families the page
 // prototypes used: display, flex and grid, sizing, alignment, text alignment, spacing, order.
@@ -51,7 +51,9 @@ const header = (name, from) =>
 /** The entry's imports, in order, as paths relative to src/fly. */
 export async function entryImports() {
 	const entry = await readFile(join(SRC, "fly.css"), "utf8");
-	return [...entry.matchAll(IMPORT)].map((match) => match[1]);
+	const paths = [...entry.matchAll(IMPORT)].map((match) => match[2]);
+	if (paths.length === 0) throw new Error("src/fly/fly.css has no @import lines");
+	return paths;
 }
 
 /** The files' CSS concatenated, comments dropped (layer flattening would strand them). */

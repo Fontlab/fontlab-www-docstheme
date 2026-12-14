@@ -6,6 +6,12 @@
 		--fly-control-font: var(--fly-sans-family);
 		--fly-control-size: calc(var(--fly-body-size) * 0.9);
 		--fly-control-weight: 500;
+		/* grtsk has a 0.993em ascender, a 0.513em descender and 0.70em capitals, so
+		   a centred line box leaves the capitals high. Controls lower their labels by
+		   these fractions of the label size (measured from rendered ink). Native
+		   fields already sit lower, so they need less. */
+		--fly-label-drop: 0.15;
+		--fly-field-drop: 0.1;
 		--fly-dialog-width: 28rem;
 		--fly-card-padding: var(--fly-half);
 		--fly-card-radius: 0.75rem;

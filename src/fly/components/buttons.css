@@ -53,9 +53,25 @@
 			.du-btn-circle,
 			.du-btn-square
 		) {
-		padding-block: 0;
+		/* One line plus this padding and the 1px borders fills the minimum height
+		   exactly, so wrapped labels keep the same top and bottom gaps. The label
+		   drop moves the capitals onto the optical centre. */
+		--fly-button-pad-block: max(
+			0.25rem,
+			calc((var(--fly-button-height) - 1lh - 2px) / 2)
+		);
+		--fly-button-drop: calc(1em * var(--fly-label-drop));
+		padding-block: calc(var(--fly-button-pad-block) + var(--fly-button-drop))
+			calc(var(--fly-button-pad-block) - var(--fly-button-drop));
 		padding-inline: 0.85rem;
 		white-space: normal;
+	}
+
+	.md-typeset
+		.fltheme-components
+		:is(.btn, .du-btn):not([data-size^="icon"], .du-btn-circle, .du-btn-square) {
+		padding-block: calc(var(--fly-button-pad-block) + var(--fly-button-drop))
+			calc(var(--fly-button-pad-block) - var(--fly-button-drop)) !important;
 	}
 
 	.md-typeset

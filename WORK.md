@@ -4,6 +4,12 @@ this_file: WORK.md
 
 # Work
 
+## 0.4.2 label centring
+
+Buttons, fields and choices on the Compare pages now centre their labels optically. Pixel measurements at 2x, comparing the ink gap below with the gap above, came out as follows. Single-line buttons went from +5.5 to +6.5px to between -0.5 and +1.5px. Text fields went from +3 to +4px to 0 to +2px. For choice marks against capitals, HEAD was 1.4 to 2.9px off and the new build is within 0.5px. Wrapped buttons now have 13 to 16px gaps, up from 1.5 to 4px.
+
+The build exited 0 and the strict site build found 0 broken links in 86 pages. Node tests: 46 pass and 16 fail, against 23 failures at HEAD. Python tests: 242 pass and 6 fail, the same failures as HEAD. `verify:fly`: 323 ok and 16 FAIL, none involving buttons, fields or choices. `verify-fly-components`: the same two duplicate-ID failures as HEAD. The remaining failures come from the 0.4.1 reformat (padded tables, multi-line values, quote style) and are still open.
+
 ## 0.4.0 preparation
 
 Updated the light navigation sheets and shadow tokens, added remote Fly asset delivery,

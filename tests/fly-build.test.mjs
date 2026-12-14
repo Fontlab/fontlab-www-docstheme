@@ -34,6 +34,9 @@ const LOCALS = [
 	"--fly-alert-accent",
 	"--fly-button-height",
 	"--fly-button-label-size",
+	"--fly-button-pad-block",
+	"--fly-button-drop",
+	"--fly-field-shift",
 ];
 
 async function files(dir, ext) {

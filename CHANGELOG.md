@@ -4,6 +4,13 @@ this_file: CHANGELOG.md
 
 # Changelog
 
+## 0.4.2
+
+- Button, field and choice labels sit on their optical centre. grtsk's tall ascender and deep descender put centred capitals about 0.1em high; buttons and choice marks now shift by `--fly-label-drop` (0.15) and text fields by `--fly-field-drop` (0.1).
+- Button vertical padding derives from the button height, so single-line buttons keep their size and wrapped labels get the same top and bottom gaps instead of none.
+- Choice labels use line-height 1.25 in all three libraries, so marks align the same way everywhere.
+- Build fixes after the 0.4.1 reformat: `build-fly` reads double-quoted `@import` lines (it had written empty `fly.css` and `fly-tokens.css`), specimen sources ignore blank lines next to their markers, and `verify-fly` reads the padded heading table.
+
 ## 0.4.0
 
 - `NEXT_VERSION` selects the CDN build directory. The Git tag is checked separately at release.

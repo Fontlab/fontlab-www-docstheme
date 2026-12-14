@@ -30,7 +30,7 @@ import { OUT, SCRIPTS } from "./build-fly.mjs";
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 // Build the planned version even when preparing the next release on the previous tag.
 // check:release independently requires the tag and Python package to agree with it.
-export const NEXT_VERSION = "0.4.0";
+export const NEXT_VERSION = "0.4.2";
 const RELEASE_TAG = /^v(\d+\.\d+\.\d+)$/;
 
 /** X.Y.Z from the release tags on HEAD (none: null; several: an error). */
