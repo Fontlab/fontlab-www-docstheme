@@ -16,7 +16,6 @@ subtopics beneath it. A lead paragraph introduces the mechanism rather than
 announcing what the page will discuss.
 
 <!-- specimen:type-hierarchy -->
-
 ## From pixels to vector artwork
 
 Vexy Lines transforms photos and images into expressive, scalable SVG and PDF
@@ -25,7 +24,6 @@ vector artwork: engraving lines, waves, halftone dots and letters.
 
 You direct the composition with layers, fills and masks. Export vector artwork
 for scaling, or a raster image for a quick share.
-
 <!-- /specimen -->
 
 Adapted from [Vexy Lines](https://www.vexy.art/lines/),
@@ -40,13 +38,11 @@ such as file extensions. Highlight a UI label only when you refer to a control
 the reader can find.
 
 <!-- specimen:type-inline -->
-
 Keep the **family structure** intact when you convert a font. Review *names,
 spacing and kerning* together. The output file may use `.otf` or `.ttf`.
 
 In FontLab 8, choose ==Window > Workspaces > Kerning== to enter the kerning
 workspace.
-
 <!-- /specimen -->
 
 The menu path comes from the FontLab 8 tutorial
@@ -61,13 +57,11 @@ Use a blockquote for another voice. Keep the attribution beside the words so
 the reader can distinguish source material from your instruction.
 
 <!-- specimen:type-quote -->
-
 > Font conversion is about preserving intent: names, outlines, spacing, kerning,
 > and family structure should survive the trip.
 
 [FontLab · Font Converter](https://www.fontlab.com/font-converter/)
 { .fl-source-note }
-
 <!-- /specimen -->
 
 ## Keep line length under control
@@ -82,11 +76,9 @@ a fixed card width.
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-formatting -->
-
 Keep **family names** intact. Use *emphasis* for a short distinction. Mark ==text to inspect==, show ~~removed wording~~ and ^^inserted wording^^ when reviewing a draft.
 
 For notation, H~2~O and x^2^ keep the index next to its base.
-
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/formatting.md)
@@ -121,8 +113,6 @@ This pattern uses the shared FontLab editorial styles described in
 [Theme and setup](../start/setup.md).
 
 <!-- specimen:fl-lead -->
-
 Font conversion should preserve the intent of the typeface: names, outlines, spacing, kerning and family structure.
 { .fl-lead }
-
 <!-- /specimen -->

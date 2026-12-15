@@ -7,7 +7,6 @@ this_file: src_docs/md/compare/badges.md
 Compare two status labels and the same keyboard instruction.
 
 <!-- specimen:compare-badges -->
-
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">

@@ -9,13 +9,13 @@ An empty result, a task in progress and an error ask the reader to do different 
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
+
 ## Chat · daisyUI { #daisyui-chat }
 
 Chat bubbles show a short exchange. Start and end describe placement, not who
 is morally or procedurally “right”; identify each speaker in text.
 
 <!-- specimen:daisyui-chat html -->
-
 <div class="fltheme-components">
 <div aria-label="Example conversation" class="fl-ui">
 <div class="du-chat du-chat-start">
@@ -38,7 +38,6 @@ Countdown formats a number as a rolling digit. It does not supply timing logic,
 and this static specimen intentionally does not start a timer.
 
 <!-- specimen:daisyui-countdown html -->
-
 <div class="fltheme-components">
 <div class="fl-ui">
 <p aria-label="12 days remaining"><span aria-hidden="true" class="du-countdown font-mono text-4xl"><span style="--value:12;"></span></span> days remaining</p>
@@ -55,7 +54,6 @@ Explain why a collection has no items and how to proceed.
 **Behaviour and access.** Give the empty state a concrete heading, useful reason and real next step. Do not show a spinner when nothing is loading or imply that user content was lost.
 
 <!-- specimen:basecoat-empty html -->
-
 <div class="fltheme-components">
 <section class="empty"><header><h3>No examples selected</h3><p>Choose a pattern to start composing a page.</p></header><a class="btn" href="../../start/choose/">Choose a pattern</a></section>
 </div>
@@ -69,7 +67,6 @@ An indicator attaches a compact label or count to another object. Its content
 must add information rather than serving as a decorative dot.
 
 <!-- specimen:daisyui-indicator html -->
-
 <div class="fltheme-components">
 <div class="fl-ui">
 <div class="du-indicator">
@@ -88,7 +85,6 @@ Status is a compact presence mark. The dot supports a written state; it never
 replaces one.
 
 <!-- specimen:daisyui-status html -->
-
 <div class="fltheme-components">
 <div class="fl-ui">
 <div aria-label="Service states" class="fl-ui-row">
@@ -109,7 +105,6 @@ must remain understandable if only the first item appears, and the sequence
 must not contain instructions or status changes.
 
 <!-- specimen:daisyui-text-rotate html -->
-
 <div class="fltheme-components">
 <div class="fl-ui">
 <p>Build a system that is <strong>clear</strong>.</p>

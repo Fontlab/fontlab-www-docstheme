@@ -7,7 +7,6 @@ this_file: src_docs/md/compare/buttons.md
 Compare the same two export links first, then the variants, sizes and states each library supplies.
 
 <!-- specimen:compare-buttons -->
-
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">

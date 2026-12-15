@@ -9,12 +9,12 @@ A useful validation message names the problem and the correction. Keep entered v
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
+
 ## Otp · daisyUI { #daisyui-otp }
 
 A single native input stores all six digits. The surrounding cells change the appearance without splitting paste or keyboard entry across six separate fields. These examples do not authenticate a user.
 
 <!-- specimen:daisyui-otp html -->
-
 <div class="fltheme-components">
 <div class="fl-ui fl-ui-stack">
 <span class="du-label" id="daisyui-otp-data-input-otp-empty-label">Six-digit verification code</span>
@@ -44,7 +44,6 @@ A single native input stores all six digits. The surrounding cells change the ap
 Native pattern validation checks the illustrative four-letter tag rule. The second field is deliberately invalid; a real form must update aria-invalid and its message after each validation attempt.
 
 <!-- specimen:daisyui-validator html -->
-
 <div class="fltheme-components">
 <div class="fl-ui fl-ui-stack">
 <label class="du-label" for="daisyui-validator-data-input-axis-valid">Axis tag</label>

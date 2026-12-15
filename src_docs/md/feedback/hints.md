@@ -9,18 +9,17 @@ Keep the main instruction visible. Tooltips, annotations and footnotes hold opti
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
+
 ## Tooltips · MaterialX { #materialx-tooltips }
 
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-tooltips -->
-
 [FontLab 8 manual](https://help.fontlab.com/fontlab/8/ "Opens the FontLab 8 manual")
 
 An OTF filename describes the file container, not the whole design.
 
-\*\[OTF\]: OpenType font file
-
+*[OTF]: OpenType font file
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/tooltips.md)
@@ -32,7 +31,6 @@ Add brief optional context to an already labelled control.
 **Behaviour and access.** Use data-tooltip on a focusable element. Essential instructions must remain visible; do not put links or actions inside a tooltip. Check keyboard focus as well as hover.
 
 <!-- specimen:basecoat-tooltip html -->
-
 <div class="fltheme-components">
 <a class="btn" data-tooltip="Opens the FontLab 8 manual" data-variant="outline" href="https://help.fontlab.com/fontlab/8/">Read the manual</a>
 </div>
@@ -47,7 +45,6 @@ label already names its destination, so the tooltip carries no essential
 instruction.
 
 <!-- specimen:daisyui-tooltip html -->
-
 <div class="fltheme-components">
 <a class="du-btn du-tooltip" data-tip="Opens the FontLab 8 manual" href="https://help.fontlab.com/fontlab/8/">Read the manual</a>
 </div>
@@ -60,12 +57,10 @@ instruction.
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-annotations -->
-
 Font conversion should preserve the decisions in the family. (1)
 { .annotate }
 
 1. Names, outlines, spacing, kerning and family structure all need inspection.
-
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/annotations.md)
@@ -75,13 +70,11 @@ Font conversion should preserve the decisions in the family. (1)
 The footnote marker and collected note belong together. The explicit footnote placement marker keeps both inside the compiled specimen, so copying its HTML retains the note and return link.
 
 <!-- specimen:materialx-footnotes -->
-
 Keep the original font files for comparison.[^conversion-source]
 
-\[^conversion-source\]: This advice accompanies the font-conversion layout demonstration.
+[^conversion-source]: This advice accompanies the font-conversion layout demonstration.
 
 ///Footnotes Go Here///
-
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/footnotes.md)
@@ -91,7 +84,6 @@ Keep the original font files for comparison.[^conversion-source]
 Click the button to create a temporary notice. The runtime requires the notification region to use `id="toaster"`; keep one region per page. Its generated notices include dismissal controls. The notification explicitly reports a demonstration; no save operation takes place.
 
 <!-- specimen:basecoat-toast html -->
-
 <div class="fltheme-components">
 <button class="btn" onclick="document.getElementById('toaster').toast({title:'Sample notice',description:'This demonstrates a notification. No data was saved.'})" type="button">Show sample notice</button><div aria-label="Sample notifications" class="toaster" id="toaster" role="region"></div>
 </div>
@@ -106,7 +98,6 @@ product may position it with `du-toast`, but must also decide when to create
 and dismiss the message. This sample does not report an actual export.
 
 <!-- specimen:daisyui-toast html -->
-
 <div class="fltheme-components">
 <div aria-label="Visible toast specimen" class="fl-ui fl-ui-stack">
 <div class="du-alert du-alert-success" role="status"><span>Export finished.</span></div>
@@ -148,6 +139,7 @@ its own because linked tabs can change the selected panel elsewhere.
 For structures that cannot accept an attribute list, wrap the smallest useful
 region in Markdown-aware HTML. Preserve semantic elements and reading order.
 
+
 ## Footnotes: authoring details
 
 ### Footnote tooltips { #materialx-footnotes-footnote-tooltips }
@@ -173,6 +165,7 @@ Use `[^short]: A concise note.` when one sentence is enough.
 
 Indent continuation paragraphs beneath the definition. Keep multi-paragraph
 notes rare; a substantial argument belongs in the main article.
+
 
 ## Tooltips: authoring details
 
@@ -205,4 +198,4 @@ Place shared definitions in the tracked glossary when several pages use the
 same term. A local definition is better for a term that appears on one page;
 duplicated global definitions drift quietly.
 
-\*\[API\]: Application programming interface
+*[API]: Application programming interface

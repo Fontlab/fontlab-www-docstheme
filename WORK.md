@@ -4,6 +4,18 @@ this_file: WORK.md
 
 # Work
 
+## 0.4.2 reformat repair and release
+
+The 0.4.1 commit was a formatter pass that broke content. The demo Markdown, the theme's
+partial templates and the starter and fixture templates are back to their pre-format text.
+Formatted CSS, JS and example HTML stay as they are: example HTML feeds the Tailwind scan,
+and restoring it would change the published 0.4.2 `components.css`. Tests now accept either
+quote style and padded cells.
+
+Results: `./build.sh` exit 0 and 0 broken links in 86 pages, with the CDN guard passing
+against the published 0.4.2 tree. Node tests: 62/62. Python tests: 248/248. Tabs,
+admonitions and footnotes render on the demo pages again.
+
 ## 0.4.2 label centring
 
 Buttons, fields, selects and choices on the Compare pages now centre their capitals optically. Capital centre minus box centre, measured from ink at 2x and 4x:
@@ -15,7 +27,7 @@ Buttons, fields, selects and choices on the Compare pages now centre their capit
 - Icons inside `.md-button`: they stay centred, with icon minus capitals within 0.6px.
 - Wrapped buttons: gaps were 1.5–4px, now 13–16px.
 
-The build exited 0 and the strict site build found 0 broken links in 86 pages. Node tests: 46 pass and 16 fail, against 23 failures at HEAD. Python tests: 242 pass and 6 fail, the same failures as HEAD. `verify:fly`: 323 ok and 16 FAIL, none involving buttons, fields or choices. `verify-fly-components`: the same two duplicate-ID failures as HEAD. The remaining failures come from the 0.4.1 reformat (padded tables, multi-line values, quote style) and are still open.
+The build exited 0 and the strict site build found 0 broken links in 86 pages. Node tests: 46 pass and 16 fail, against 23 failures at HEAD. Python tests: 242 pass and 6 fail, the same failures as HEAD. `verify:fly`: 323 ok and 16 FAIL, none involving buttons, fields or choices. `verify-fly-components`: the same two duplicate-ID failures as HEAD. The remaining failures came from the 0.4.1 reformat and are fixed in the section above.
 
 ## 0.4.0 preparation
 

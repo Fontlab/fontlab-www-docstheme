@@ -18,7 +18,6 @@ The blog's TransType article describes further editing as a separate job.
 Those two tasks make a more useful comparison than an unexplained feature count.
 
 <!-- specimen:comparison-tasks -->
-
 <div class="fl-pattern-grid" markdown="1">
 
 <section markdown="1">
@@ -67,14 +66,12 @@ concrete and its language parallel. A missing feature and a feature that has
 not been checked are different states; write the distinction in the cell.
 
 <!-- specimen:comparison-matrix -->
-
-| Question                        | Conversion task                                    | Editing task                         |
-| :------------------------------ | :------------------------------------------------- | :----------------------------------- |
-| What stays central?             | Preserve the existing typeface                     | Develop the design or behaviour      |
-| What do you inspect?            | Names, outlines, spacing, kerning, family grouping | The parts of the font you changed    |
-| What source do you retain?      | Original font files                                | Editable project and reference files |
-| Where do you check suitability? | Current converter documentation                    | Current editor documentation         |
-
+| Question | Conversion task | Editing task |
+| :--- | :--- | :--- |
+| What stays central? | Preserve the existing typeface | Develop the design or behaviour |
+| What do you inspect? | Names, outlines, spacing, kerning, family grouping | The parts of the font you changed |
+| What source do you retain? | Original font files | Editable project and reference files |
+| Where do you check suitability? | Current converter documentation | Current editor documentation |
 <!-- /specimen -->
 
 On a narrow screen, the table can scroll inside its own container. A card
@@ -125,7 +122,6 @@ word “free” carries its condition in the same sentence, and an earlier or la
 price is shown only if it was or will actually be charged.
 
 <!-- specimen:comparison-offers -->
-
 <div class="fltheme-components fl-pattern-grid" markdown="1">
 
 <article class="card" markdown="1">
@@ -153,7 +149,6 @@ This guide does not quote an offer.
 <div class="du-card-body" markdown="1">
 
 ### FontLab
-
 { .du-card-title }
 
 Font design and editing

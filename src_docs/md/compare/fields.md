@@ -7,7 +7,6 @@ this_file: src_docs/md/compare/fields.md
 Compare a text field, a select and a textarea in their usual states. The sample export note shows how an error is associated with its field.
 
 <!-- specimen:compare-fields -->
-
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">

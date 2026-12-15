@@ -49,21 +49,21 @@ extra:
 
 ## Site keys: `extra.fly`
 
-| Key              | Default                              | Value                                                                                                                                                                                                                            |
-| ---------------- | ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `assets`         | `local` (remote alias: `remote`)     | `local` or `remote`                                                                                                                                                                                                              |
-| `assets_url`     | Fly CDN `latest/`                    | Remote asset directory URL ending in `/`                                                                                                                                                                                         |
-| `chrome`         | `fontlab`                            | `fontlab`, `vexy`, `none` or `{script, header, footer}`; see [chrome](chrome.md)                                                                                                                                                 |
-| `chrome_options` | none                                 | menu attributes: `site-label`, `site-url` (an absolute http(s) URL or a root-relative path; defaults to the site URL), `mobile-menu`, `mobile-search`, `search-from`, and `sticky` (true pins the bar to the top; default false) |
-| `hue`            | none (accent `cobalt`)               | the accent: `cherry`, `tangerine`, `amber`, `lime`, `emerald`, `teal`, `sky`, `cobalt`, `indigo`, `violet`, `magenta`, `rose` or `gray`                                                                                          |
-| `fonts.sources`  | the theme's three small kits (below) | stylesheets loaded on every page: `typekit:<kit>`, `google:<css2 family spec>` or an `https://` URL; setting it replaces the defaults, `[]` loads none                                                                           |
-| `fonts.roles`    | theme defaults                       | per-role overrides, `{<role>: {<property>: <value>}}`; see [tokens](tokens.md#type-roles)                                                                                                                                        |
-| `h1`             | `ink`                                | `ink` or `accent`: whether every page title takes the hue's text colour; a page whose hue comes from its own front matter or preset always does, unless it sets `h1: ink`                                                        |
-| `links`          | `inherit`                            | `inherit` or `accent`: article links keep the text colour, or take the accent's text colour (contrast-safe in both schemes)                                                                                                      |
-| `presets`        | none                                 | named `{fonts, hue}` bundles a page can pick                                                                                                                                                                                     |
-| `margin_side`    | `left`                               | where margin figures sit: `left` or `right`                                                                                                                                                                                      |
-| `utilities`      | `false`                              | `true` loads `fly-utilities.css`, every Tailwind utility with the `tw:` prefix (1.9 MB)                                                                                                                                          |
-| `debug`          | `false`                              | `true` adds a preset switcher (`fly-debug.js`) for trying looks in the browser                                                                                                                                                   |
+| Key | Default | Value |
+|---|---|---|
+| `assets` | `local` (remote alias: `remote`) | `local` or `remote` |
+| `assets_url` | Fly CDN `latest/` | Remote asset directory URL ending in `/` |
+| `chrome` | `fontlab` | `fontlab`, `vexy`, `none` or `{script, header, footer}`; see [chrome](chrome.md) |
+| `chrome_options` | none | menu attributes: `site-label`, `site-url` (an absolute http(s) URL or a root-relative path; defaults to the site URL), `mobile-menu`, `mobile-search`, `search-from`, and `sticky` (true pins the bar to the top; default false) |
+| `hue` | none (accent `cobalt`) | the accent: `cherry`, `tangerine`, `amber`, `lime`, `emerald`, `teal`, `sky`, `cobalt`, `indigo`, `violet`, `magenta`, `rose` or `gray` |
+| `fonts.sources` | the theme's three small kits (below) | stylesheets loaded on every page: `typekit:<kit>`, `google:<css2 family spec>` or an `https://` URL; setting it replaces the defaults, `[]` loads none |
+| `fonts.roles` | theme defaults | per-role overrides, `{<role>: {<property>: <value>}}`; see [tokens](tokens.md#type-roles) |
+| `h1` | `ink` | `ink` or `accent`: whether every page title takes the hue's text colour; a page whose hue comes from its own front matter or preset always does, unless it sets `h1: ink` |
+| `links` | `inherit` | `inherit` or `accent`: article links keep the text colour, or take the accent's text colour (contrast-safe in both schemes) |
+| `presets` | none | named `{fonts, hue}` bundles a page can pick |
+| `margin_side` | `left` | where margin figures sit: `left` or `right` |
+| `utilities` | `false` | `true` loads `fly-utilities.css`, every Tailwind utility with the `tw:` prefix (1.9 MB) |
+| `debug` | `false` | `true` adds a preset switcher (`fly-debug.js`) for trying looks in the browser |
 
 The default Typekit sources are `xht3uat` for Polymath Display (H1) and Polymath (H2 and
 lead), `cna4jfp` for Sole Serif Small (body), and `wck5koo` for Grtsk (H3–H6, navigation,

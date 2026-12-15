@@ -7,7 +7,6 @@ this_file: src_docs/md/compare/dialogs.md
 Open the same family preview three ways. Close it with the button or Escape.
 
 <!-- specimen:compare-dialogs -->
-
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">

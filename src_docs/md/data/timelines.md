@@ -9,13 +9,13 @@ A timeline makes the order of events visible. Put the same order in the HTML so 
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
+
 ## Timeline · daisyUI { #daisyui-timeline }
 
 A timeline connects events in order. Choose one orientation for the available
 space; the source order must remain chronological in either layout.
 
 <!-- specimen:daisyui-timeline html -->
-
 <div class="fltheme-components">
 <div aria-label="Publication timeline" class="fl-ui overflow-x-auto" role="region" tabindex="0">
 <ol class="du-timeline du-timeline-horizontal">

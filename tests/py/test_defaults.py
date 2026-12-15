@@ -158,7 +158,7 @@ def test_minimal_when_no_font_overrides_then_heading_tokens_in_built_stylesheet(
         ("h1", "polymath-display", 900, "-0.01em"),
         ("h2", "polymath", 500, "0"),
     ):
-        assert f"--fly-{role}-family: '{family}', Arial, sans-serif;" in css
+        assert re.search(rf"--fly-{role}-family: [\"']{re.escape(family)}[\"'], Arial, sans-serif;", css)
         assert f"--fly-{role}-weight: {weight};" in css
         assert f"--fly-{role}-tracking: {tracking};" in css
         assert f"letter-spacing: var(--fly-{role}-tracking);" in css

@@ -7,7 +7,6 @@ this_file: src_docs/md/compare/disclosure.md
 Open the same two answers as an accordion, a collapse group and Markdown details.
 
 <!-- specimen:compare-disclosure -->
-
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">
@@ -40,15 +39,11 @@ Open the same two answers as an accordion, a collapse group and Markdown details
 
 ???+ note "What should survive conversion?"
 
-```
-Names, outlines, spacing and kerning.
-```
+    Names, outlines, spacing and kerning.
 
 ??? note "What should I inspect?"
 
-```
-Compare the build with the original files.
-```
+    Compare the build with the original files.
 
 </section>
 

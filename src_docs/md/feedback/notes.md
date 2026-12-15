@@ -9,24 +9,19 @@ Put a note where the reader needs it. A quiet aside supplies context; a warning 
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
+
 ## Admonitions · MaterialX { #materialx-admonitions }
 
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-admonitions -->
-
 !!! note "Keep the original"
 
-```
-Save a copy of the source files before you compare a converted family.
-```
+    Save a copy of the source files before you compare a converted family.
 
 ??? tip "What to compare"
 
-```
-Inspect names, outlines, spacing, kerning and family structure.
-```
-
+    Inspect names, outlines, spacing, kerning and family structure.
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/admonitions.md)
@@ -38,7 +33,6 @@ Give an important message a persistent place in the reading flow.
 **Behaviour and access.** Pair the message with a heading and text. Use role="alert" only for urgent updates, not every static notice; do not rely on colour.
 
 <!-- specimen:basecoat-alert html -->
-
 <div class="fltheme-components">
 <div class="alert"><h2>Export complete</h2><section>Your font is ready to inspect.</section></div>
 </div>
@@ -57,7 +51,6 @@ response to an event. Do not repeat the same update in both an alert and a
 toast.
 
 <!-- specimen:daisyui-alert html -->
-
 <div class="fltheme-components">
 <div class="fl-ui fl-ui-stack">
 <div class="du-alert du-alert-info" role="note"><span>Note &mdash; the reading column is fixed at 40rem.</span></div>
@@ -83,10 +76,8 @@ between pages and themes.
 Write a short, specific title when the default type is too vague.
 
 <!-- specimen:materialx-admonitions-changing-the-title-sample -->
-
 !!! warning "Unsaved font changes"
-Export or save the font before replacing this source.
-
+    Export or save the font before replacing this source.
 <!-- /specimen -->
 
 ### Nested admonitions { #materialx-admonitions-nested-admonitions }
@@ -95,15 +86,11 @@ Nest only when the inner note qualifies the outer message. More than one level
 usually means the section needs rewriting.
 
 <!-- specimen:materialx-admonitions-nested-admonitions-sample -->
-
 !!! note "Export settings"
-These settings apply to the current export.
+    These settings apply to the current export.
 
-```
-!!! tip "Keep a preset"
-    Save repeated settings as a named preset.
-```
-
+    !!! tip "Keep a preset"
+        Save repeated settings as a named preset.
 <!-- /specimen -->
 
 ### Removing the title { #materialx-admonitions-removing-the-title }
@@ -112,10 +99,8 @@ An empty title is acceptable for one short aside whose meaning is complete in
 the first sentence. Do not remove a title merely to save vertical space.
 
 <!-- specimen:materialx-admonitions-removing-the-title-sample -->
-
 !!! note ""
-Variable fonts need an `fvar` table.
-
+    Variable fonts need an `fvar` table.
 <!-- /specimen -->
 
 ### Collapsible blocks { #materialx-admonitions-collapsible-blocks }
@@ -124,10 +109,8 @@ Use a collapsible block for optional detail, never for a warning or a required
 step. Its summary must describe what opening it reveals.
 
 <!-- specimen:materialx-admonitions-collapsible-blocks-sample -->
-
 ??? tip "Show the optional naming check"
-Confirm that family and style names match the export preset.
-
+    Confirm that family and style names match the export preset.
 <!-- /specimen -->
 
 ### Inline blocks { #materialx-admonitions-inline-blocks }
@@ -137,13 +120,11 @@ They must return to normal flow when space narrows, and surrounding text must
 still make sense before and after the aside.
 
 <!-- specimen:materialx-admonitions-inline-blocks-sample -->
-
 !!! info inline end "Scope"
-This setting affects the current file only.
+    This setting affects the current file only.
 
 Continue with the main instruction after the aside. Keep inline content brief
 enough that it does not turn the reading column into two competing columns.
-
 <!-- /specimen -->
 
 ### Custom icons and colors { #materialx-admonitions-custom-icons-and-colors }

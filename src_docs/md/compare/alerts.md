@@ -7,7 +7,6 @@ this_file: src_docs/md/compare/alerts.md
 Compare a successful export and a missing source. Each specimen is a static message.
 
 <!-- specimen:compare-alerts -->
-
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">
@@ -48,15 +47,11 @@ Compare a successful export and a missing source. Each specimen is a static mess
 
 !!! success "Export ready"
 
-```
-Open the build and inspect the result.
-```
+    Open the build and inspect the result.
 
 !!! failure "Source missing"
 
-```
-Restore the source before exporting again.
-```
+    Restore the source before exporting again.
 
 </section>
 
@@ -68,7 +63,6 @@ Use a MaterialX admonition for an authored instruction. Use either component ale
 ## A callout in the reading flow
 
 <!-- specimen:compare-alert-callout -->
-
 <section class="fly-callout" markdown="1">
 
 ### Source missing

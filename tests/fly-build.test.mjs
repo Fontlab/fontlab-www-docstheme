@@ -62,7 +62,7 @@ const sources = Object.fromEntries(
 );
 
 test("the entry declares the six layers first, in SPEC 6 order", async () => {
-	const entry = strip(sources["fly.css"]).trim();
+	const entry = strip(sources["fly.css"]).trim().replace(/\s+/g, " ");
 	assert.equal(
 		LAYER_STATEMENT,
 		"@layer fly.tokens, fly.base, fly.layout, fly.components, fly.chrome, fly.utilities;",
@@ -268,7 +268,7 @@ test("the built CSS registers the typed line pitch (@property --fly-line)", asyn
 		const css = await readFile(join(OUT, name), "utf8");
 		assert.match(
 			css,
-			/@property --fly-line \{\s*syntax: '<length>';\s*inherits: true;\s*initial-value: 0px;\s*\}/,
+			/@property --fly-line \{\s*syntax: ["']<length>["'];\s*inherits: true;\s*initial-value: 0px;\s*\}/,
 			name,
 		);
 	}

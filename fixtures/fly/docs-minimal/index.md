@@ -11,5 +11,5 @@ A body paragraph of ordinary running text, with `inline code` and <mark>a mark</
 ###### A small heading
 
 | Name | Role |
-| ---- | ---- |
+|------|------|
 | Body | Text |

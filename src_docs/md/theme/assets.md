@@ -12,19 +12,19 @@ view. MkDocs sites can serve the packaged files locally or [load them from the C
 
 Each release has its own directory, `fly/<version>/`, which does not change once
 published; `fly/latest/` always holds the newest release. Pin a version in production.
-This release is `0.4.2` (unreleased).
+This release is `0.4.2`.
 
-| File                                                                                         | What it is                                                                        |
-| -------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| [`fly.css`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly.css)                     | the whole theme: tokens, base, layout, components, chrome                         |
-| [`fly-tokens.css`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly-tokens.css)       | the `--fly-*` tokens alone, no rules on elements                                  |
-| [`fly-utilities.css`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly-utilities.css) | every Tailwind utility with the `tw:` prefix, in layer `fly.utilities`            |
-| [`fly.js`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly.js)                       | lightbox and sheet state                                                          |
-| [`fly-bridge.js`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly-bridge.js)         | global menu to MaterialX drawer and search, keyboard paging                       |
-| [`fly-debug.js`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly-debug.js)           | the preset switcher (`extra.fly.debug`)                                           |
-| [`components.css`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/components.css)       | Basecoat 1.0.2 and daisyUI 5.7.44 (`du-` prefix), scoped to `.fltheme-components` |
-| [`basecoat.js`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/basecoat.js)             | Basecoat's interactive components                                                 |
-| [`licenses/`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/licenses/fly-january.txt)  | the theme's licence and those of Basecoat, daisyUI and Tailwind CSS               |
+| File | What it is |
+|---|---|
+| [`fly.css`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly.css) | the whole theme: tokens, base, layout, components, chrome |
+| [`fly-tokens.css`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly-tokens.css) | the `--fly-*` tokens alone, no rules on elements |
+| [`fly-utilities.css`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly-utilities.css) | every Tailwind utility with the `tw:` prefix, in layer `fly.utilities` |
+| [`fly.js`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly.js) | lightbox and sheet state |
+| [`fly-bridge.js`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly-bridge.js) | global menu to MaterialX drawer and search, keyboard paging |
+| [`fly-debug.js`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/fly-debug.js) | the preset switcher (`extra.fly.debug`) |
+| [`components.css`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/components.css) | Basecoat 1.0.2 and daisyUI 5.7.44 (`du-` prefix), scoped to `.fltheme-components` |
+| [`basecoat.js`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/basecoat.js) | Basecoat's interactive components |
+| [`licenses/`](https://fontlab.dev/fontlab-www-docstheme/fly/0.4.2/licenses/fly-january.txt) | the theme's licence and those of Basecoat, daisyUI and Tailwind CSS |
 
 [`manifest.json`](https://fontlab.dev/fontlab-www-docstheme/fly/manifest.json) lists every file of every release with its size
 and sha256, so a consumer can check what it loads:

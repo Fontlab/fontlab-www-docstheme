@@ -16,7 +16,6 @@ visible. Keep the number beside the slider and preserve a native reset action.
 The sample sentence is adapted from the FontLab font-conversion page.
 
 <!-- specimen:workspace-proof html -->
-
 <div class="fltheme-components fl-editorial">
   <section>
     <h3>Sample proof</h3>
@@ -44,7 +43,6 @@ it. Native required-field validation runs before the submit handler. The
 result names the submitted value and states where it went.
 
 <!-- specimen:workspace-local-form html -->
-
 <div class="fltheme-components">
   <form class="fl-workspace-form" onsubmit="event.preventDefault();this.querySelector('output').textContent='Local draft: '+this.elements.namedItem('family').value+'. No data was sent.'" onreset="this.querySelector('output').textContent='Changes stay in this demonstration.'">
     <div class="field">
@@ -72,7 +70,6 @@ masks. A help panel can keep that model close to the controls without copying
 the whole manual into a sidebar.
 
 <!-- specimen:workspace-guidance -->
-
 <div class="fl-editorial" markdown="1">
 
 <article markdown="1">

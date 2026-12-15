@@ -11,14 +11,12 @@ put that explanation before or after the list.
 ## A short list of capabilities
 
 <!-- specimen:lists-bullets -->
-
 Vexy Lines supports several stages of vector composition:
 
 - Bring in a source image, such as PNG, JPEG, SVG or PDF.
 - Choose a fill that responds to the image's tone and edges.
 - Compose the result with layers, groups and masks.
 - Export vectors as SVG, PDF or EPS.
-
 <!-- /specimen -->
 
 Adapted from the *How it works* section of
@@ -32,13 +30,12 @@ list. Keep the ordered-list meaning in the source; numbering must survive if
 the stylesheet does not load.
 
 <!-- specimen:lists-steps -->
-
 <div class="steps" markdown="1">
 
 1. Bring a source image into Vexy Lines.
-1. Choose a fill.
-1. Compose the artwork with layers and masks.
-1. Export the artwork as SVG or PDF.
+2. Choose a fill.
+3. Compose the artwork with layers and masks.
+4. Export the artwork as SVG or PDF.
 
 </div>
 <!-- /specimen -->
@@ -53,7 +50,6 @@ stages. Add words as well as colour. These labels are sample workflow states,
 not the state of an actual export.
 
 <!-- specimen:lists-workflow html -->
-
 <div class="fltheme-components">
   <ol class="du-steps du-steps-vertical" aria-label="Example publication workflow">
     <li class="du-step du-step-primary">Draft complete</li>
@@ -69,16 +65,14 @@ Definition lists keep a term beside its meaning without the repeated column
 headings of a table.
 
 <!-- specimen:lists-definitions -->
-
 Source image
-: The image you bring into Vexy Lines.
+:   The image you bring into Vexy Lines.
 
 Fill
-: A method for drawing vector marks from the source image.
+:   A method for drawing vector marks from the source image.
 
 Export
-: The file you save for use outside the composition.
-
+:   The file you save for use outside the composition.
 <!-- /specimen -->
 
 These descriptions adapt the Vexy Lines product introduction. Use a table
@@ -89,17 +83,15 @@ instead when every term has the same three or more properties to compare.
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-lists -->
-
 - Inspect the family names.
 - Compare outlines.
 - Review spacing and kerning.
 
 Family
-: Related styles presented under one name.
+:   Related styles presented under one name.
 
 - [x] Preserve the source files.
 - [ ] Inspect the converted family.
-
 <!-- /specimen -->
 
 [Syntax and variants in MaterialX](https://github.com/jaywhj/mkdocs-materialx/blob/main/docs/reference/lists.md)
@@ -109,12 +101,11 @@ Family
 MaterialX renders this pattern from Markdown. The source panel contains the actual authoring syntax, including attribute lists where they apply. Keep the renderer extensions enabled on the destination.
 
 <!-- specimen:materialx-steps -->
-
 <ol class="steps" markdown="1">
 
 1. Open the source font.
-1. Inspect its family names.
-1. Compare the exported result.
+2. Inspect its family names.
+3. Compare the exported result.
 
 </ol>
 <!-- /specimen -->
@@ -129,7 +120,6 @@ stages remain unaccented. The original Draft, Rest, Cut, Ship sequence is the
 canonical specimen.
 
 <!-- specimen:daisyui-steps html -->
-
 <div class="fltheme-components">
 <ul class="du-steps">
 <li class="du-step du-step-primary">Draft</li>
@@ -157,18 +147,18 @@ Use bullets for peers:
 Use numbers when order matters:
 
 1. Draft the explanation.
-1. Add the smallest useful specimen.
-1. Verify it in the rendered site.
+2. Add the smallest useful specimen.
+3. Verify it in the rendered site.
 
 ### Using definition lists { #materialx-lists-using-definition-lists }
 
 Use a definition list for terms and their meanings:
 
 Measure
-: The width of the reading column.
+:   The width of the reading column.
 
 Renderer
-: The locked stack that turns source Markdown into the site.
+:   The locked stack that turns source Markdown into the site.
 
 ### Using task lists { #materialx-lists-using-task-lists }
 
@@ -178,6 +168,7 @@ Task lists report progress; they are not interactive form controls:
 - [x] Specimen renders
 - [ ] Page is reviewed in light and dark mode
 
+
 ## Steps: authoring details
 
 ### List Mode { #materialx-steps-list-mode }
@@ -185,12 +176,11 @@ Task lists report progress; they are not interactive form controls:
 Use list mode for a direct procedure whose steps need no internal headings.
 
 <!-- specimen:materialx-steps-list-mode-sample -->
-
 <div class="steps" markdown="1">
 
 1. Write the rough sentence without polishing it.
-1. Read it aloud once.
-1. Remove the clause that repeats the point.
+2. Read it aloud once.
+3. Remove the clause that repeats the point.
 
 </div>
 <!-- /specimen -->
@@ -202,7 +192,6 @@ other supporting material. Keep the action in the first sentence so scanning
 still works.
 
 <!-- specimen:materialx-steps-complex-list-mode-sample -->
-
 <div class="steps" markdown="1">
 
 1. **Draft without stopping.** Capture the claim and its evidence before
@@ -211,10 +200,10 @@ still works.
    - Name the reader.
    - Name the decision they need to make.
 
-1. **Rest the draft.** Return when you can notice what the prose actually says,
+2. **Rest the draft.** Return when you can notice what the prose actually says,
    rather than what you remember intending.
 
-1. **Cut in descending order.** Remove repeated paragraphs, then repeated
+3. **Cut in descending order.** Remove repeated paragraphs, then repeated
    sentences, then words that earn nothing.
 
 </div>
@@ -226,6 +215,5 @@ Use heading mode only when each stage is a substantial section that readers may
 need to link to directly.
 
 <!-- specimen:materialx-steps-heading-mode-sample -->
-
 <div class="steps" markdown="1">
 <!-- /specimen -->

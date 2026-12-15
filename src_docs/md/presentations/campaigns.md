@@ -22,7 +22,6 @@ so the reader knows the terms are one click away. Readers who must ask for a
 price often do not.
 
 <!-- specimen:campaign-opening -->
-
 <div class="fl-feature" markdown="1">
 
 <section markdown="1">
@@ -65,7 +64,6 @@ for a campaign overview. Put exact tool settings in a linked tutorial, where
 the reader has room to follow them.
 
 <!-- specimen:campaign-process -->
-
 <div class="fl-pattern-grid" markdown="1">
 
 <section markdown="1">
@@ -119,19 +117,15 @@ A reader who wants to understand masks needs a lesson; a reader assessing the
 app needs product information. Keep those destinations named separately.
 
 <!-- specimen:campaign-handoff -->
-
 !!! tip "Continue the composition"
 
-```
-Layers and masks let you combine treatments without asking one fill to
-describe the whole image. Start with the
-[mask lesson](https://help.vexy.art/lines/articles/adding-a-mask/) if you
-want to control where a treatment appears.
-```
+    Layers and masks let you combine treatments without asking one fill to
+    describe the whole image. Start with the
+    [mask lesson](https://help.vexy.art/lines/articles/adding-a-mask/) if you
+    want to control where a treatment appears.
 
 [Read the layer guide](https://help.vexy.art/lines/articles/adding-a-layer/){ .md-button }
 [View current product information](https://www.vexy.art/lines/){ .md-button }
-
 <!-- /specimen -->
 
 Both layouts use the guide's `field-guide.css`. The feature stacks text before

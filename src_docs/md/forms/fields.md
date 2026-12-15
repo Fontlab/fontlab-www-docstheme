@@ -9,6 +9,7 @@ Name the information before asking for it. Pair every control with a visible lab
 The examples use the [shared theme and setup](../start/setup.md). Keep the
 `.fltheme-components` wrapper around Basecoat and `du-` component markup.
 
+
 ## Label · Basecoat { #basecoat-label }
 
 Give a control its visible and accessible name.
@@ -16,7 +17,6 @@ Give a control its visible and accessible name.
 **Behaviour and access.** Associate for with the input ID, or wrap the input in its label. State required fields in text and keep helpful detail in a separately associated hint.
 
 <!-- specimen:basecoat-label html -->
-
 <div class="fltheme-components">
 <label class="label" for="basecoat-label-font-weight">Weight</label><input class="input" id="basecoat-label-font-weight" type="number" value="400">
 </div>
@@ -29,7 +29,6 @@ Give a control its visible and accessible name.
 The label names the field and marks it as required. A placeholder can offer an example, but disappears when you type and cannot replace this label.
 
 <!-- specimen:daisyui-label html -->
-
 <div class="fltheme-components">
 <div class="fl-ui fl-ui-stack">
 <label class="du-label" for="daisyui-label-data-input-designer">Designer name <span class="label-text-alt">Required</span></label>
@@ -47,7 +46,6 @@ Keep a label, control, hint and error together.
 **Behaviour and access.** Connect hint and error IDs with aria-describedby. Set aria-invalid when validation fails. Fieldset and legend express a related group of fields; a placeholder cannot replace the label.
 
 <!-- specimen:basecoat-field html -->
-
 <div class="fltheme-components">
 <div class="field" role="group"><label for="basecoat-field-family-name">Family name</label><input aria-describedby="basecoat-field-family-hint" id="basecoat-field-family-name"><p id="basecoat-field-family-hint">Use the name shown in font menus.</p></div>
 </div>
@@ -62,7 +60,6 @@ Collect a short piece of text using the appropriate native input type.
 **Behaviour and access.** Use a visible label, a name for submitted data and autocomplete when meaningful. Native required, type and minlength constraints provide the first validation layer.
 
 <!-- specimen:basecoat-input html -->
-
 <div class="fltheme-components">
 <label class="label" for="basecoat-input-project-name">Project name</label><input class="input" id="basecoat-input-project-name" name="project" required>
 </div>
@@ -75,7 +72,6 @@ Collect a short piece of text using the appropriate native input type.
 Choose a native input type for the value you need. These examples separate an empty field, an existing value, an unavailable value and a field with an associated error.
 
 <!-- specimen:daisyui-input html -->
-
 <div class="fltheme-components">
 <div class="fl-ui fl-ui-stack">
 <label class="du-label" for="daisyui-input-data-input-family">Family name</label>
@@ -100,7 +96,6 @@ Attach a unit, icon or related action to an input.
 **Behaviour and access.** Put additions at data-align="start", "end", "inline-start" or "inline-end". Keep the editable input labelled independently and label any icon-only action.
 
 <!-- specimen:basecoat-input-group html -->
-
 <div class="fltheme-components">
 <div class="input-group"><input aria-label="Units per em" type="number" value="1000"><span data-align="inline-end">UPM</span></div>
 </div>
@@ -115,7 +110,6 @@ Collect several lines of plain text.
 **Behaviour and access.** Provide a label, name and sensible rows. Keep resizing available, associate help text and distinguish a readonly field from a disabled one. Markdown preview is a separate feature.
 
 <!-- specimen:basecoat-textarea html -->
-
 <div class="fltheme-components">
 <label for="basecoat-textarea-font-notes">Font notes</label><textarea class="textarea" id="basecoat-textarea-font-notes" name="notes" rows="3"></textarea>
 </div>
@@ -128,7 +122,6 @@ Collect several lines of plain text.
 A textarea accepts several lines. Keep resizing available and show the difference between editable, disabled and invalid content. The examples use fictional review notes.
 
 <!-- specimen:daisyui-textarea html -->
-
 <div class="fltheme-components">
 <div class="fl-ui fl-ui-stack">
 <label class="du-label" for="daisyui-textarea-data-input-notes-empty">Release notes</label>
@@ -151,7 +144,6 @@ A textarea accepts several lines. Keep resizing available and show the differenc
 A fieldset gives related controls one group name. Each export option has its own submitted value; disabling the second fieldset disables all its inputs together.
 
 <!-- specimen:daisyui-fieldset html -->
-
 <div class="fltheme-components">
 <div class="fl-ui fl-ui-stack">
 <fieldset class="du-fieldset border-base-300 du-rounded-box border p-4">
@@ -183,7 +175,6 @@ A fieldset gives related controls one group name. Each export option has its own
 The browser opens its file picker and retains your selection locally. This example has no upload handler. The accept attribute suggests file types; it does not validate their contents.
 
 <!-- specimen:daisyui-file-input html -->
-
 <div class="fltheme-components">
 <div class="fl-ui fl-ui-stack">
 <label class="du-label" for="daisyui-file-input-data-input-font-file">Font source</label>

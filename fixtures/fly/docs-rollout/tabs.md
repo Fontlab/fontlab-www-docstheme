@@ -7,36 +7,24 @@ hide: [toc]
 
 === "macOS for Apple silicon"
 
-```
-Apple silicon installer.
-```
+    Apple silicon installer.
 
 === "macOS for Intel processors"
 
-```
-Intel installer.
-```
+    Intel installer.
 
 === "Windows for x64 processors"
 
-```
-Windows x64 installer.
-```
+    Windows x64 installer.
 
 === "Windows for Arm processors"
 
-```
-Windows Arm installer.
-```
+    Windows Arm installer.
 
 === "Linux as a Debian package"
 
-```
-Debian package.
-```
+    Debian package.
 
 === "Linux as an RPM package"
 
-```
-RPM package.
-```
+    RPM package.

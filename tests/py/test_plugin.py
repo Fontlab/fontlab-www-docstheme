@@ -156,7 +156,7 @@ def test_parse_site_when_custom_chrome_then_script_and_tags_kept():
 
 def test_hues_when_compared_with_semantic_css_then_identical():
     css = (ROOT / "src/fly/tokens/semantic.css").read_text()
-    assert set(HUES) == set(re.findall(r"\[data-fly-hue='([a-z]+)'\]", css))
+    assert set(HUES) == set(re.findall(r"\[data-fly-hue=[\"']([a-z]+)[\"']\]", css))
 
 
 def test_role_props_when_compared_with_type_css_then_every_variable_declared():

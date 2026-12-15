@@ -10,6 +10,9 @@ this_file: CHANGELOG.md
 - Button vertical padding derives from the button height, so single-line buttons keep their size and wrapped labels get the same top and bottom gaps instead of none.
 - Choice labels use line-height 1.25 in all three libraries, so marks align the same way everywhere.
 - Build fixes after the 0.4.1 reformat: `build-fly` reads double-quoted `@import` lines (it had written empty `fly.css` and `fly-tokens.css`), specimen sources ignore blank lines next to their markers, and `verify-fly` reads the padded heading table.
+- Demo pages render again: the 0.4.1 reformat had unindented admonition and tab bodies (they fell outside their boxes or became code blocks) and escaped footnotes and abbreviations. The Markdown sources, the theme's partial templates and the starter and fixture templates are back to their pre-format text.
+- Tests read either quote style and padded tables, so the suite passes again after the reformat (Node 62/62, Python 248/248).
+- The setup page installs `fly-january==0.4.2` from PyPI.
 
 ## 0.4.0
 

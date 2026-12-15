@@ -10,15 +10,15 @@ alternatives. It should not hide the next required step.
 
 ## Match the reader's task
 
-| The reader needs to…          | Start with…                   | Add structure when…                                     |
-| ----------------------------- | ----------------------------- | ------------------------------------------------------- |
-| Understand one idea           | Heading and paragraph         | A caption, note or example needs a separate place       |
-| Follow a sequence             | Ordered list                  | Each step includes a screenshot or a decision           |
-| Go somewhere                  | Descriptive link              | One route deserves button emphasis                      |
-| Compare choices               | Table                         | Each choice needs an image or a substantial explanation |
-| Enter information             | Label and native field        | Validation, suggestions or grouping are necessary       |
-| Inspect optional detail       | Disclosure                    | Several independent topics need separate summaries      |
-| Finish a consequential action | Named button and confirmation | The user must review the consequence before committing  |
+| The reader needs to… | Start with… | Add structure when… |
+| --- | --- | --- |
+| Understand one idea | Heading and paragraph | A caption, note or example needs a separate place |
+| Follow a sequence | Ordered list | Each step includes a screenshot or a decision |
+| Go somewhere | Descriptive link | One route deserves button emphasis |
+| Compare choices | Table | Each choice needs an image or a substantial explanation |
+| Enter information | Label and native field | Validation, suggestions or grouping are necessary |
+| Inspect optional detail | Disclosure | Several independent topics need separate summaries |
+| Finish a consequential action | Named button and confirmation | The user must review the consequence before committing |
 
 ## Present related implementations together
 
@@ -26,7 +26,6 @@ The same status appears as plain text, a Basecoat badge and a daisyUI badge.
 The word carries the meaning in each rendition; colour only adds emphasis.
 
 <!-- specimen:choose-badges html -->
-
 <div class="fltheme-components fl-demo-row">
   <strong>Draft</strong>
   <span class="badge" data-variant="secondary">Draft</span>

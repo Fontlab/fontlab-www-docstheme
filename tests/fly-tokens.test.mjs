@@ -102,7 +102,10 @@ function parseCss(text) {
 				}
 				const end = css.indexOf("}", i);
 				out.push({
-					selector: head.replace(/\s*,\s*/g, ", "),
+					selector: head.replace(/\s*,\s*/g, ", ")
+						.replace(/"/g, "'")
+						.replace(/\(\s+/g, "(")
+						.replace(/\s+\)/g, ")"),
 					context,
 					decls: parseDecls(css.slice(i + 1, end)),
 				});
@@ -131,7 +134,9 @@ function parseDecls(body) {
 				decls[current.slice(0, colon).trim()] = current
 					.slice(colon + 1)
 					.trim()
-					.replace(/\s+/g, " ");
+					.replace(/\s+/g, " ")
+					.replace(/\(\s+/g, "(")
+					.replace(/\s+\)/g, ")");
 			current = "";
 		} else current += ch;
 	}
@@ -464,7 +469,7 @@ test("the heading-size table in DESIGN-TOKENS.md matches the clamp() values", ()
 	const widths = [390, 1024, 1440, 1920];
 	for (let level = 1; level <= 6; level += 1) {
 		const row = designDoc.match(
-			new RegExp("^\\| h" + level + " \\|(.*)$", "m"),
+			new RegExp("^\\| h" + level + " +\\|(.*)$", "m"),
 		);
 		assert.ok(row, "DESIGN-TOKENS.md has no size row for h" + level);
 		const documented = row[1]

@@ -7,7 +7,6 @@ this_file: src_docs/md/compare/tables.md
 Compare how the three renderers align and separate this sample family’s styles.
 
 <!-- specimen:compare-tables -->
-
 <div class="fl-library-grid fl-compare" markdown="1">
 
 <section data-compare-library="basecoat" markdown="1">
@@ -48,11 +47,11 @@ Compare how the three renderers align and separate this sample family’s styles
 
 ## MaterialX
 
-| Style   | Weight | Form    |
-| :------ | :----- | :------ |
-| Regular | 400    | Upright |
-| Italic  | 400    | Italic  |
-| Bold    | 700    | Upright |
+| Style | Weight | Form |
+| :--- | :--- | :--- |
+| Regular | 400 | Upright |
+| Italic | 400 | Italic |
+| Bold | 700 | Upright |
 
 </section>
 
