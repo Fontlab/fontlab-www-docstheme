@@ -16,6 +16,16 @@ Results: `./build.sh` exit 0 and 0 broken links in 86 pages, with the CDN guard 
 against the published 0.4.2 tree. Node tests: 62/62. Python tests: 248/248. Tabs,
 admonitions and footnotes render on the demo pages again.
 
+Released as v0.4.2. CI passed on 1bd95a8, and `check:release` and `twine check --strict`
+passed. The `pypi-upload.yml` publish job failed with `invalid-publisher`, because PyPI has no
+trusted publisher for `Fontlab/fontlab-www-docstheme` / `pypi-upload.yml` / environment
+`pypi`. The v0.4.1 run failed earlier, at its build step. The 0.4.2 wheel and sdist, built
+from the clean tag, were uploaded with `uv publish`. A fresh install of `fly-january==0.4.2`
+from PyPI builds the starter site with `--strict`.
+
+Open: add that trusted publisher on PyPI (project fly-january, Publishing settings) so
+tag pushes publish on their own.
+
 ## 0.4.2 label centring
 
 Buttons, fields, selects and choices on the Compare pages now centre their capitals optically. Capital centre minus box centre, measured from ink at 2x and 4x:
