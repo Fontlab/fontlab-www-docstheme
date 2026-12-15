@@ -23,8 +23,10 @@ trusted publisher for `Fontlab/fontlab-www-docstheme` / `pypi-upload.yml` / envi
 from the clean tag, were uploaded with `uv publish`. A fresh install of `fly-january==0.4.2`
 from PyPI builds the starter site with `--strict`.
 
-Open: add that trusted publisher on PyPI (project fly-january, Publishing settings) so
-tag pushes publish on their own.
+The trusted publisher was then registered with `pypitrust setup Fontlab/fontlab-www-docstheme
+--package fly-january --workflow pypi-upload.yml --skip_workflow`. A rerun of the v0.4.2 publish
+job then passed: it authenticated over OIDC and skipped the existing files. Tag pushes now
+publish on their own.
 
 ## 0.4.2 label centring
 
